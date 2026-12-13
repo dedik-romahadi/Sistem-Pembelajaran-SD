@@ -1,4 +1,4 @@
-import { HashRouter, Link, Navigate, Route, Routes } from 'react-router-dom'
+import { HashRouter, Link, Navigate, Route, Routes, useNavigate } from 'react-router-dom'
 import type { ReactNode } from 'react'
 import { AuthProvider, useAuth } from './lib/auth'
 import { firebaseAktif } from './lib/firebase'
@@ -13,6 +13,13 @@ const LABEL_PERAN = { siswa: 'Siswa', guru: 'Guru', ortu: 'Orang Tua' }
 
 function Kepala() {
   const { profil, keluar } = useAuth()
+  const navigasi = useNavigate()
+
+  async function keluarAkun() {
+    await keluar()
+    navigasi('/masuk', { replace: true })
+  }
+
   return (
     <header className="kepala">
       <Link to="/" className="logo">
@@ -25,7 +32,7 @@ function Kepala() {
             <span className="pengguna">
               {profil.nama} · {LABEL_PERAN[profil.peran]}
             </span>
-            <button className="tombol kecil" onClick={() => void keluar()}>
+            <button className="tombol kecil" onClick={() => void keluarAkun()}>
               Keluar
             </button>
           </>
