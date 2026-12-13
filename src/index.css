@@ -1946,3 +1946,29 @@ a.kartu-3d:active {
   color: #15803d;
   font-weight: 800;
 }
+
+/* Akun orang tua: progres anak mana yang ditampilkan di halaman belajar. */
+.pita-anak {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  padding: 0.6rem 1rem;
+  background: #fffbeb;
+  border: 3px dashed #fcd34d;
+  border-radius: var(--radius);
+  font-weight: 700;
+}
+
+.pita-anak .pilih-anak {
+  margin: 0;
+}
+
+.pita-anak .chip button {
+  padding: 0.3rem 0.9rem;
+}
+
+.pita-anak.pita-teks {
+  display: block;
+}

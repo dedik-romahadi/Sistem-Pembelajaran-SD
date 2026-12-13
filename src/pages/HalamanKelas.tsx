@@ -1,6 +1,7 @@
 import type { CSSProperties } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { OwiBicara } from '../components/Maskot'
+import { PilihAnak } from '../components/PilihAnak'
 import { DAFTAR_MAPEL, MODUL } from '../data/kurikulum'
 import { useProgres } from '../lib/progres'
 
@@ -12,6 +13,7 @@ export default function HalamanKelas() {
       <p className="remah">
         <Link to="/">Beranda</Link> › Kelas {kelas}
       </p>
+      <PilihAnak />
       <OwiBicara suasana="senang" ukuran={80}>
         <h1>Kelas {kelas}</h1>
         <p>Mau belajar apa hari ini?</p>

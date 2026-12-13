@@ -4,6 +4,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import { Bintang } from '../components/Bintang'
 import { Kuis } from '../components/Kuis'
 import { OwiBicara } from '../components/Maskot'
+import { PilihAnak } from '../components/PilihAnak'
 import { TombolBaca } from '../components/TombolBaca'
 import { cariModul } from '../data/kurikulum'
 import { catatJawaban, useSoalSalah } from '../lib/ulang'
@@ -14,7 +15,8 @@ import { bunyi } from '../lib/suara'
 export default function HalamanModul() {
   const { id } = useParams()
   const { profil } = useAuth()
-  const { bintangModul, nilaiModul, catat } = useProgres()
+  const { bintangModul, nilaiModul, catat, anakDilihat } = useProgres()
+  const ortu = profil?.peran === 'ortu'
   const navigasi = useNavigate()
   const [mulai, setMulai] = useState<'penuh' | 'ulang' | null>(null)
   const idSalah = useSoalSalah()
@@ -54,6 +56,7 @@ export default function HalamanModul() {
       <h1 className="judul-mapel">
         <span className="ikon-mapel">{modul.gambar ?? mapel.ikon}</span> {modul.judul}
       </h1>
+      <PilihAnak />
 
       <section className="materi kartu-polos">
         <div className="kepala-bagian">
@@ -85,8 +88,9 @@ export default function HalamanModul() {
               </p>
               {nilai && (
                 <p className="lencana-selesai">
-                  ✔ Sudah dikerjakan · nilai terbaikmu {nilai.skor}/{nilai.total}
-                  {terbaik === 0 && '. Jawab minimal satu soal dengan benar untuk dapat bintang!'}
+                  ✔ Sudah dikerjakan · {ortu ? `nilai terbaik ${anakDilihat?.nama ?? 'anak'}` : 'nilai terbaikmu'}{' '}
+                  {nilai.skor}/{nilai.total}
+                  {!ortu && terbaik === 0 && '. Jawab minimal satu soal dengan benar untuk dapat bintang!'}
                 </p>
               )}
               {terbaik > 0 && <Bintang jumlah={terbaik} />}
@@ -99,7 +103,7 @@ export default function HalamanModul() {
                   setMulai('penuh')
                 }}
               >
-                {nilai ? 'Ulangi Latihan 🔄' : 'Mulai Latihan 🚀'}
+                {ortu ? 'Coba Latihan 🚀' : nilai ? 'Ulangi Latihan 🔄' : 'Mulai Latihan 🚀'}
               </button>
               {soalSalah.length > 0 && (
                 <button

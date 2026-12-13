@@ -1,6 +1,7 @@
 import type { CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
 import { OwiBicara } from '../components/Maskot'
+import { PilihAnak } from '../components/PilihAnak'
 import { DAFTAR_KELAS, MODUL } from '../data/kurikulum'
 import { useAuth } from '../lib/auth'
 import { useProgres } from '../lib/progres'
@@ -19,6 +20,7 @@ export default function Beranda() {
   const { profil } = useAuth()
   const { bintangModul } = useProgres()
   const siswa = profil?.peran === 'siswa' ? profil : null
+  const lihatBintang = !!siswa || profil?.peran === 'ortu'
 
   function bintangKelas(nomor: number) {
     const modul = Object.entries(MODUL)
@@ -49,6 +51,7 @@ export default function Beranda() {
       </section>
 
       <h2 className="judul-bagian">Pilih Kelas</h2>
+      <PilihAnak />
       <div className="kisi kisi-kelas">
         {DAFTAR_KELAS.map((k, i) => {
           const b = bintangKelas(k.nomor)
@@ -62,7 +65,7 @@ export default function Beranda() {
               <span className="angka-kelas">{k.nomor}</span>
               <span className="nama-kelas">Kelas {k.nomor}</span>
               <small>Fase {k.fase}</small>
-              {siswa && b.maks > 0 && (
+              {lihatBintang && b.maks > 0 && (
                 <small className="bintang-mini">
                   ⭐ {b.dapat}/{b.maks}
                 </small>

@@ -21,7 +21,8 @@ Dibangun dengan Vite + React + TypeScript, data akun dan nilai di Firebase, disa
 - **Gamifikasi**: 1–3 bintang per modul (nilai terbaik disimpan), lencana, dan streak hari belajar.
 - **Maskot Owi** (SVG buatan sendiri), tema ceria dengan animasi; menghormati pengaturan *kurangi gerakan*.
 - **Akun tiga peran**: siswa, guru, orang tua (orang tua bisa menghubungkan beberapa anak).
-- **Rapor & progres**: siswa melihat nilai, bintang, dan lencananya; orang tua melihat nilai anaknya;
+- **Rapor & progres**: siswa melihat nilai, bintang, dan lencananya; orang tua melihat nilai anaknya
+  di Rapor, dan saat membuka halaman kelas/mapel/modul ikut melihat tanda ✔ dan bintang anak yang dipilih;
   guru melihat rekap semua siswa.
 
 - **Bisa dipasang & dipakai offline (PWA)**: tombol 📲 Pasang (Chrome/Edge), atau *Add to Home Screen* di iPhone.

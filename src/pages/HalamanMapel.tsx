@@ -2,13 +2,17 @@ import type { CSSProperties } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { Bintang } from '../components/Bintang'
 import { OwiBicara } from '../components/Maskot'
+import { PilihAnak } from '../components/PilihAnak'
 import { DAFTAR_MAPEL, MODUL } from '../data/kurikulum'
+import { useAuth } from '../lib/auth'
 import { useProgres } from '../lib/progres'
 import { useSoalSalah } from '../lib/ulang'
 
 export default function HalamanMapel() {
   const { kelas, mapel } = useParams()
+  const { profil } = useAuth()
   const { bintangModul, nilaiModul } = useProgres()
+  const ortu = profil?.peran === 'ortu'
   const info = DAFTAR_MAPEL.find((m) => m.id === mapel)
   const daftar = MODUL[`${kelas}-${mapel}`] ?? []
   const idSalah = useSoalSalah()
@@ -24,6 +28,7 @@ export default function HalamanMapel() {
       <h1 className="judul-mapel">
         <span className="ikon-mapel">{info.ikon}</span> {info.nama} · Kelas {kelas}
       </h1>
+      <PilihAnak />
       {daftar.length === 0 ? (
         <OwiBicara suasana="berpikir" ukuran={90}>
           Materi untuk mata pelajaran ini sedang disiapkan. Coba mata pelajaran lain dulu, ya!
@@ -64,7 +69,7 @@ export default function HalamanMapel() {
                   </span>
                   <span className="aksi-modul">
                     <Bintang jumlah={b} />
-                    <span className="tombol kecil-isi">{nilai ? 'Ulangi' : 'Mulai'}</span>
+                    <span className="tombol kecil-isi">{ortu ? 'Buka' : nilai ? 'Ulangi' : 'Mulai'}</span>
                   </span>
                 </Link>
               </li>
