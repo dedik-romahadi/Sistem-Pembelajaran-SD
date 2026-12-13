@@ -1,6 +1,6 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState, type FormEvent } from 'react'
 import { cariModul, MODUL } from '../data/kurikulum'
-import { useAuth } from '../lib/auth'
+import { MAKS_ANAK, useAuth, type Profil } from '../lib/auth'
 import { firebaseAktif } from '../lib/firebase'
 import { ambilHasil, type HasilKuis } from '../lib/hasil'
 
@@ -8,24 +8,169 @@ function persen(h: HasilKuis) {
   return Math.round((h.skor / h.total) * 100)
 }
 
-export default function Rapor() {
-  const { profil } = useAuth()
+function rataRata(hasil: HasilKuis[]) {
+  return hasil.length ? Math.round(hasil.reduce((s, h) => s + persen(h), 0) / hasil.length) : 0
+}
+
+function TabelNilai({ hasil, denganNama }: { hasil: HasilKuis[]; denganNama: boolean }) {
+  const urut = [...hasil].sort((a, b) => a.nama.localeCompare(b.nama) || b.waktu - a.waktu)
+  return (
+    <table className="tabel">
+      <thead>
+        <tr>
+          {denganNama && <th>Nama</th>}
+          <th>Kelas</th>
+          <th>Modul</th>
+          <th>Skor</th>
+          <th>Nilai</th>
+          <th>Tanggal</th>
+        </tr>
+      </thead>
+      <tbody>
+        {urut.map((h) => (
+          <tr key={`${h.uid}-${h.modulId}`}>
+            {denganNama && <td>{h.nama}</td>}
+            <td>{h.kelas}</td>
+            <td>{cariModul(h.modulId)?.modul.judul ?? h.modulId}</td>
+            <td>
+              {h.skor}/{h.total}
+            </td>
+            <td className={persen(h) >= 70 ? 'lulus' : 'remedi'}>{persen(h)}</td>
+            <td>{new Date(h.waktu).toLocaleDateString('id-ID')}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  )
+}
+
+function RaporOrtu({ profil }: { profil: Profil }) {
+  const { hubungkanAnak, lepasAnak } = useAuth()
+  const [hasil, setHasil] = useState<HasilKuis[] | null>(null)
+  const [dipilih, setDipilih] = useState<string | null>(null)
+  const [kode, setKode] = useState('')
+  const [pesan, setPesan] = useState('')
+  const [galat, setGalat] = useState('')
+
+  useEffect(() => {
+    Promise.all((profil.anakUids ?? []).map((u) => ambilHasil(profil, u)))
+      .then((daftar) => setHasil(daftar.flat()))
+      .catch(() => setGalat('Rapor gagal dimuat.'))
+  }, [profil])
+
+  const daftarAnak = profil.anakUids ?? []
+  const aktif = dipilih && daftarAnak.includes(dipilih) ? dipilih : (daftarAnak[0] ?? null)
+  const namaAnak = (uid: string, i: number) => hasil?.find((h) => h.uid === uid)?.nama ?? `Anak ${i + 1}`
+  const hasilAnak = (hasil ?? []).filter((h) => h.uid === aktif)
+
+  async function tambah(e: FormEvent) {
+    e.preventDefault()
+    setGalat('')
+    setPesan('')
+    try {
+      await hubungkanAnak(kode)
+      setKode('')
+      setPesan('Anak berhasil dihubungkan.')
+    } catch (err) {
+      setGalat(err instanceof Error ? err.message : 'Gagal menghubungkan anak.')
+    }
+  }
+
+  async function lepas(uid: string, nama: string) {
+    if (!window.confirm(`Lepaskan ${nama} dari akun ini? Nilai anak tidak terhapus.`)) return
+    setGalat('')
+    setPesan('')
+    try {
+      await lepasAnak(uid)
+    } catch (err) {
+      setGalat(err instanceof Error ? err.message : 'Gagal melepas anak.')
+    }
+  }
+
+  return (
+    <>
+      <h1>Rapor Anak</h1>
+
+      {daftarAnak.length > 0 && (
+        <div className="pilih-anak" role="tablist">
+          {daftarAnak.map((u, i) => (
+            <span key={u} className={`chip ${u === aktif ? 'aktif' : ''}`}>
+              <button role="tab" aria-selected={u === aktif} onClick={() => setDipilih(u)}>
+                {namaAnak(u, i)}
+              </button>
+              <button className="lepas" aria-label={`Lepaskan ${namaAnak(u, i)}`} onClick={() => void lepas(u, namaAnak(u, i))}>
+                ×
+              </button>
+            </span>
+          ))}
+        </div>
+      )}
+
+      {daftarAnak.length === 0 ? (
+        <p className="kosong">Belum ada anak yang terhubung. Tambahkan dengan kode siswa di bawah.</p>
+      ) : !hasil ? (
+        <p>Memuat rapor…</p>
+      ) : hasilAnak.length === 0 ? (
+        <p className="kosong">
+          Belum ada latihan yang dikerjakan. Kalau anak sudah mengerjakan latihan tetapi nilainya tidak muncul,
+          periksa kembali kode siswanya.
+        </p>
+      ) : (
+        <>
+          <div className="ringkasan">
+            <div className="kartu">
+              <strong>{hasilAnak.length}</strong>
+              <span>latihan dikerjakan</span>
+            </div>
+            <div className="kartu">
+              <strong>{rataRata(hasilAnak)}</strong>
+              <span>rata-rata nilai</span>
+            </div>
+          </div>
+          <TabelNilai hasil={hasilAnak} denganNama={false} />
+        </>
+      )}
+
+      {daftarAnak.length < MAKS_ANAK && (
+        <form className="hubungkan" onSubmit={(e) => void tambah(e)}>
+          <h2>Hubungkan Anak</h2>
+          <p className="catatan">
+            {firebaseAktif
+              ? 'Minta anak masuk ke akunnya, buka halaman Rapor, lalu salin kode siswanya ke sini.'
+              : 'Mode demo: tulis nama anak persis seperti saat anak masuk.'}
+          </p>
+          <div className="baris">
+            <input
+              required
+              aria-label={firebaseAktif ? 'Kode siswa' : 'Nama anak'}
+              placeholder={firebaseAktif ? 'Kode siswa' : 'Nama anak'}
+              value={kode}
+              onChange={(e) => setKode(e.target.value)}
+            />
+            <button className="tombol" type="submit">
+              Hubungkan
+            </button>
+          </div>
+        </form>
+      )}
+      {pesan && <p>{pesan}</p>}
+      {galat && <p className="galat">{galat}</p>}
+    </>
+  )
+}
+
+function RaporSiswaGuru({ profil }: { profil: Profil }) {
   const [hasil, setHasil] = useState<HasilKuis[] | null>(null)
   const [galat, setGalat] = useState('')
 
   useEffect(() => {
-    if (!profil) return
     ambilHasil(profil)
       .then(setHasil)
       .catch(() => setGalat('Rapor gagal dimuat.'))
   }, [profil])
 
-  if (!profil) return null
   if (galat) return <p className="galat">{galat}</p>
   if (!hasil) return <p>Memuat rapor…</p>
-
-  const judul =
-    profil.peran === 'guru' ? 'Rekap Nilai Semua Siswa' : profil.peran === 'ortu' ? 'Rapor Anak' : 'Rapor Saya'
 
   // Progres siswa: berapa modul di kelasnya yang sudah dikerjakan.
   const modulKelas =
@@ -35,12 +180,9 @@ export default function Rapor() {
           .flatMap(([, d]) => d)
       : []
 
-  const urut = [...hasil].sort((a, b) => a.nama.localeCompare(b.nama) || b.waktu - a.waktu)
-  const rata = hasil.length ? Math.round(hasil.reduce((s, h) => s + persen(h), 0) / hasil.length) : 0
-
   return (
     <>
-      <h1>{judul}</h1>
+      <h1>{profil.peran === 'guru' ? 'Rekap Nilai Semua Siswa' : 'Rapor Saya'}</h1>
 
       {profil.peran === 'siswa' && firebaseAktif && (
         <p className="catatan">
@@ -54,7 +196,7 @@ export default function Rapor() {
           <span>latihan dikerjakan</span>
         </div>
         <div className="kartu">
-          <strong>{rata}</strong>
+          <strong>{rataRata(hasil)}</strong>
           <span>rata-rata nilai</span>
         </div>
         {profil.peran === 'siswa' && modulKelas.length > 0 && (
@@ -68,37 +210,16 @@ export default function Rapor() {
       </div>
 
       {hasil.length === 0 ? (
-        <p className="kosong">
-          {profil.peran === 'ortu' && !profil.anakUid ? 'Kode siswa anak belum diisi.' : 'Belum ada latihan yang dikerjakan.'}
-        </p>
+        <p className="kosong">Belum ada latihan yang dikerjakan.</p>
       ) : (
-        <table className="tabel">
-          <thead>
-            <tr>
-              {profil.peran !== 'siswa' && <th>Nama</th>}
-              <th>Kelas</th>
-              <th>Modul</th>
-              <th>Skor</th>
-              <th>Nilai</th>
-              <th>Tanggal</th>
-            </tr>
-          </thead>
-          <tbody>
-            {urut.map((h) => (
-              <tr key={`${h.uid}-${h.modulId}`}>
-                {profil.peran !== 'siswa' && <td>{h.nama}</td>}
-                <td>{h.kelas}</td>
-                <td>{cariModul(h.modulId)?.modul.judul ?? h.modulId}</td>
-                <td>
-                  {h.skor}/{h.total}
-                </td>
-                <td className={persen(h) >= 70 ? 'lulus' : 'remedi'}>{persen(h)}</td>
-                <td>{new Date(h.waktu).toLocaleDateString('id-ID')}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+        <TabelNilai hasil={hasil} denganNama={profil.peran !== 'siswa'} />
       )}
     </>
   )
+}
+
+export default function Rapor() {
+  const { profil } = useAuth()
+  if (!profil) return null
+  return profil.peran === 'ortu' ? <RaporOrtu profil={profil} /> : <RaporSiswaGuru profil={profil} />
 }

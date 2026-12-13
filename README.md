@@ -39,7 +39,7 @@ Semua materi ada di [`src/data/kurikulum.ts`](src/data/kurikulum.ts). Tambahkan 
 
 | Koleksi | Dokumen | Isi |
 |---|---|---|
-| `users` | `{uid}` | `nama`, `peran` (`siswa`/`guru`/`ortu`), `kelas`, `anakUid` |
+| `users` | `{uid}` | `nama`, `peran` (`siswa`/`guru`/`ortu`), `kelas`, `anakUids` (kode siswa anak, maks. 10) |
 | `hasil` | `{uid}_{modulId}` | `uid`, `nama`, `kelas`, `modulId`, `skor`, `total`, `waktu` |
 
 Jangan menyimpan data pribadi siswa di repositori ini; repo bersifat publik.

@@ -28,10 +28,10 @@ export async function simpanHasil(h: HasilKuis) {
   await setDoc(doc(db, 'hasil', `${h.uid}_${h.modulId}`), h)
 }
 
-// Siswa melihat nilainya sendiri, orang tua melihat nilai anaknya, guru melihat semua.
-export async function ambilHasil(profil: Profil): Promise<HasilKuis[]> {
-  const uidSasaran = profil.peran === 'siswa' ? profil.uid : profil.peran === 'ortu' ? profil.anakUid : null
-  if (profil.peran === 'ortu' && !uidSasaran) return []
+// Siswa melihat nilainya sendiri, orang tua melihat nilai satu anak yang dipilih, guru melihat semua.
+export async function ambilHasil(profil: Profil, uidAnak?: string): Promise<HasilKuis[]> {
+  const uidSasaran = profil.peran === 'siswa' ? profil.uid : profil.peran === 'ortu' ? uidAnak : null
+  if (profil.peran === 'ortu' && (!uidSasaran || !profil.anakUids?.includes(uidSasaran))) return []
 
   if (!firebaseAktif || !db) {
     const semua = bacaDemo()

@@ -23,7 +23,7 @@ export default function Masuk() {
       nama,
       peran,
       kelas: peran === 'siswa' ? kelas : undefined,
-      anakUid: peran === 'ortu' ? anak.trim() : undefined,
+      kodeAnak: peran === 'ortu' ? anak : undefined,
     }
     try {
       if (!firebaseAktif) masukDemo(data)
@@ -86,8 +86,11 @@ export default function Masuk() {
           )}
           {peran === 'ortu' && (
             <label>
-              {firebaseAktif ? 'Kode siswa anak (lihat di halaman Rapor anak)' : 'Nama anak'}
-              <input required value={anak} onChange={(e) => setAnak(e.target.value)} />
+              {firebaseAktif ? 'Kode siswa anak (opsional)' : 'Nama anak (opsional)'}
+              <input value={anak} onChange={(e) => setAnak(e.target.value)} />
+              <small className="petunjuk">
+                Boleh dikosongkan. Anak bisa dihubungkan nanti dari halaman Rapor, termasuk lebih dari satu anak.
+              </small>
             </label>
           )}
         </>

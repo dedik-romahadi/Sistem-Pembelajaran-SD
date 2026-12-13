@@ -307,3 +307,75 @@ a.kartu:hover {
   color: var(--merah);
   font-weight: 700;
 }
+
+.petunjuk {
+  font-weight: 400;
+  color: var(--abu);
+  font-size: 0.8rem;
+}
+
+.pilih-anak {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  background: #fff;
+  border: 2px solid #fcd34d;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.chip button {
+  background: none;
+  border: none;
+  font: inherit;
+  cursor: pointer;
+  padding: 0.35rem 0.4rem 0.35rem 0.9rem;
+}
+
+.chip button.lepas {
+  padding: 0.35rem 0.75rem 0.35rem 0.4rem;
+  color: var(--abu);
+}
+
+.chip.aktif {
+  background: var(--utama);
+  border-color: var(--utama);
+}
+
+.chip.aktif button {
+  color: #fff;
+  font-weight: 700;
+}
+
+.hubungkan {
+  background: #fff;
+  border-radius: 18px;
+  padding: 1rem 1.5rem 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.hubungkan h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1.15rem;
+}
+
+.hubungkan .baris {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.hubungkan input {
+  flex: 1;
+  min-width: 200px;
+  font: inherit;
+  padding: 0.5rem 0.7rem;
+  border: 2px solid #fcd34d;
+  border-radius: 10px;
+}

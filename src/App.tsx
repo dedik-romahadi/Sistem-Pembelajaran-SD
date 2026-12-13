@@ -16,7 +16,7 @@ function Kepala() {
   return (
     <header className="kepala">
       <Link to="/" className="logo">
-        🎒 Belajar SD
+        🎒 Ayo Belajar!
       </Link>
       <nav>
         {profil && <Link to="/rapor">Rapor</Link>}

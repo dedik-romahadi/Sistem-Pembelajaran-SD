@@ -5,7 +5,7 @@ import {
   signInWithEmailAndPassword,
   signOut,
 } from 'firebase/auth'
-import { doc, getDoc, setDoc } from 'firebase/firestore'
+import { arrayRemove, arrayUnion, doc, getDoc, setDoc, updateDoc } from 'firebase/firestore'
 import { auth, db, firebaseAktif } from './firebase'
 
 export type Peran = 'siswa' | 'guru' | 'ortu'
@@ -15,10 +15,10 @@ export type Profil = {
   nama: string
   peran: Peran
   kelas?: number // untuk siswa
-  anakUid?: string // untuk orang tua: kode siswa anaknya
+  anakUids?: string[] // untuk orang tua: kode siswa anak-anaknya (boleh kosong)
 }
 
-type DataDaftar = { nama: string; peran: Peran; kelas?: number; anakUid?: string }
+type DataDaftar = { nama: string; peran: Peran; kelas?: number; kodeAnak?: string }
 
 type AuthNilai = {
   profil: Profil | null
@@ -27,13 +27,30 @@ type AuthNilai = {
   daftar: (email: string, sandi: string, data: DataDaftar) => Promise<void>
   masukDemo: (data: DataDaftar) => void
   keluar: () => Promise<void>
+  hubungkanAnak: (kode: string) => Promise<void>
+  lepasAnak: (uid: string) => Promise<void>
 }
 
 const AuthContext = createContext<AuthNilai | null>(null)
 const KUNCI_DEMO = 'sd-demo-profil'
+export const MAKS_ANAK = 10
 
 function uidDemo(nama: string) {
   return 'demo-' + nama.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-')
+}
+
+// Profil lama menyimpan satu `anakUid`; ubah ke bentuk daftar `anakUids`.
+function normalkan(data: Record<string, unknown>, uid: string): Profil {
+  const p = { uid, ...data } as Profil & { anakUid?: string }
+  if (p.anakUid) {
+    p.anakUids = Array.from(new Set([...(p.anakUids ?? []), p.anakUid]))
+    delete p.anakUid
+  }
+  return p
+}
+
+function bersihkanKode(kode: string) {
+  return kode.trim()
 }
 
 export function AuthProvider({ children }: { children: ReactNode }) {
@@ -41,7 +58,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [profil, setProfil] = useState<Profil | null>(() => {
     if (firebaseAktif) return null
     const tersimpan = localStorage.getItem(KUNCI_DEMO)
-    return tersimpan ? (JSON.parse(tersimpan) as Profil) : null
+    if (!tersimpan) return null
+    const data = JSON.parse(tersimpan) as Profil
+    return normalkan(data, data.uid)
   })
   const [memuat, setMemuat] = useState(firebaseAktif)
 
@@ -53,11 +72,36 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         setProfil(null)
       } else {
         const snap = await getDoc(doc(firestore, 'users', pengguna.uid))
-        setProfil(snap.exists() ? ({ uid: pengguna.uid, ...snap.data() } as Profil) : null)
+        setProfil(snap.exists() ? normalkan(snap.data(), pengguna.uid) : null)
       }
       setMemuat(false)
     })
   }, [])
+
+  function simpanDemo(p: Profil) {
+    localStorage.setItem(KUNCI_DEMO, JSON.stringify(p))
+    setProfil(p)
+  }
+
+  async function ubahDaftarAnak(tambah: string | null, lepas: string | null) {
+    if (!profil || profil.peran !== 'ortu') throw new Error('Hanya akun orang tua yang bisa menghubungkan anak.')
+    const sekarang = profil.anakUids ?? []
+    let baru = sekarang
+    if (tambah) {
+      if (sekarang.includes(tambah)) throw new Error('Anak ini sudah terhubung.')
+      if (sekarang.length >= MAKS_ANAK) throw new Error(`Maksimal ${MAKS_ANAK} anak per akun.`)
+      baru = [...sekarang, tambah]
+    }
+    if (lepas) baru = sekarang.filter((u) => u !== lepas)
+
+    if (!firebaseAktif || !db) {
+      simpanDemo({ ...profil, anakUids: baru })
+      return
+    }
+    const ref = doc(db, 'users', profil.uid)
+    await updateDoc(ref, { anakUids: tambah ? arrayUnion(tambah) : arrayRemove(lepas) })
+    setProfil({ ...profil, anakUids: baru })
+  }
 
   const nilai: AuthNilai = {
     profil,
@@ -71,22 +115,37 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       // Akun guru tidak bisa dibuat sendiri; peran guru diberikan admin di Firestore.
       if (data.peran === 'guru') throw new Error('Akun guru dibuat oleh admin sekolah.')
       const kred = await createUserWithEmailAndPassword(auth, email, sandi)
-      const baru = { ...data }
-      if (baru.kelas === undefined) delete baru.kelas
-      if (!baru.anakUid) delete baru.anakUid
+      const baru: Omit<Profil, 'uid'> = { nama: data.nama, peran: data.peran }
+      if (data.peran === 'siswa' && data.kelas !== undefined) baru.kelas = data.kelas
+      if (data.peran === 'ortu') {
+        const kode = bersihkanKode(data.kodeAnak ?? '')
+        baru.anakUids = kode ? [kode] : []
+      }
       await setDoc(doc(db, 'users', kred.user.uid), baru)
       setProfil({ uid: kred.user.uid, ...baru })
     },
     masukDemo(data) {
-      const p: Profil = { uid: uidDemo(data.nama), ...data }
-      if (p.peran === 'ortu' && p.anakUid) p.anakUid = uidDemo(p.anakUid)
-      localStorage.setItem(KUNCI_DEMO, JSON.stringify(p))
-      setProfil(p)
+      const p: Profil = { uid: uidDemo(data.nama), nama: data.nama, peran: data.peran }
+      if (data.peran === 'siswa') p.kelas = data.kelas
+      if (data.peran === 'ortu') {
+        const kode = bersihkanKode(data.kodeAnak ?? '')
+        p.anakUids = kode ? [uidDemo(kode)] : []
+      }
+      simpanDemo(p)
     },
     async keluar() {
       if (auth) await signOut(auth)
       localStorage.removeItem(KUNCI_DEMO)
       setProfil(null)
+    },
+    async hubungkanAnak(kode) {
+      const bersih = bersihkanKode(kode)
+      if (!bersih) throw new Error('Kode siswa belum diisi.')
+      // Di mode demo, "kode" anak adalah namanya.
+      await ubahDaftarAnak(firebaseAktif ? bersih : uidDemo(bersih), null)
+    },
+    async lepasAnak(uid) {
+      await ubahDaftarAnak(null, uid)
     },
   }
 

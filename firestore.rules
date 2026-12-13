@@ -1,6 +1,7 @@
 rules_version = '2';
 
-// Aturan keamanan Firestore. Terapkan dengan: firebase deploy --only firestore:rules
+// Aturan keamanan Firestore. Terapkan lewat Console (Firestore → Rules → Publish)
+// atau: firebase deploy --only firestore:rules
 // Peran 'guru' TIDAK bisa dipilih sendiri; admin mengubah field `peran` di Firebase Console.
 service cloud.firestore {
   match /databases/{database}/documents {
@@ -9,20 +10,32 @@ service cloud.firestore {
     function profil() { return get(/databases/$(database)/documents/users/$(request.auth.uid)).data; }
     function guru() { return masuk() && profil().peran == 'guru'; }
 
+    // Orang tua menyimpan kode siswa anaknya di `anakUids` (maks. 10 anak).
+    function daftarAnakSah(data) {
+      return !('anakUids' in data) || (data.anakUids is list && data.anakUids.size() <= 10);
+    }
+    function anakDariOrtu(uidSiswa) {
+      let p = profil();
+      return p.peran == 'ortu'
+        && (uidSiswa in p.get('anakUids', []) || p.get('anakUid', '') == uidSiswa);
+    }
+
     match /users/{uid} {
       allow read: if masuk() && (request.auth.uid == uid || guru());
       allow create: if masuk() && request.auth.uid == uid
-        && request.resource.data.peran in ['siswa', 'ortu'];
-      // Pengguna boleh mengubah profilnya, tetapi tidak boleh mengganti peran.
+        && request.resource.data.peran in ['siswa', 'ortu']
+        && daftarAnakSah(request.resource.data);
+      // Pengguna boleh mengubah profilnya (mis. menghubungkan anak), tetapi tidak boleh mengganti peran.
       allow update: if masuk() && request.auth.uid == uid
-        && request.resource.data.peran == resource.data.peran;
+        && request.resource.data.peran == resource.data.peran
+        && daftarAnakSah(request.resource.data);
     }
 
     match /hasil/{id} {
       allow read: if masuk() && (
         resource.data.uid == request.auth.uid
         || guru()
-        || (profil().peran == 'ortu' && profil().anakUid == resource.data.uid)
+        || anakDariOrtu(resource.data.uid)
       );
       // Hanya siswa yang menulis nilainya sendiri, dengan id dokumen `${uid}_${modulId}`.
       allow write: if masuk() && profil().peran == 'siswa'
