@@ -1,6 +1,7 @@
 import { useEffect, useState, type FormEvent } from 'react'
 import { cariModul, MODUL } from '../data/kurikulum'
 import { MAKS_ANAK, useAuth, type Profil } from '../lib/auth'
+import { pesanGalat } from '../lib/pesanGalat'
 import { firebaseAktif } from '../lib/firebase'
 import { ambilHasil, type HasilKuis } from '../lib/hasil'
 
@@ -51,6 +52,7 @@ function RaporOrtu({ profil }: { profil: Profil }) {
   const [kode, setKode] = useState('')
   const [pesan, setPesan] = useState('')
   const [galat, setGalat] = useState('')
+  const [memproses, setMemproses] = useState(false)
 
   useEffect(() => {
     Promise.all((profil.anakUids ?? []).map((u) => ambilHasil(profil, u)))
@@ -65,14 +67,18 @@ function RaporOrtu({ profil }: { profil: Profil }) {
 
   async function tambah(e: FormEvent) {
     e.preventDefault()
+    if (memproses) return
     setGalat('')
     setPesan('')
+    setMemproses(true)
     try {
       await hubungkanAnak(kode)
       setKode('')
       setPesan('Anak berhasil dihubungkan.')
     } catch (err) {
-      setGalat(err instanceof Error ? err.message : 'Gagal menghubungkan anak.')
+      setGalat(pesanGalat(err))
+    } finally {
+      setMemproses(false)
     }
   }
 
@@ -80,10 +86,13 @@ function RaporOrtu({ profil }: { profil: Profil }) {
     if (!window.confirm(`Lepaskan ${nama} dari akun ini? Nilai anak tidak terhapus.`)) return
     setGalat('')
     setPesan('')
+    setMemproses(true)
     try {
       await lepasAnak(uid)
     } catch (err) {
-      setGalat(err instanceof Error ? err.message : 'Gagal melepas anak.')
+      setGalat(pesanGalat(err))
+    } finally {
+      setMemproses(false)
     }
   }
 
@@ -98,7 +107,7 @@ function RaporOrtu({ profil }: { profil: Profil }) {
               <button role="tab" aria-selected={u === aktif} onClick={() => setDipilih(u)}>
                 {namaAnak(u, i)}
               </button>
-              <button className="lepas" aria-label={`Lepaskan ${namaAnak(u, i)}`} onClick={() => void lepas(u, namaAnak(u, i))}>
+              <button className="lepas" disabled={memproses} aria-label={`Lepaskan ${namaAnak(u, i)}`} onClick={() => void lepas(u, namaAnak(u, i))}>
                 ×
               </button>
             </span>
@@ -147,8 +156,15 @@ function RaporOrtu({ profil }: { profil: Profil }) {
               value={kode}
               onChange={(e) => setKode(e.target.value)}
             />
-            <button className="tombol" type="submit">
-              Hubungkan
+            <button className="tombol" type="submit" disabled={memproses}>
+              {memproses ? (
+                <>
+                  <span className="pemutar" aria-hidden="true" />
+                  Menghubungkan…
+                </>
+              ) : (
+                'Hubungkan'
+              )}
             </button>
           </div>
         </form>

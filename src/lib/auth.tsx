@@ -72,7 +72,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         setProfil(null)
       } else {
         const snap = await getDoc(doc(firestore, 'users', pengguna.uid))
-        setProfil(snap.exists() ? normalkan(snap.data(), pengguna.uid) : null)
+        // Saat baru daftar, dokumen profil bisa belum tersimpan ketika ini berjalan;
+        // pertahankan profil yang sudah diisi oleh daftar().
+        setProfil((lama) =>
+          snap.exists() ? normalkan(snap.data(), pengguna.uid) : lama?.uid === pengguna.uid ? lama : null,
+        )
       }
       setMemuat(false)
     })

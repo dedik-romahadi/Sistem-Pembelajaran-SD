@@ -379,3 +379,33 @@ a.kartu:hover {
   border: 2px solid #fcd34d;
   border-radius: 10px;
 }
+
+/* Indikator memproses pada tombol */
+.tombol:disabled:has(.pemutar) {
+  opacity: 0.85;
+  cursor: progress;
+}
+
+.pemutar {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-right: 0.5em;
+  vertical-align: -0.15em;
+  border: 0.18em solid rgba(255, 255, 255, 0.4);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: putar 0.7s linear infinite;
+}
+
+@keyframes putar {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pemutar {
+    animation-duration: 2s;
+  }
+}

@@ -2,6 +2,7 @@ import { useState, type FormEvent } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { DAFTAR_KELAS } from '../data/kurikulum'
 import { useAuth, type Peran } from '../lib/auth'
+import { pesanGalat } from '../lib/pesanGalat'
 import { firebaseAktif } from '../lib/firebase'
 
 export default function Masuk() {
@@ -15,10 +16,13 @@ export default function Masuk() {
   const [kelas, setKelas] = useState(1)
   const [anak, setAnak] = useState('')
   const [galat, setGalat] = useState('')
+  const [memproses, setMemproses] = useState(false)
 
   async function kirim(e: FormEvent) {
     e.preventDefault()
+    if (memproses) return
     setGalat('')
+    setMemproses(true)
     const data = {
       nama,
       peran,
@@ -31,7 +35,8 @@ export default function Masuk() {
       else await daftar(email, sandi, data)
       navigasi('/')
     } catch (err) {
-      setGalat(err instanceof Error ? err.message : 'Terjadi kesalahan.')
+      setGalat(pesanGalat(err))
+      setMemproses(false)
     }
   }
 
@@ -40,7 +45,7 @@ export default function Masuk() {
   const peranTersedia: Peran[] = firebaseAktif ? ['siswa', 'ortu'] : ['siswa', 'guru', 'ortu']
 
   return (
-    <form className="formulir" onSubmit={(e) => void kirim(e)}>
+    <form className="formulir" onSubmit={(e) => void kirim(e)} aria-busy={memproses}>
       <h1>{mode === 'masuk' ? 'Masuk' : firebaseAktif ? 'Daftar Akun' : 'Masuk (Mode Demo)'}</h1>
 
       {firebaseAktif && (
@@ -97,12 +102,23 @@ export default function Masuk() {
       )}
 
       {galat && <p className="galat">{galat}</p>}
-      <button className="tombol" type="submit">
-        {mode === 'masuk' ? 'Masuk' : firebaseAktif ? 'Daftar' : 'Mulai'}
+      <button className="tombol" type="submit" disabled={memproses}>
+        {memproses ? (
+          <>
+            <span className="pemutar" aria-hidden="true" />
+            {mode === 'masuk' ? 'Sedang masuk…' : 'Membuat akun…'}
+          </>
+        ) : mode === 'masuk' ? (
+          'Masuk'
+        ) : firebaseAktif ? (
+          'Daftar'
+        ) : (
+          'Mulai'
+        )}
       </button>
 
       {firebaseAktif && (
-        <button type="button" className="tautan" onClick={() => setMode(mode === 'masuk' ? 'daftar' : 'masuk')}>
+        <button type="button" className="tautan" disabled={memproses} onClick={() => setMode(mode === 'masuk' ? 'daftar' : 'masuk')}>
           {mode === 'masuk' ? 'Belum punya akun? Daftar' : 'Sudah punya akun? Masuk'}
         </button>
       )}
