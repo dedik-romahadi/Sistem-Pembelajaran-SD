@@ -35,7 +35,10 @@ export default function HalamanModul() {
       total: modul.kuis.length,
       waktu: Date.now(),
     })
-    return r.terbaikBaru ? 'Bintang tersimpan di rapor. ✅' : 'Nilai terbaikmu sebelumnya tetap disimpan. Ayo coba lagi!'
+    if (!r.terbaikBaru) return 'Nilai terbaikmu sebelumnya tetap disimpan. Ayo coba lagi!'
+    return r.antre
+      ? 'Bintang disimpan di perangkat dan dikirim ke rapor saat internet tersambung. 📶'
+      : 'Bintang tersimpan di rapor. ✅'
   }
 
   return (

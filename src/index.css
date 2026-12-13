@@ -1335,3 +1335,38 @@ a.kartu-3d:active {
 .kuis-hasil {
   scroll-margin-top: 90px;
 }
+
+/* ===== Aplikasi (PWA) ===== */
+.pita-offline {
+  background: #334155;
+  color: #fff;
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.35rem 0.75rem;
+}
+
+.kabar-aplikasi {
+  position: fixed;
+  left: 50%;
+  bottom: 1rem;
+  translate: -50% 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: calc(100vw - 2rem);
+  background: #1e293b;
+  color: #fff;
+  font-weight: 700;
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.2);
+  animation: naik 0.3s ease-out both;
+}
+
+.kabar-aplikasi .tautan {
+  color: #fde68a;
+}

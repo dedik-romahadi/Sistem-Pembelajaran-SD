@@ -1,12 +1,5 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react'
-import {
-  createUserWithEmailAndPassword,
-  onAuthStateChanged,
-  signInWithEmailAndPassword,
-  signOut,
-} from 'firebase/auth'
-import { arrayRemove, arrayUnion, doc, getDoc, setDoc, updateDoc } from 'firebase/firestore'
-import { auth, db, firebaseAktif } from './firebase'
+import { firebaseAktif, muatFirebase, tulisLatar } from './firebase'
 import { tanggalLokal } from './nilai'
 
 export type Peran = 'siswa' | 'guru' | 'ortu'
@@ -69,21 +62,31 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [memuat, setMemuat] = useState(firebaseAktif)
 
   useEffect(() => {
-    if (!auth || !db) return
-    const firestore = db
-    return onAuthStateChanged(auth, async (pengguna) => {
-      if (!pengguna) {
-        setProfil(null)
-      } else {
-        const snap = await getDoc(doc(firestore, 'users', pengguna.uid))
-        // Saat baru daftar, dokumen profil bisa belum tersimpan ketika ini berjalan;
-        // pertahankan profil yang sudah diisi oleh daftar().
-        setProfil((lama) =>
-          snap.exists() ? normalkan(snap.data(), pengguna.uid) : lama?.uid === pengguna.uid ? lama : null,
-        )
-      }
-      setMemuat(false)
+    if (!firebaseAktif) return
+    let berhenti: (() => void) | undefined
+    let batal = false
+    void muatFirebase().then((fb) => {
+      if (batal) return
+      berhenti = fb.onAuthStateChanged(fb.auth, async (pengguna) => {
+        if (!pengguna) {
+          setProfil(null)
+        } else {
+          const ref = fb.doc(fb.db, 'users', pengguna.uid)
+          // Offline: pakai salinan profil di cache perangkat.
+          const snap = await fb.getDoc(ref).catch(() => fb.getDocFromCache(ref)).catch(() => null)
+          // Saat baru daftar, dokumen profil bisa belum tersimpan ketika ini berjalan;
+          // pertahankan profil yang sudah diisi oleh daftar().
+          setProfil((lama) =>
+            snap?.exists() ? normalkan(snap.data(), pengguna.uid) : lama?.uid === pengguna.uid ? lama : null,
+          )
+        }
+        setMemuat(false)
+      })
     })
+    return () => {
+      batal = true
+      berhenti?.()
+    }
   }, [])
 
   function simpanDemo(p: Profil) {
@@ -102,12 +105,13 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     }
     if (lepas) baru = sekarang.filter((u) => u !== lepas)
 
-    if (!firebaseAktif || !db) {
+    if (!firebaseAktif) {
       simpanDemo({ ...profil, anakUids: baru })
       return
     }
-    const ref = doc(db, 'users', profil.uid)
-    await updateDoc(ref, { anakUids: tambah ? arrayUnion(tambah) : arrayRemove(lepas) })
+    const fb = await muatFirebase()
+    const ref = fb.doc(fb.db, 'users', profil.uid)
+    await fb.updateDoc(ref, { anakUids: tambah ? fb.arrayUnion(tambah) : fb.arrayRemove(lepas) })
     setProfil({ ...profil, anakUids: baru })
   }
 
@@ -115,21 +119,21 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     profil,
     memuat,
     async masuk(email, sandi) {
-      if (!auth) throw new Error('Firebase belum dikonfigurasi.')
-      await signInWithEmailAndPassword(auth, email, sandi)
+      const fb = await muatFirebase()
+      await fb.signInWithEmailAndPassword(fb.auth, email, sandi)
     },
     async daftar(email, sandi, data) {
-      if (!auth || !db) throw new Error('Firebase belum dikonfigurasi.')
       // Akun guru tidak bisa dibuat sendiri; peran guru diberikan admin di Firestore.
       if (data.peran === 'guru') throw new Error('Akun guru dibuat oleh admin sekolah.')
-      const kred = await createUserWithEmailAndPassword(auth, email, sandi)
+      const fb = await muatFirebase()
+      const kred = await fb.createUserWithEmailAndPassword(fb.auth, email, sandi)
       const baru: Omit<Profil, 'uid'> = { nama: data.nama, peran: data.peran }
       if (data.peran === 'siswa' && data.kelas !== undefined) baru.kelas = data.kelas
       if (data.peran === 'ortu') {
         const kode = bersihkanKode(data.kodeAnak ?? '')
         baru.anakUids = kode ? [kode] : []
       }
-      await setDoc(doc(db, 'users', kred.user.uid), baru)
+      await fb.setDoc(fb.doc(fb.db, 'users', kred.user.uid), baru)
       setProfil({ uid: kred.user.uid, ...baru })
     },
     masukDemo(data) {
@@ -142,7 +146,10 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       simpanDemo(p)
     },
     async keluar() {
-      if (auth) await signOut(auth)
+      if (firebaseAktif) {
+        const fb = await muatFirebase()
+        await fb.signOut(fb.auth)
+      }
       localStorage.removeItem(KUNCI_DEMO)
       setProfil(null)
     },
@@ -163,12 +170,14 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       const kemarin = tanggalLokal(new Date(Date.now() - 864e5))
       const streakHari = profil.streakTerakhir === kemarin ? (profil.streakHari ?? 0) + 1 : 1
       const baru = { ...profil, streakHari, streakTerakhir: hariIni }
-      if (!firebaseAktif || !db) {
+      if (!firebaseAktif) {
         simpanDemo(baru)
         return
       }
-      await updateDoc(doc(db, 'users', profil.uid), { streakHari, streakTerakhir: hariIni })
+      const fb = await muatFirebase()
+      // Tetap tercatat walau offline: terkirim otomatis saat tersambung.
       setProfil(baru)
+      await tulisLatar(fb.updateDoc(fb.doc(fb.db, 'users', profil.uid), { streakHari, streakTerakhir: hariIni }))
     },
   }
 

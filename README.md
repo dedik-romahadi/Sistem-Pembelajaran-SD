@@ -15,7 +15,13 @@ Dibangun dengan Vite + React + TypeScript, data akun dan nilai di Firebase, disa
 - **Rapor & progres**: siswa melihat nilai, bintang, dan lencananya; orang tua melihat nilai anaknya;
   guru melihat rekap semua siswa.
 
-Aset pihak ketiga: font Nunito (SIL OFL 1.1, lewat `@fontsource-variable/nunito`), `canvas-confetti` (ISC).
+- **Bisa dipasang & dipakai offline (PWA)**: tombol 📲 Pasang (Chrome/Edge), atau *Add to Home Screen* di iPhone.
+  Semua halaman, materi, dan latihan tersimpan di perangkat sejak kunjungan pertama; nilai yang dikerjakan saat
+  offline disimpan di cache Firestore dan dikirim otomatis saat tersambung. Versi baru tidak dimuat paksa:
+  muncul ajakan *Muat Ulang*.
+- **Ringan**: pustaka Firebase dimuat terpisah di latar belakang, halaman selain beranda dimuat saat dibuka.
+
+Aset pihak ketiga: font Nunito (SIL OFL 1.1, lewat `@fontsource-variable/nunito`), `canvas-confetti` (ISC), `vite-plugin-pwa` (MIT). Ikon aplikasi dan maskot Owi dibuat sendiri.
 
 ## Menjalankan di komputer
 

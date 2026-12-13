@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useState, type ReactNode } from 'react'
 import { HashRouter, Link, Navigate, NavLink, Route, Routes, useLocation, useNavigate } from 'react-router-dom'
+import { PembaruAplikasi, PitaOffline, TombolPasang } from './components/Aplikasi'
 import { Owi } from './components/Maskot'
 import { AuthProvider, useAuth } from './lib/auth'
 import { firebaseAktif } from './lib/firebase'
@@ -63,6 +64,7 @@ function Kepala() {
             </span>
           </>
         )}
+        <TombolPasang />
         <TombolSuara />
         {profil && <NavLink to="/rapor">Rapor</NavLink>}
         {profil ? (
@@ -142,7 +144,9 @@ export default function App() {
           </div>
           <Kepala />
           {!firebaseAktif && <div className="pita-demo">Mode demo: data hanya tersimpan di peramban ini.</div>}
+          <PitaOffline />
           <Isi />
+          <PembaruAplikasi />
         </HashRouter>
       </ProgresProvider>
     </AuthProvider>

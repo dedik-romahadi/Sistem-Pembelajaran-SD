@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { useAuth } from './auth'
-import { ambilHasil, simpanHasil, type HasilKuis } from './hasil'
+import { ambilHasil, simpanHasil, type HasilKuis, type HasilSimpan } from './hasil'
 import { hitungBintang, streakSaatIni } from './nilai'
 
 // Progres siswa yang sedang masuk: nilai terbaik per modul, bintang, dan streak.
@@ -10,7 +10,7 @@ type ProgresNilai = {
   bintangModul: (modulId: string) => number
   totalBintang: number
   streak: number
-  catat: (h: HasilKuis) => Promise<{ terbaikBaru: boolean; tersimpan: HasilKuis }>
+  catat: (h: HasilKuis) => Promise<HasilSimpan>
 }
 
 const ProgresContext = createContext<ProgresNilai | null>(null)
