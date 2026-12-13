@@ -30,8 +30,15 @@ export async function simpanHasil(h: HasilKuis): Promise<{ tersimpan: HasilKuis;
     return { tersimpan: h, terbaikBaru: true }
   }
   const ref = doc(db, 'hasil', `${h.uid}_${h.modulId}`)
-  const snap = await getDoc(ref)
-  const lama = snap.exists() ? (snap.data() as HasilKuis) : null
+  // Aturan Firestore menolak membaca dokumen yang belum ada (resource == null),
+  // jadi galat izin di sini berarti siswa belum punya nilai untuk modul ini.
+  let lama: HasilKuis | null = null
+  try {
+    const snap = await getDoc(ref)
+    lama = snap.exists() ? (snap.data() as HasilKuis) : null
+  } catch (err) {
+    if ((err as { code?: string }).code !== 'permission-denied') throw err
+  }
   if (lama && lama.skor > h.skor) return { tersimpan: lama, terbaikBaru: false }
   await setDoc(ref, h)
   return { tersimpan: h, terbaikBaru: true }
