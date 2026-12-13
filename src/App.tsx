@@ -12,6 +12,7 @@ import Beranda from './pages/Beranda'
 const HalamanKelas = lazy(() => import('./pages/HalamanKelas'))
 const HalamanMapel = lazy(() => import('./pages/HalamanMapel'))
 const HalamanModul = lazy(() => import('./pages/HalamanModul'))
+const HalamanUlang = lazy(() => import('./pages/HalamanUlang'))
 const Masuk = lazy(() => import('./pages/Masuk'))
 const Rapor = lazy(() => import('./pages/Rapor'))
 
@@ -115,6 +116,7 @@ function Isi() {
           <Route path="/" element={<Beranda />} />
           <Route path="/kelas/:kelas" element={<HalamanKelas />} />
           <Route path="/kelas/:kelas/:mapel" element={<HalamanMapel />} />
+          <Route path="/kelas/:kelas/:mapel/ulang" element={<HalamanUlang />} />
           <Route path="/modul/:id" element={<HalamanModul />} />
           <Route path="/masuk" element={<Masuk />} />
           <Route

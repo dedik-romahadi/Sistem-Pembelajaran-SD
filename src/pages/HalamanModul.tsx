@@ -6,6 +6,7 @@ import { Kuis } from '../components/Kuis'
 import { OwiBicara } from '../components/Maskot'
 import { TombolBaca } from '../components/TombolBaca'
 import { cariModul } from '../data/kurikulum'
+import { catatJawaban, useSoalSalah } from '../lib/ulang'
 import { useAuth } from '../lib/auth'
 import { useProgres } from '../lib/progres'
 import { bunyi } from '../lib/suara'
@@ -15,12 +16,14 @@ export default function HalamanModul() {
   const { profil } = useAuth()
   const { bintangModul, catat } = useProgres()
   const navigasi = useNavigate()
-  const [mulai, setMulai] = useState(false)
+  const [mulai, setMulai] = useState<'penuh' | 'ulang' | null>(null)
+  const idSalah = useSoalSalah()
   const data = id ? cariModul(id) : null
 
   if (!data) return <p>Modul tidak ditemukan.</p>
   const { modul, kelas, mapel } = data
   const terbaik = bintangModul(modul.id)
+  const soalSalah = modul.kuis.filter((s) => s.id && idSalah.includes(s.id))
 
   async function simpan(skor: number): Promise<string> {
     if (profil?.peran !== 'siswa') {
@@ -48,7 +51,7 @@ export default function HalamanModul() {
         <Link to={`/kelas/${kelas}/${mapel.id}`}>{mapel.nama}</Link>
       </p>
       <h1 className="judul-mapel">
-        <span className="ikon-mapel">{mapel.ikon}</span> {modul.judul}
+        <span className="ikon-mapel">{modul.gambar ?? mapel.ikon}</span> {modul.judul}
       </h1>
 
       <section className="materi kartu-polos">
@@ -66,8 +69,10 @@ export default function HalamanModul() {
       <section className="kuis kartu-polos">
         {mulai ? (
           <Kuis
-            soal={modul.kuis}
-            onSelesai={simpan}
+            key={mulai}
+            soal={mulai === 'ulang' ? soalSalah : modul.kuis}
+            onSelesai={mulai === 'penuh' ? simpan : undefined}
+            onJawab={(s, benar) => s.id && catatJawaban(profil?.uid, s.id, benar)}
             onKembali={() => navigasi(`/kelas/${kelas}/${mapel.id}`)}
           />
         ) : (
@@ -80,15 +85,28 @@ export default function HalamanModul() {
               </p>
               {terbaik > 0 && <Bintang jumlah={terbaik} />}
             </OwiBicara>
-            <button
-              className="tombol tombol-besar"
-              onClick={() => {
-                bunyi('klik')
-                setMulai(true)
-              }}
-            >
-              {terbaik ? 'Ulangi Latihan 🔁' : 'Mulai Latihan 🚀'}
-            </button>
+            <div className="baris-tombol">
+              <button
+                className="tombol tombol-besar"
+                onClick={() => {
+                  bunyi('klik')
+                  setMulai('penuh')
+                }}
+              >
+                {terbaik ? 'Ulangi Latihan 🔄' : 'Mulai Latihan 🚀'}
+              </button>
+              {soalSalah.length > 0 && (
+                <button
+                  className="tombol tombol-besar tombol-ulang"
+                  onClick={() => {
+                    bunyi('klik')
+                    setMulai('ulang')
+                  }}
+                >
+                  🔁 Ulangi {soalSalah.length} Soal yang Salah
+                </button>
+              )}
+            </div>
           </div>
         )}
       </section>

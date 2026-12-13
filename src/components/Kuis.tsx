@@ -1,5 +1,13 @@
-import { useEffect, useRef, useState } from 'react'
-import type { Soal } from '../data/kurikulum'
+import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react'
+import type {
+  Gerak,
+  Soal,
+  SoalBenarSalah,
+  SoalIsian,
+  SoalKetuk,
+  SoalPasangkan,
+  SoalPilihan,
+} from '../data/kurikulum'
 import { hitungBintang } from '../lib/nilai'
 import { bunyi, hentikanBacaan } from '../lib/suara'
 import { Bintang } from './Bintang'
@@ -9,6 +17,23 @@ import { TombolBaca } from './TombolBaca'
 const HURUF = ['A', 'B', 'C', 'D', 'E']
 const PUJIAN = ['Hebat! 🎉', 'Pintar sekali! ⭐', 'Betul! Kamu keren! 👏', 'Mantap! 💪']
 const SEMANGAT = ['Belum tepat, tidak apa-apa!', 'Hampir! Ayo coba pahami lagi.', 'Tetap semangat, ya!']
+const GERAK: Gerak[] = ['melayang', 'goyang', 'lompat', 'denyut']
+
+const LABEL_JENIS: Record<string, string> = {
+  pilihan: '🔘 Pilihan Ganda',
+  gambar: '🖼️ Pilih Gambar',
+  benarSalah: '⚖️ Benar atau Salah?',
+  isian: '⌨️ Isian Singkat',
+  susun: '🧩 Susun Kata',
+  urutkan: '🔢 Urutkan',
+  pasangkan: '🔗 Pasangkan',
+  ketuk: '👆 Temukan Kesalahan',
+}
+
+function jenisSoal(s: Soal) {
+  if (s.jenis && s.jenis !== 'pilihan') return s.jenis
+  return s.ikonPilihan ? 'gambar' : 'pilihan'
+}
 
 async function konfeti() {
   const { default: confetti } = await import('canvas-confetti')
@@ -22,28 +47,107 @@ function acak<T>(daftar: T[]) {
   return daftar[Math.floor(Math.random() * daftar.length)]
 }
 
-export function Kuis({
-  soal,
-  onSelesai,
-  onKembali,
-}: {
+// Urutan acak 0..n-1 yang tidak sama dengan urutan aslinya.
+function kocok(n: number) {
+  const urut = [...Array(n).keys()]
+  if (n < 2) return urut
+  for (;;) {
+    for (let i = n - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1))
+      ;[urut[i], urut[j]] = [urut[j], urut[i]]
+    }
+    if (urut.some((x, i) => x !== i)) return urut
+  }
+}
+
+// Huruf besar/kecil, spasi berlebih, spasi di sekitar tanda hubung, dan titik di akhir diabaikan.
+function normalkan(t: string) {
+  return t
+    .toLowerCase()
+    .trim()
+    .replace(/\s*-\s*/g, '-')
+    .replace(/\s+/g, ' ')
+    .replace(/[.!]+$/, '')
+}
+
+function teksJawaban(s: Soal): string {
+  switch (s.jenis) {
+    case 'susun':
+      return s.kata.join(' ')
+    case 'urutkan':
+      return s.langkah.map((l, i) => `${i + 1}) ${l}`).join('  ')
+    case 'benarSalah':
+      return s.jawaban ? 'Benar' : 'Salah'
+    case 'isian':
+      return s.jawaban[0]
+    case 'pasangkan':
+      return s.pasangan.map(([a, b]) => `${a} – ${b}`).join('; ')
+    case 'ketuk':
+      return `"${s.kalimat.split(' ')[s.salah]}" seharusnya "${s.perbaikan}"`
+    default:
+      return s.pilihan[s.jawaban]
+  }
+}
+
+function teksDibacakan(s: Soal): string {
+  const awal = s.bacaan ? `${s.bacaan.replace(/\n/g, '. ')}. ` : ''
+  switch (s.jenis) {
+    case 'susun':
+      return `${awal}${s.pertanyaan} Kata-katanya: ${s.kata.join(', ')}.`
+    case 'urutkan':
+      return `${awal}${s.pertanyaan} ${s.langkah.join(' ')}`
+    case 'benarSalah':
+      return `${awal}Benar atau salah? ${s.pertanyaan}`
+    case 'isian':
+      return `${awal}${s.pertanyaan.replace(/\.\.\.+/g, 'titik-titik')}`
+    case 'pasangkan':
+      return `${awal}${s.pertanyaan} ${s.pasangan.map(([a]) => a).join(', ')}.`
+    case 'ketuk':
+      return `${awal}${s.pertanyaan} ${s.kalimat}`
+    default:
+      return `${awal}${s.pertanyaan}. Pilihan: ${s.pilihan.map((p, i) => `${HURUF[i]}, ${p}`).join('. ')}.`
+  }
+}
+
+function Ilustrasi({ soal, nomor }: { soal: Soal; nomor: number }) {
+  if (!soal.gambar) return null
+  const gerak = soal.gerak ?? GERAK[nomor % GERAK.length]
+  return (
+    <div className={`ilustrasi gerak-${gerak}`} aria-hidden="true">
+      {[...new Intl.Segmenter('id', { granularity: 'grapheme' }).segment(soal.gambar)].map((g, i) => (
+        <span key={i} style={{ animationDelay: `${i * 0.18}s` }}>
+          {g.segment}
+        </span>
+      ))}
+    </div>
+  )
+}
+
+type Props = {
   soal: Soal[]
-  onSelesai: (skor: number) => Promise<string>
+  // Ada = latihan penuh yang nilainya disimpan. Tidak ada = latihan ulang (nilai tidak disimpan).
+  onSelesai?: (skor: number) => Promise<string>
+  onJawab?: (soal: Soal, benar: boolean) => void
   onKembali: () => void
-}) {
+  labelKembali?: string
+}
+
+export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚 Pilih Modul Lain' }: Props) {
+  const [daftar, setDaftar] = useState(soal)
+  const [modeUlang, setModeUlang] = useState(!onSelesai)
   const [indeks, setIndeks] = useState(0)
-  const [pilihan, setPilihan] = useState<number | null>(null)
+  const [terjawab, setTerjawab] = useState(false)
+  const [tepat, setTepat] = useState(false)
   const [benar, setBenar] = useState(0)
+  const [salahRun, setSalahRun] = useState<Soal[]>([])
   const [selesai, setSelesai] = useState(false)
   const [pesanSimpan, setPesanSimpan] = useState('')
   const [umpan, setUmpan] = useState('')
   const tombolLanjut = useRef<HTMLButtonElement>(null)
   const wadah = useRef<HTMLDivElement>(null)
 
-  const s = soal[indeks]
-  const terjawab = pilihan !== null
-  const tepat = pilihan === s?.jawaban
-  const kemajuan = ((indeks + (terjawab ? 1 : 0)) / soal.length) * 100
+  const s = daftar[indeks]
+  const kemajuan = ((indeks + (terjawab ? 1 : 0)) / daftar.length) * 100
 
   useEffect(() => {
     if (terjawab) tombolLanjut.current?.focus({ preventScroll: true })
@@ -52,127 +156,443 @@ export function Kuis({
   // Gulir agar soal (atau layar hasil) terlihat penuh setiap berganti.
   useEffect(() => {
     wadah.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-  }, [indeks, selesai])
+  }, [indeks, selesai, daftar])
 
-  function pilih(j: number) {
-    if (terjawab) return
+  function nilai(ok: boolean) {
     hentikanBacaan()
-    setPilihan(j)
-    if (j === s.jawaban) {
+    setTerjawab(true)
+    setTepat(ok)
+    onJawab?.(s, ok)
+    if (ok) {
       setBenar((b) => b + 1)
       setUmpan(acak(PUJIAN))
       bunyi('benar')
     } else {
+      setSalahRun((l) => [...l, s])
       setUmpan(acak(SEMANGAT))
       bunyi('salah')
     }
   }
 
+  function bersihkanJawaban() {
+    setTerjawab(false)
+    setTepat(false)
+  }
+
   async function lanjut() {
     hentikanBacaan()
-    if (indeks + 1 < soal.length) {
+    if (indeks + 1 < daftar.length) {
       setIndeks(indeks + 1)
-      setPilihan(null)
+      bersihkanJawaban()
       return
     }
     setSelesai(true)
-    const sempurna = benar === soal.length
+    const sempurna = benar === daftar.length
     bunyi(sempurna ? 'sempurna' : 'selesai')
     if (sempurna) void konfeti()
+    if (modeUlang || !onSelesai) {
+      setPesanSimpan('Latihan ulang tidak mengubah nilai di rapor. Soal yang sudah benar keluar dari daftar ulang.')
+      return
+    }
     setPesanSimpan('Menyimpan nilai…')
     setPesanSimpan(await onSelesai(benar).catch(() => 'Nilai gagal disimpan. Coba lagi nanti.'))
   }
 
-  function ulangi() {
+  function mulaiDari(baru: Soal[], ulang: boolean) {
+    setDaftar(baru)
+    setModeUlang(ulang)
     setIndeks(0)
-    setPilihan(null)
+    bersihkanJawaban()
     setBenar(0)
+    setSalahRun([])
     setSelesai(false)
     setPesanSimpan('')
   }
 
   if (selesai) {
-    const bintang = hitungBintang(benar, soal.length)
-    const sempurna = benar === soal.length
+    const bintang = hitungBintang(benar, daftar.length)
+    const sempurna = benar === daftar.length
     return (
       <div className="kuis-hasil muncul" ref={wadah}>
-        <OwiBicara suasana={bintang >= 2 ? 'semangat' : 'senang'} ukuran={110}>
+        <OwiBicara suasana={sempurna || bintang >= 2 ? 'semangat' : 'senang'} ukuran={110}>
           {sempurna
-            ? 'Luar biasa! Semua jawabanmu benar!'
+            ? modeUlang
+              ? 'Hebat! Semua soal yang tadi salah sekarang sudah benar!'
+              : 'Luar biasa! Semua jawabanmu benar!'
             : bintang >= 2
               ? 'Bagus sekali! Sedikit lagi sempurna.'
               : 'Terus berlatih, kamu pasti bisa!'}
         </OwiBicara>
-        <Bintang jumlah={bintang} ukuran="besar" animasi />
+        {!modeUlang && <Bintang jumlah={bintang} ukuran="besar" animasi />}
         <p className="skor-besar">
-          {benar} <span>dari {soal.length} benar</span>
+          {benar} <span>dari {daftar.length} benar</span>
         </p>
         {pesanSimpan && <p className="catatan">{pesanSimpan}</p>}
+
+        {salahRun.length > 0 && (
+          <details className="daftar-salah">
+            <summary>📝 Lihat {salahRun.length} soal yang salah</summary>
+            <ol>
+              {salahRun.map((x) => (
+                <li key={x.id}>
+                  <span>{x.pertanyaan}</span>
+                  <small>
+                    Jawaban benar: <b>{teksJawaban(x)}</b>
+                  </small>
+                </li>
+              ))}
+            </ol>
+          </details>
+        )}
+
         <div className="baris-tombol">
-          <button className="tombol" onClick={ulangi}>
-            🔁 Coba Lagi
+          {salahRun.length > 0 && (
+            <button className="tombol tombol-ulang" onClick={() => mulaiDari(salahRun, true)}>
+              🔁 Ulangi {salahRun.length} Soal yang Salah
+            </button>
+          )}
+          <button className="tombol tombol-kedua" onClick={() => mulaiDari(soal, !onSelesai)}>
+            🔄 Ulangi Semua
           </button>
           <button className="tombol tombol-kedua" onClick={onKembali}>
-            📚 Pilih Modul Lain
+            {labelKembali}
           </button>
         </div>
       </div>
     )
   }
 
-  const teksSoal = `${s.pertanyaan}. Pilihan: ${s.pilihan.map((p, i) => `${HURUF[i]}, ${p}`).join('. ')}.`
-
   return (
     <div className="kuis-main" ref={wadah}>
-      <div className="kemajuan" role="progressbar" aria-valuemin={0} aria-valuemax={soal.length} aria-valuenow={indeks + (terjawab ? 1 : 0)} aria-label="Kemajuan latihan">
+      {modeUlang && <p className="pita-ulang">🔁 Latihan ulang soal yang salah</p>}
+      <div
+        className="kemajuan"
+        role="progressbar"
+        aria-valuemin={0}
+        aria-valuemax={daftar.length}
+        aria-valuenow={indeks + (terjawab ? 1 : 0)}
+        aria-label="Kemajuan latihan"
+      >
         <div className="kemajuan-isi" style={{ width: `${kemajuan}%` }} />
       </div>
       <p className="nomor-soal">
-        Soal {indeks + 1} dari {soal.length}
+        Soal {indeks + 1} dari {daftar.length}
       </p>
 
-      <div key={indeks} className="kartu-soal muncul-geser">
+      <div key={`${indeks}-${s.id}`} className="kartu-soal muncul-geser">
+        <span className={`label-jenis jenis-${jenisSoal(s)}`}>{LABEL_JENIS[jenisSoal(s)]}</span>
+        <Ilustrasi soal={s} nomor={indeks} />
+        {s.bacaan && <blockquote className="bacaan">{s.bacaan}</blockquote>}
         <div className="kepala-soal">
           <h3>{s.pertanyaan}</h3>
-          <TombolBaca teks={teksSoal} label="Dengarkan" />
+          <TombolBaca teks={teksDibacakan(s)} label="Dengarkan" />
         </div>
-        <div className="daftar-pilihan">
-          {s.pilihan.map((p, j) => {
-            const status = !terjawab ? '' : j === s.jawaban ? 'benar' : j === pilihan ? 'salah' : 'pudar'
-            return (
-              <button
-                key={j}
-                type="button"
-                className={`pilihan-besar ${status}`}
-                onClick={() => pilih(j)}
-                disabled={terjawab}
-                aria-pressed={pilihan === j}
-                aria-label={`${HURUF[j]}. ${p}`}
-              >
-                <span className="huruf">{HURUF[j]}</span>
-                <span>{p}</span>
-                {status === 'benar' && <span className="tanda">✔</span>}
-                {status === 'salah' && <span className="tanda">✖</span>}
-              </button>
-            )
-          })}
-        </div>
+
+        <Jawaban soal={s} terjawab={terjawab} tepat={tepat} onJawab={nilai} />
 
         {terjawab && (
           <div className={`umpan-balik ${tepat ? 'benar' : 'salah'}`} role="status">
             <strong>{umpan}</strong>
             {!tepat && (
               <span>
-                Jawaban yang benar: <b>{s.pilihan[s.jawaban]}</b>
+                Jawaban yang benar: <b>{teksJawaban(s)}</b>
               </span>
             )}
             {s.pembahasan && <span>💡 {s.pembahasan}</span>}
             <button ref={tombolLanjut} className="tombol" onClick={() => void lanjut()}>
-              {indeks + 1 < soal.length ? 'Lanjut ➜' : 'Lihat Hasil 🏁'}
+              {indeks + 1 < daftar.length ? 'Lanjut ➜' : 'Lihat Hasil 🏁'}
             </button>
           </div>
         )}
       </div>
+    </div>
+  )
+}
+
+type PropsJawaban<T> = { soal: T; terjawab: boolean; tepat: boolean; onJawab: (benar: boolean) => void }
+
+function Jawaban({ soal, ...p }: PropsJawaban<Soal>) {
+  switch (soal.jenis) {
+    case 'susun':
+      return <Susun item={soal.kata} {...p} />
+    case 'urutkan':
+      return <Susun item={soal.langkah} vertikal {...p} />
+    case 'benarSalah':
+      return <BenarSalah soal={soal} {...p} />
+    case 'isian':
+      return <Isian soal={soal} {...p} />
+    case 'pasangkan':
+      return <Pasangkan soal={soal} {...p} />
+    case 'ketuk':
+      return <Ketuk soal={soal} {...p} />
+    default:
+      return <PilihanGanda soal={soal} {...p} />
+  }
+}
+
+function PilihanGanda({ soal, terjawab, onJawab }: PropsJawaban<SoalPilihan>) {
+  const [pilihan, setPilihan] = useState<number | null>(null)
+  const bergambar = !!soal.ikonPilihan
+  return (
+    <div className={bergambar ? 'kisi-gambar' : 'daftar-pilihan'}>
+      {soal.pilihan.map((p, j) => {
+        const status = !terjawab ? '' : j === soal.jawaban ? 'benar' : j === pilihan ? 'salah' : 'pudar'
+        return (
+          <button
+            key={j}
+            type="button"
+            className={`${bergambar ? 'pilihan-gambar' : 'pilihan-besar'} ${status}`}
+            onClick={() => {
+              if (terjawab) return
+              setPilihan(j)
+              onJawab(j === soal.jawaban)
+            }}
+            disabled={terjawab}
+            aria-pressed={pilihan === j}
+            aria-label={`${HURUF[j]}. ${p}`}
+          >
+            {bergambar ? (
+              <span className="ikon-pilihan">{soal.ikonPilihan![j]}</span>
+            ) : (
+              <span className="huruf">{HURUF[j]}</span>
+            )}
+            <span>{p}</span>
+            {status === 'benar' && <span className="tanda">✔</span>}
+            {status === 'salah' && <span className="tanda">✖</span>}
+          </button>
+        )
+      })}
+    </div>
+  )
+}
+
+function BenarSalah({ soal, terjawab, onJawab }: PropsJawaban<SoalBenarSalah>) {
+  const [pilihan, setPilihan] = useState<boolean | null>(null)
+  return (
+    <div className="kisi-bs">
+      {[true, false].map((nilai) => {
+        const status = !terjawab ? '' : nilai === soal.jawaban ? 'benar' : nilai === pilihan ? 'salah' : 'pudar'
+        return (
+          <button
+            key={String(nilai)}
+            type="button"
+            className={`tombol-bs ${nilai ? 'bs-benar' : 'bs-salah'} ${status}`}
+            disabled={terjawab}
+            aria-pressed={pilihan === nilai}
+            onClick={() => {
+              setPilihan(nilai)
+              onJawab(nilai === soal.jawaban)
+            }}
+          >
+            <span className="ikon-bs">{nilai ? '👍' : '👎'}</span>
+            {nilai ? 'Benar' : 'Salah'}
+          </button>
+        )
+      })}
+    </div>
+  )
+}
+
+function Isian({ soal, terjawab, tepat, onJawab }: PropsJawaban<SoalIsian>) {
+  const [isi, setIsi] = useState('')
+  const masukan = useRef<HTMLInputElement>(null)
+  useEffect(() => masukan.current?.focus({ preventScroll: true }), [])
+  function kirim(e: FormEvent) {
+    e.preventDefault()
+    if (!isi.trim() || terjawab) return
+    onJawab(soal.jawaban.some((j) => normalkan(j) === normalkan(isi)))
+  }
+  return (
+    <form className="isian" onSubmit={kirim}>
+      <input
+        ref={masukan}
+        className={terjawab ? (tepat ? 'benar' : 'salah') : ''}
+        value={isi}
+        onChange={(e) => setIsi(e.target.value)}
+        disabled={terjawab}
+        placeholder={soal.petunjuk ?? 'Ketik jawabanmu'}
+        aria-label="Jawabanmu"
+        autoComplete="off"
+        autoCapitalize="off"
+        spellCheck={false}
+      />
+      {!terjawab && (
+        <button type="submit" className="tombol" disabled={!isi.trim()}>
+          ✅ Periksa
+        </button>
+      )}
+    </form>
+  )
+}
+
+// Susun kata (mendatar) dan urutkan kalimat (menurun) memakai mekanisme yang sama.
+function Susun({
+  item,
+  vertikal = false,
+  terjawab,
+  tepat,
+  onJawab,
+}: Omit<PropsJawaban<unknown>, 'soal'> & { item: string[]; vertikal?: boolean }) {
+  const urutan = useMemo(() => kocok(item.length), [item])
+  const [susunan, setSusunan] = useState<number[]>([])
+  const lengkap = susunan.length === item.length
+  return (
+    <div className={`susun ${vertikal ? 'vertikal' : ''}`}>
+      <div className={`baris-susun ${terjawab ? (tepat ? 'benar' : 'salah') : ''}`} aria-label="Susunan jawabanmu">
+        {susunan.length === 0 && (
+          <span className="petunjuk-susun">
+            {vertikal ? 'Ketuk kalimat di bawah mulai dari yang pertama 👇' : 'Ketuk kata di bawah sesuai urutan kalimat 👇'}
+          </span>
+        )}
+        {susunan.map((i, n) => (
+          <button
+            key={i}
+            type="button"
+            className="keping terpasang"
+            disabled={terjawab}
+            onClick={() => {
+              bunyi('klik')
+              setSusunan((l) => l.filter((x) => x !== i))
+            }}
+            aria-label={`Lepas: ${item[i]}`}
+          >
+            {vertikal && <b className="nomor-keping">{n + 1}</b>}
+            {item[i]}
+          </button>
+        ))}
+      </div>
+      <div className="bank-kata">
+        {urutan.map((i) => {
+          const dipakai = susunan.includes(i)
+          return (
+            <button
+              key={i}
+              type="button"
+              className={`keping ${dipakai ? 'dipakai' : ''}`}
+              disabled={terjawab || dipakai}
+              onClick={() => {
+                bunyi('klik')
+                setSusunan((l) => [...l, i])
+              }}
+            >
+              {item[i]}
+            </button>
+          )
+        })}
+      </div>
+      {!terjawab && (
+        <div className="baris-tombol">
+          <button type="button" className="tombol tombol-kedua" disabled={susunan.length === 0} onClick={() => setSusunan([])}>
+            ↩️ Ulang
+          </button>
+          <button
+            type="button"
+            className="tombol"
+            disabled={!lengkap}
+            // Kata yang sama boleh tertukar tempat: bandingkan teksnya, bukan indeksnya.
+            onClick={() => onJawab(susunan.map((i) => item[i]).join('\n') === item.join('\n'))}
+          >
+            ✅ Periksa
+          </button>
+        </div>
+      )}
+    </div>
+  )
+}
+
+function Pasangkan({ soal, terjawab, onJawab }: PropsJawaban<SoalPasangkan>) {
+  const kanan = useMemo(() => kocok(soal.pasangan.length), [soal])
+  const [dipilih, setDipilih] = useState<number | null>(null)
+  const [cocok, setCocok] = useState<number[]>([])
+  const [keliru, setKeliru] = useState<number | null>(null) // indeks kanan yang salah dipasangkan
+
+  function pilihKanan(k: number) {
+    if (dipilih === null || terjawab) return
+    if (k === dipilih) {
+      bunyi('klik')
+      const baru = [...cocok, k]
+      setCocok(baru)
+      setDipilih(null)
+      if (baru.length === soal.pasangan.length) onJawab(true)
+    } else {
+      setKeliru(k)
+      onJawab(false)
+    }
+  }
+
+  // Setelah salah, tampilkan semua pasangan yang benar dengan nomor yang sama.
+  const tampilSemua = terjawab
+  const nomor = (i: number) => (tampilSemua || cocok.includes(i) ? i + 1 : null)
+
+  return (
+    <div className="pasangkan">
+      <p className="petunjuk-susun">Ketuk satu kotak di kiri, lalu pasangannya di kanan.</p>
+      <div className="kolom-pasangan">
+        <div className="kolom">
+          {soal.pasangan.map(([kiri], i) => {
+            const n = nomor(i)
+            return (
+              <button
+                key={i}
+                type="button"
+                className={`keping-pasang ${dipilih === i ? 'dipilih' : ''} ${n ? 'cocok' : ''}`}
+                disabled={terjawab || cocok.includes(i)}
+                onClick={() => {
+                  bunyi('klik')
+                  setDipilih(i)
+                }}
+              >
+                {n && <b className="nomor-keping">{n}</b>}
+                {kiri}
+              </button>
+            )
+          })}
+        </div>
+        <div className="kolom">
+          {kanan.map((i) => {
+            const n = nomor(i)
+            return (
+              <button
+                key={i}
+                type="button"
+                className={`keping-pasang kanan ${n ? 'cocok' : ''} ${keliru === i ? 'keliru' : ''}`}
+                disabled={terjawab || cocok.includes(i) || dipilih === null}
+                onClick={() => pilihKanan(i)}
+              >
+                {n && <b className="nomor-keping">{n}</b>}
+                {soal.pasangan[i][1]}
+              </button>
+            )
+          })}
+        </div>
+      </div>
+    </div>
+  )
+}
+
+function Ketuk({ soal, terjawab, onJawab }: PropsJawaban<SoalKetuk>) {
+  const [pilihan, setPilihan] = useState<number | null>(null)
+  const kata = soal.kalimat.split(' ')
+  return (
+    <div className="kalimat-ketuk">
+      {kata.map((k, i) => {
+        const status = !terjawab ? '' : i === soal.salah ? 'target' : i === pilihan ? 'salah' : ''
+        return (
+          <button
+            key={i}
+            type="button"
+            className={`kata-ketuk ${status}`}
+            disabled={terjawab}
+            onClick={() => {
+              setPilihan(i)
+              onJawab(i === soal.salah)
+            }}
+          >
+            {k}
+            {status === 'target' && <small className="perbaikan">→ {soal.perbaikan}</small>}
+          </button>
+        )
+      })}
     </div>
   )
 }

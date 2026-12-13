@@ -1,16 +1,51 @@
 // Struktur kurikulum: kelas → mata pelajaran → modul (materi + kuis).
 // Isi di bawah adalah CONTOH awal; tambahkan modul baru dengan pola yang sama.
 
-export type Soal = {
+import { MODUL_BIND_3 } from './bind-kelas3'
+
+export type Gerak = 'melayang' | 'goyang' | 'lompat' | 'denyut' | 'geser'
+
+type SoalDasar = {
+  id?: string // diisi otomatis: `${modulId}-${nomor}`
   pertanyaan: string
-  pilihan: string[]
-  jawaban: number // indeks pilihan yang benar
+  bacaan?: string // teks pendek yang dibaca sebelum menjawab (boleh berbaris)
+  gambar?: string // ilustrasi emoji
+  gerak?: Gerak // animasi ilustrasi
   pembahasan?: string
 }
+
+// Pilihan ganda (bawaan). Bila `ikonPilihan` diisi, pilihan tampil sebagai kartu bergambar.
+export type SoalPilihan = SoalDasar & {
+  jenis?: 'pilihan'
+  pilihan: string[]
+  jawaban: number // indeks pilihan yang benar
+  ikonPilihan?: string[]
+}
+
+// Susun kata: ketuk kata/frasa sesuai urutan kalimat yang benar.
+export type SoalSusun = SoalDasar & { jenis: 'susun'; kata: string[] }
+
+// Urutkan: ketuk kalimat/langkah sesuai urutan yang benar.
+export type SoalUrutkan = SoalDasar & { jenis: 'urutkan'; langkah: string[] }
+
+// Benar atau salah: `pertanyaan` berisi pernyataan.
+export type SoalBenarSalah = SoalDasar & { jenis: 'benarSalah'; jawaban: boolean }
+
+// Isian singkat: semua jawaban yang diterima (huruf besar/kecil dan titik di akhir diabaikan).
+export type SoalIsian = SoalDasar & { jenis: 'isian'; jawaban: string[]; petunjuk?: string }
+
+// Pasangkan kiri–kanan. Teks di kolom kanan harus berbeda semua.
+export type SoalPasangkan = SoalDasar & { jenis: 'pasangkan'; pasangan: [string, string][] }
+
+// Temukan kesalahan: ketuk kata yang salah dalam kalimat (dipisah spasi).
+export type SoalKetuk = SoalDasar & { jenis: 'ketuk'; kalimat: string; salah: number; perbaikan: string }
+
+export type Soal = SoalPilihan | SoalSusun | SoalUrutkan | SoalBenarSalah | SoalIsian | SoalPasangkan | SoalKetuk
 
 export type Modul = {
   id: string // unik di seluruh aplikasi, mis. "k1-mat-bilangan"
   judul: string
+  gambar?: string // emoji sampul modul
   ringkasan: string
   materi: string[] // paragraf materi
   kuis: Soal[]
@@ -47,6 +82,7 @@ export const DAFTAR_MAPEL: Mapel[] = [
 
 // Kunci: `${kelas}-${mapelId}`
 export const MODUL: Record<string, Modul[]> = {
+  '3-bind': MODUL_BIND_3,
   '1-mat': [
     {
       id: 'k1-mat-bilangan',
@@ -121,6 +157,21 @@ export const MODUL: Record<string, Modul[]> = {
       ],
     },
   ],
+}
+
+// Beri id tetap pada setiap soal dan buat indeks id → soal.
+const INDEKS_SOAL = new Map<string, { soal: Soal; modulId: string }>()
+for (const daftar of Object.values(MODUL)) {
+  for (const m of daftar) {
+    m.kuis.forEach((s, i) => {
+      s.id ??= `${m.id}-${i + 1}`
+      INDEKS_SOAL.set(s.id, { soal: s, modulId: m.id })
+    })
+  }
+}
+
+export function cariSoal(id: string) {
+  return INDEKS_SOAL.get(id) ?? null
 }
 
 export function cariModul(id: string): { modul: Modul; kelas: number; mapel: Mapel } | null {

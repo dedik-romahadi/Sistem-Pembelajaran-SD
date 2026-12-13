@@ -4,12 +4,15 @@ import { Bintang } from '../components/Bintang'
 import { OwiBicara } from '../components/Maskot'
 import { DAFTAR_MAPEL, MODUL } from '../data/kurikulum'
 import { useProgres } from '../lib/progres'
+import { useSoalSalah } from '../lib/ulang'
 
 export default function HalamanMapel() {
   const { kelas, mapel } = useParams()
   const { bintangModul } = useProgres()
   const info = DAFTAR_MAPEL.find((m) => m.id === mapel)
   const daftar = MODUL[`${kelas}-${mapel}`] ?? []
+  const idSalah = useSoalSalah()
+  const jumlahSalah = daftar.reduce((n, m) => n + m.kuis.filter((s) => s.id && idSalah.includes(s.id)).length, 0)
 
   if (!info) return <p>Mata pelajaran tidak ditemukan.</p>
 
@@ -26,13 +29,24 @@ export default function HalamanMapel() {
           Materi untuk mata pelajaran ini sedang disiapkan. Coba mata pelajaran lain dulu, ya!
         </OwiBicara>
       ) : (
+        <>
+        {jumlahSalah > 0 && (
+          <Link to={`/kelas/${kelas}/${mapel}/ulang`} className="kartu kartu-3d kartu-ulang">
+            <span className="ikon-ulang">🔁</span>
+            <span className="isi-modul">
+              <strong>Ulangi Soal yang Salah</strong>
+              <span>Ada {jumlahSalah} soal yang belum tepat. Yuk, coba lagi sampai benar!</span>
+            </span>
+            <span className="tombol kecil-isi">Mulai</span>
+          </Link>
+        )}
         <ol className="jalur-modul">
           {daftar.map((m, i) => {
             const b = bintangModul(m.id)
             return (
               <li key={m.id} style={{ animationDelay: `${i * 80}ms` }}>
                 <Link to={`/modul/${m.id}`} className="kartu kartu-3d kartu-modul">
-                  <span className={`nomor-modul ${b ? 'selesai' : ''}`}>{b ? '✔' : i + 1}</span>
+                  <span className={`nomor-modul ${b ? 'selesai' : ''}`}>{b ? '✔' : (m.gambar ?? i + 1)}</span>
                   <span className="isi-modul">
                     <strong>{m.judul}</strong>
                     <span>{m.ringkasan}</span>
@@ -47,6 +61,7 @@ export default function HalamanMapel() {
             )
           })}
         </ol>
+        </>
       )}
     </div>
   )

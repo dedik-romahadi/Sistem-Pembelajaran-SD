@@ -8,6 +8,14 @@ Dibangun dengan Vite + React + TypeScript, data akun dan nilai di Firebase, disa
 - **Materi per kelas & mata pelajaran**: Matematika, Bahasa Indonesia, IPAS, Pendidikan Pancasila, Bahasa Inggris.
 - **Latihan interaktif satu soal per layar**: bilah kemajuan, umpan balik langsung (benar/salah, pembahasan),
   efek bunyi, dan konfeti saat nilai sempurna.
+- **Delapan jenis soal**: pilihan ganda, pilih gambar, benar atau salah, isian singkat, susun kata,
+  urutkan kalimat/langkah, pasangkan, dan temukan kesalahan; setiap soal punya ilustrasi beranimasi.
+- **Bank soal Bahasa Indonesia Kelas 3**: 100 soal dalam 5 modul (adab di tempat umum, kalimat dan ejaan,
+  tokoh cerita dan pendapat, berbakti dan fabel, peristiwa dan pantun). Soal, cerita, puisi, dan pantun
+  ditulis sendiri mengikuti cakupan materi kelas 3, bukan disalin dari buku.
+- **Ulangi soal yang salah**: soal yang dijawab salah dicatat per perangkat dan bisa diulang dari hasil
+  latihan, halaman modul, atau halaman mata pelajaran. Soal yang sudah benar keluar dari daftar;
+  latihan ulang tidak mengubah nilai rapor.
 - **Bacakan teks**: materi dan soal bisa dibacakan dalam bahasa Indonesia (Web Speech API bawaan peramban).
 - **Gamifikasi**: 1–3 bintang per modul (nilai terbaik disimpan), lencana, dan streak hari belajar.
 - **Maskot Owi** (SVG buatan sendiri), tema ceria dengan animasi; menghormati pengaturan *kurangi gerakan*.
