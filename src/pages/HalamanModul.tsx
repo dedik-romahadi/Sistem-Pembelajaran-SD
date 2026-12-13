@@ -1,113 +1,94 @@
+import type { CSSProperties } from 'react'
 import { useState } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { Link, useNavigate, useParams } from 'react-router-dom'
+import { Bintang } from '../components/Bintang'
+import { Kuis } from '../components/Kuis'
+import { OwiBicara } from '../components/Maskot'
+import { TombolBaca } from '../components/TombolBaca'
 import { cariModul } from '../data/kurikulum'
 import { useAuth } from '../lib/auth'
-import { simpanHasil } from '../lib/hasil'
+import { useProgres } from '../lib/progres'
+import { bunyi } from '../lib/suara'
 
 export default function HalamanModul() {
   const { id } = useParams()
   const { profil } = useAuth()
+  const { bintangModul, catat } = useProgres()
+  const navigasi = useNavigate()
+  const [mulai, setMulai] = useState(false)
   const data = id ? cariModul(id) : null
-  const [jawaban, setJawaban] = useState<Record<number, number>>({})
-  const [selesai, setSelesai] = useState(false)
-  const [pesan, setPesan] = useState('')
 
   if (!data) return <p>Modul tidak ditemukan.</p>
   const { modul, kelas, mapel } = data
-  const skor = modul.kuis.filter((s, i) => jawaban[i] === s.jawaban).length
-  const lengkap = Object.keys(jawaban).length === modul.kuis.length
+  const terbaik = bintangModul(modul.id)
 
-  async function periksa() {
-    setSelesai(true)
+  async function simpan(skor: number): Promise<string> {
     if (profil?.peran !== 'siswa') {
-      setPesan(profil ? '' : 'Masuk sebagai siswa agar nilaimu tersimpan di rapor.')
-      return
+      return profil ? 'Nilai hanya disimpan untuk akun siswa.' : 'Masuk sebagai siswa agar bintangmu tersimpan di rapor.'
     }
-    try {
-      await simpanHasil({
-        uid: profil.uid,
-        nama: profil.nama,
-        kelas,
-        modulId: modul.id,
-        skor,
-        total: modul.kuis.length,
-        waktu: Date.now(),
-      })
-      setPesan('Nilai tersimpan di rapor. ✅')
-    } catch {
-      setPesan('Nilai gagal disimpan. Coba lagi nanti.')
-    }
-  }
-
-  function ulangi() {
-    setJawaban({})
-    setSelesai(false)
-    setPesan('')
+    const r = await catat({
+      uid: profil.uid,
+      nama: profil.nama,
+      kelas,
+      modulId: modul.id,
+      skor,
+      total: modul.kuis.length,
+      waktu: Date.now(),
+    })
+    return r.terbaikBaru ? 'Bintang tersimpan di rapor. ✅' : 'Nilai terbaikmu sebelumnya tetap disimpan. Ayo coba lagi!'
   }
 
   return (
-    <>
+    <div style={{ '--warna': mapel.warna } as CSSProperties}>
       <p className="remah">
         <Link to="/">Beranda</Link> › <Link to={`/kelas/${kelas}`}>Kelas {kelas}</Link> ›{' '}
         <Link to={`/kelas/${kelas}/${mapel.id}`}>{mapel.nama}</Link>
       </p>
-      <h1>{modul.judul}</h1>
+      <h1 className="judul-mapel">
+        <span className="ikon-mapel">{mapel.ikon}</span> {modul.judul}
+      </h1>
 
-      <section className="materi">
-        <h2>📚 Materi</h2>
-        {modul.materi.map((p, i) => (
-          <p key={i}>{p}</p>
-        ))}
+      <section className="materi kartu-polos">
+        <div className="kepala-bagian">
+          <h2>📚 Materi</h2>
+          <TombolBaca teks={`${modul.judul}. ${modul.materi.join(' ')}`} label="Bacakan materi" />
+        </div>
+        <ol className="paragraf-materi">
+          {modul.materi.map((p, i) => (
+            <li key={i}>{p}</li>
+          ))}
+        </ol>
       </section>
 
-      <section className="kuis">
-        <h2>✏️ Latihan</h2>
-        {modul.kuis.map((s, i) => (
-          <fieldset key={i} className="soal">
-            <legend>
-              {i + 1}. {s.pertanyaan}
-            </legend>
-            {s.pilihan.map((p, j) => {
-              const kelasPilihan = selesai
-                ? j === s.jawaban
-                  ? 'benar'
-                  : jawaban[i] === j
-                    ? 'salah'
-                    : ''
-                : ''
-              return (
-                <label key={j} className={`pilihan ${kelasPilihan}`}>
-                  <input
-                    type="radio"
-                    name={`soal-${i}`}
-                    checked={jawaban[i] === j}
-                    disabled={selesai}
-                    onChange={() => setJawaban({ ...jawaban, [i]: j })}
-                  />
-                  {p}
-                </label>
-              )
-            })}
-            {selesai && s.pembahasan && <p className="pembahasan">💡 {s.pembahasan}</p>}
-          </fieldset>
-        ))}
-
-        {selesai ? (
-          <div className="hasil">
-            <p className="skor">
-              Skor kamu: {skor} dari {modul.kuis.length} {skor === modul.kuis.length ? '🎉' : ''}
-            </p>
-            {pesan && <p>{pesan}</p>}
-            <button className="tombol" onClick={ulangi}>
-              Coba Lagi
+      <section className="kuis kartu-polos">
+        {mulai ? (
+          <Kuis
+            soal={modul.kuis}
+            onSelesai={simpan}
+            onKembali={() => navigasi(`/kelas/${kelas}/${mapel.id}`)}
+          />
+        ) : (
+          <div className="ajak-kuis">
+            <OwiBicara suasana="semangat" ukuran={90}>
+              <h2>✏️ Latihan</h2>
+              <p>
+                Ada {modul.kuis.length} soal. Jawab satu per satu, ya!
+                {terbaik > 0 && ' Bintang terbaikmu:'}
+              </p>
+              {terbaik > 0 && <Bintang jumlah={terbaik} />}
+            </OwiBicara>
+            <button
+              className="tombol tombol-besar"
+              onClick={() => {
+                bunyi('klik')
+                setMulai(true)
+              }}
+            >
+              {terbaik ? 'Ulangi Latihan 🔁' : 'Mulai Latihan 🚀'}
             </button>
           </div>
-        ) : (
-          <button className="tombol" disabled={!lengkap} onClick={() => void periksa()}>
-            Periksa Jawaban
-          </button>
         )}
       </section>
-    </>
+    </div>
   )
 }

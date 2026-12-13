@@ -1,18 +1,44 @@
-import { HashRouter, Link, Navigate, Route, Routes, useNavigate } from 'react-router-dom'
-import type { ReactNode } from 'react'
+import { lazy, Suspense, useEffect, useState, type ReactNode } from 'react'
+import { HashRouter, Link, Navigate, NavLink, Route, Routes, useLocation, useNavigate } from 'react-router-dom'
+import { Owi } from './components/Maskot'
 import { AuthProvider, useAuth } from './lib/auth'
 import { firebaseAktif } from './lib/firebase'
+import { ProgresProvider, useProgres } from './lib/progres'
+import { aturSuara, bunyi, suaraAktif } from './lib/suara'
 import Beranda from './pages/Beranda'
-import HalamanKelas from './pages/HalamanKelas'
-import HalamanMapel from './pages/HalamanMapel'
-import HalamanModul from './pages/HalamanModul'
-import Masuk from './pages/Masuk'
-import Rapor from './pages/Rapor'
+
+// Halaman selain beranda dimuat saat dibuka, supaya halaman pertama lebih ringan.
+const HalamanKelas = lazy(() => import('./pages/HalamanKelas'))
+const HalamanMapel = lazy(() => import('./pages/HalamanMapel'))
+const HalamanModul = lazy(() => import('./pages/HalamanModul'))
+const Masuk = lazy(() => import('./pages/Masuk'))
+const Rapor = lazy(() => import('./pages/Rapor'))
 
 const LABEL_PERAN = { siswa: 'Siswa', guru: 'Guru', ortu: 'Orang Tua' }
 
+function TombolSuara() {
+  const [aktif, setAktif] = useState(suaraAktif())
+  return (
+    <button
+      type="button"
+      className="ikon-bulat"
+      aria-pressed={aktif}
+      title={aktif ? 'Matikan efek suara' : 'Nyalakan efek suara'}
+      aria-label={aktif ? 'Matikan efek suara' : 'Nyalakan efek suara'}
+      onClick={() => {
+        aturSuara(!aktif)
+        setAktif(!aktif)
+        if (!aktif) bunyi('klik')
+      }}
+    >
+      {aktif ? '🔊' : '🔇'}
+    </button>
+  )
+}
+
 function Kepala() {
   const { profil, keluar } = useAuth()
+  const { totalBintang, streak } = useProgres()
   const navigasi = useNavigate()
 
   async function keluarAkun() {
@@ -23,10 +49,22 @@ function Kepala() {
   return (
     <header className="kepala">
       <Link to="/" className="logo">
-        🎒 Ayo Belajar!
+        <Owi ukuran={40} />
+        <span>Ayo Belajar!</span>
       </Link>
       <nav>
-        {profil && <Link to="/rapor">Rapor</Link>}
+        {profil?.peran === 'siswa' && (
+          <>
+            <span className="lencana-kepala" title="Bintang terkumpul">
+              ⭐ <b>{totalBintang}</b>
+            </span>
+            <span className={`lencana-kepala ${streak ? 'api' : ''}`} title="Hari belajar berturut-turut">
+              🔥 <b>{streak}</b>
+            </span>
+          </>
+        )}
+        <TombolSuara />
+        {profil && <NavLink to="/rapor">Rapor</NavLink>}
         {profil ? (
           <>
             <span className="pengguna">
@@ -46,39 +84,67 @@ function Kepala() {
   )
 }
 
+function Memuat() {
+  return (
+    <div className="memuat">
+      <Owi suasana="berpikir" ukuran={72} />
+      <p>Memuat…</p>
+    </div>
+  )
+}
+
 function Terlindungi({ children }: { children: ReactNode }) {
   const { profil, memuat } = useAuth()
-  if (memuat) return <p className="isi">Memuat…</p>
+  if (memuat) return <Memuat />
   return profil ? children : <Navigate to="/masuk" replace />
+}
+
+function Isi() {
+  const lokasi = useLocation()
+  // Halaman baru selalu dibuka dari atas.
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [lokasi.pathname])
+  return (
+    // `key` membuat animasi masuk diputar setiap pindah halaman.
+    <main key={lokasi.pathname} className="isi halaman-masuk">
+      <Suspense fallback={<Memuat />}>
+        <Routes location={lokasi}>
+          <Route path="/" element={<Beranda />} />
+          <Route path="/kelas/:kelas" element={<HalamanKelas />} />
+          <Route path="/kelas/:kelas/:mapel" element={<HalamanMapel />} />
+          <Route path="/modul/:id" element={<HalamanModul />} />
+          <Route path="/masuk" element={<Masuk />} />
+          <Route
+            path="/rapor"
+            element={
+              <Terlindungi>
+                <Rapor />
+              </Terlindungi>
+            }
+          />
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
+      </Suspense>
+    </main>
+  )
 }
 
 export default function App() {
   return (
     <AuthProvider>
-      <HashRouter>
-        <Kepala />
-        {!firebaseAktif && (
-          <div className="pita-demo">Mode demo: data hanya tersimpan di peramban ini.</div>
-        )}
-        <main className="isi">
-          <Routes>
-            <Route path="/" element={<Beranda />} />
-            <Route path="/kelas/:kelas" element={<HalamanKelas />} />
-            <Route path="/kelas/:kelas/:mapel" element={<HalamanMapel />} />
-            <Route path="/modul/:id" element={<HalamanModul />} />
-            <Route path="/masuk" element={<Masuk />} />
-            <Route
-              path="/rapor"
-              element={
-                <Terlindungi>
-                  <Rapor />
-                </Terlindungi>
-              }
-            />
-            <Route path="*" element={<Navigate to="/" replace />} />
-          </Routes>
-        </main>
-      </HashRouter>
+      <ProgresProvider>
+        <HashRouter>
+          <div className="langit" aria-hidden="true">
+            <span className="awan a1" />
+            <span className="awan a2" />
+            <span className="awan a3" />
+          </div>
+          <Kepala />
+          {!firebaseAktif && <div className="pita-demo">Mode demo: data hanya tersimpan di peramban ini.</div>}
+          <Isi />
+        </HashRouter>
+      </ProgresProvider>
     </AuthProvider>
   )
 }

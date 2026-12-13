@@ -4,6 +4,8 @@ import { MAKS_ANAK, useAuth, type Profil } from '../lib/auth'
 import { pesanGalat } from '../lib/pesanGalat'
 import { firebaseAktif } from '../lib/firebase'
 import { ambilHasil, type HasilKuis } from '../lib/hasil'
+import { hitungBintang, hitungLencana, streakSaatIni } from '../lib/nilai'
+import { Bintang } from '../components/Bintang'
 
 function persen(h: HasilKuis) {
   return Math.round((h.skor / h.total) * 100)
@@ -24,6 +26,7 @@ function TabelNilai({ hasil, denganNama }: { hasil: HasilKuis[]; denganNama: boo
           <th>Modul</th>
           <th>Skor</th>
           <th>Nilai</th>
+          <th>Bintang</th>
           <th>Tanggal</th>
         </tr>
       </thead>
@@ -37,6 +40,9 @@ function TabelNilai({ hasil, denganNama }: { hasil: HasilKuis[]; denganNama: boo
               {h.skor}/{h.total}
             </td>
             <td className={persen(h) >= 70 ? 'lulus' : 'remedi'}>{persen(h)}</td>
+            <td>
+              <Bintang jumlah={hitungBintang(h.skor, h.total)} />
+            </td>
             <td>{new Date(h.waktu).toLocaleDateString('id-ID')}</td>
           </tr>
         ))}
@@ -177,6 +183,7 @@ function RaporOrtu({ profil }: { profil: Profil }) {
 
 function RaporSiswaGuru({ profil }: { profil: Profil }) {
   const [hasil, setHasil] = useState<HasilKuis[] | null>(null)
+  const [tersalin, setTersalin] = useState(false)
   const [galat, setGalat] = useState('')
 
   useEffect(() => {
@@ -201,8 +208,15 @@ function RaporSiswaGuru({ profil }: { profil: Profil }) {
       <h1>{profil.peran === 'guru' ? 'Rekap Nilai Semua Siswa' : 'Rapor Saya'}</h1>
 
       {profil.peran === 'siswa' && firebaseAktif && (
-        <p className="catatan">
+        <p className="catatan kode-siswa">
           Kode siswa untuk orang tua: <code>{profil.uid}</code>
+          <button
+            type="button"
+            className="tombol kecil"
+            onClick={() => void navigator.clipboard?.writeText(profil.uid).then(() => setTersalin(true))}
+          >
+            {tersalin ? '✔ Tersalin' : '📋 Salin'}
+          </button>
         </p>
       )}
 
@@ -215,6 +229,18 @@ function RaporSiswaGuru({ profil }: { profil: Profil }) {
           <strong>{rataRata(hasil)}</strong>
           <span>rata-rata nilai</span>
         </div>
+        {profil.peran === 'siswa' && (
+          <>
+            <div className="kartu">
+              <strong>⭐ {hasil.reduce((t, h) => t + hitungBintang(h.skor, h.total), 0)}</strong>
+              <span>bintang terkumpul</span>
+            </div>
+            <div className="kartu">
+              <strong>🔥 {streakSaatIni(profil.streakHari, profil.streakTerakhir)}</strong>
+              <span>hari belajar berturut-turut</span>
+            </div>
+          </>
+        )}
         {profil.peran === 'siswa' && modulKelas.length > 0 && (
           <div className="kartu">
             <strong>
@@ -224,6 +250,21 @@ function RaporSiswaGuru({ profil }: { profil: Profil }) {
           </div>
         )}
       </div>
+
+      {profil.peran === 'siswa' && (
+        <section className="kartu-polos">
+          <h2>🏅 Lencana</h2>
+          <div className="kisi-lencana">
+            {hitungLencana(hasil, streakSaatIni(profil.streakHari, profil.streakTerakhir)).map((l) => (
+              <div key={l.id} className={`lencana ${l.didapat ? 'didapat' : ''}`} title={l.syarat}>
+                <span className="ikon-lencana">{l.didapat ? l.ikon : '🔒'}</span>
+                <strong>{l.nama}</strong>
+                <small>{l.syarat}</small>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       {hasil.length === 0 ? (
         <p className="kosong">Belum ada latihan yang dikerjakan.</p>

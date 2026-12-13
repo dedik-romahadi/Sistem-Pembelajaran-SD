@@ -1,27 +1,40 @@
+import type { CSSProperties } from 'react'
 import { Link, useParams } from 'react-router-dom'
+import { OwiBicara } from '../components/Maskot'
 import { DAFTAR_MAPEL, MODUL } from '../data/kurikulum'
+import { useProgres } from '../lib/progres'
 
 export default function HalamanKelas() {
   const { kelas } = useParams()
+  const { bintangModul } = useProgres()
   return (
     <>
       <p className="remah">
         <Link to="/">Beranda</Link> › Kelas {kelas}
       </p>
-      <h1>Kelas {kelas}: Pilih Mata Pelajaran</h1>
-      <div className="kisi">
-        {DAFTAR_MAPEL.map((m) => {
-          const jumlah = MODUL[`${kelas}-${m.id}`]?.length ?? 0
+      <OwiBicara suasana="senang" ukuran={80}>
+        <h1>Kelas {kelas}</h1>
+        <p>Mau belajar apa hari ini?</p>
+      </OwiBicara>
+      <div className="kisi kisi-mapel">
+        {DAFTAR_MAPEL.map((m, i) => {
+          const daftar = MODUL[`${kelas}-${m.id}`] ?? []
+          const dapat = daftar.reduce((s, d) => s + bintangModul(d.id), 0)
           return (
             <Link
               key={m.id}
               to={`/kelas/${kelas}/${m.id}`}
-              className="kartu kartu-mapel"
-              style={{ borderColor: m.warna }}
+              className={`kartu kartu-3d kartu-mapel ${daftar.length ? '' : 'kosong-mapel'}`}
+              style={{ '--warna': m.warna, animationDelay: `${i * 60}ms` } as CSSProperties}
             >
-              <span className="ikon">{m.ikon}</span>
+              <span className="ikon-mapel">{m.ikon}</span>
               <strong>{m.nama}</strong>
-              <small>{jumlah ? `${jumlah} modul` : 'Segera hadir'}</small>
+              <small>{daftar.length ? `${daftar.length} modul` : 'Segera hadir'}</small>
+              {daftar.length > 0 && (
+                <div className="bilah-mini" aria-label={`${dapat} dari ${daftar.length * 3} bintang`}>
+                  <div style={{ width: `${(dapat / (daftar.length * 3)) * 100}%` }} />
+                </div>
+              )}
             </Link>
           )
         })}

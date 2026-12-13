@@ -7,6 +7,7 @@ import {
 } from 'firebase/auth'
 import { arrayRemove, arrayUnion, doc, getDoc, setDoc, updateDoc } from 'firebase/firestore'
 import { auth, db, firebaseAktif } from './firebase'
+import { tanggalLokal } from './nilai'
 
 export type Peran = 'siswa' | 'guru' | 'ortu'
 
@@ -16,6 +17,8 @@ export type Profil = {
   peran: Peran
   kelas?: number // untuk siswa
   anakUids?: string[] // untuk orang tua: kode siswa anak-anaknya (boleh kosong)
+  streakHari?: number // untuk siswa: jumlah hari belajar berturut-turut
+  streakTerakhir?: string // tanggal terakhir belajar, YYYY-MM-DD (waktu lokal)
 }
 
 type DataDaftar = { nama: string; peran: Peran; kelas?: number; kodeAnak?: string }
@@ -29,6 +32,7 @@ type AuthNilai = {
   keluar: () => Promise<void>
   hubungkanAnak: (kode: string) => Promise<void>
   lepasAnak: (uid: string) => Promise<void>
+  catatAktivitas: () => Promise<void>
 }
 
 const AuthContext = createContext<AuthNilai | null>(null)
@@ -150,6 +154,21 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     },
     async lepasAnak(uid) {
       await ubahDaftarAnak(null, uid)
+    },
+    // Dipanggil setiap siswa menyelesaikan latihan: perbarui hitungan hari belajar berturut-turut.
+    async catatAktivitas() {
+      if (!profil || profil.peran !== 'siswa') return
+      const hariIni = tanggalLokal(new Date())
+      if (profil.streakTerakhir === hariIni) return
+      const kemarin = tanggalLokal(new Date(Date.now() - 864e5))
+      const streakHari = profil.streakTerakhir === kemarin ? (profil.streakHari ?? 0) + 1 : 1
+      const baru = { ...profil, streakHari, streakTerakhir: hariIni }
+      if (!firebaseAktif || !db) {
+        simpanDemo(baru)
+        return
+      }
+      await updateDoc(doc(db, 'users', profil.uid), { streakHari, streakTerakhir: hariIni })
+      setProfil(baru)
     },
   }
 
