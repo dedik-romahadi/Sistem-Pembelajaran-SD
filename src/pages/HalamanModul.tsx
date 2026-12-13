@@ -14,7 +14,7 @@ import { bunyi } from '../lib/suara'
 export default function HalamanModul() {
   const { id } = useParams()
   const { profil } = useAuth()
-  const { bintangModul, catat } = useProgres()
+  const { bintangModul, nilaiModul, catat } = useProgres()
   const navigasi = useNavigate()
   const [mulai, setMulai] = useState<'penuh' | 'ulang' | null>(null)
   const idSalah = useSoalSalah()
@@ -23,6 +23,7 @@ export default function HalamanModul() {
   if (!data) return <p>Modul tidak ditemukan.</p>
   const { modul, kelas, mapel } = data
   const terbaik = bintangModul(modul.id)
+  const nilai = nilaiModul(modul.id)
   const soalSalah = modul.kuis.filter((s) => s.id && idSalah.includes(s.id))
 
   async function simpan(skor: number): Promise<string> {
@@ -81,8 +82,13 @@ export default function HalamanModul() {
               <h2>✏️ Latihan</h2>
               <p>
                 Ada {modul.kuis.length} soal. Jawab satu per satu, ya!
-                {terbaik > 0 && ' Bintang terbaikmu:'}
               </p>
+              {nilai && (
+                <p className="lencana-selesai">
+                  ✔ Sudah dikerjakan · nilai terbaikmu {nilai.skor}/{nilai.total}
+                  {terbaik === 0 && '. Jawab minimal satu soal dengan benar untuk dapat bintang!'}
+                </p>
+              )}
               {terbaik > 0 && <Bintang jumlah={terbaik} />}
             </OwiBicara>
             <div className="baris-tombol">
@@ -93,7 +99,7 @@ export default function HalamanModul() {
                   setMulai('penuh')
                 }}
               >
-                {terbaik ? 'Ulangi Latihan 🔄' : 'Mulai Latihan 🚀'}
+                {nilai ? 'Ulangi Latihan 🔄' : 'Mulai Latihan 🚀'}
               </button>
               {soalSalah.length > 0 && (
                 <button

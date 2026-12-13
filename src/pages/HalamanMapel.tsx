@@ -8,7 +8,7 @@ import { useSoalSalah } from '../lib/ulang'
 
 export default function HalamanMapel() {
   const { kelas, mapel } = useParams()
-  const { bintangModul } = useProgres()
+  const { bintangModul, nilaiModul } = useProgres()
   const info = DAFTAR_MAPEL.find((m) => m.id === mapel)
   const daftar = MODUL[`${kelas}-${mapel}`] ?? []
   const idSalah = useSoalSalah()
@@ -43,18 +43,28 @@ export default function HalamanMapel() {
         <ol className="jalur-modul">
           {daftar.map((m, i) => {
             const b = bintangModul(m.id)
+            const nilai = nilaiModul(m.id)
             return (
               <li key={m.id} style={{ animationDelay: `${i * 80}ms` }}>
                 <Link to={`/modul/${m.id}`} className="kartu kartu-3d kartu-modul">
-                  <span className={`nomor-modul ${b ? 'selesai' : ''}`}>{b ? '✔' : (m.gambar ?? i + 1)}</span>
+                  <span className={`nomor-modul ${nilai ? 'selesai' : ''}`} aria-label={nilai ? 'Sudah dikerjakan' : undefined}>
+                    {nilai ? '✔' : (m.gambar ?? i + 1)}
+                  </span>
                   <span className="isi-modul">
                     <strong>{m.judul}</strong>
                     <span>{m.ringkasan}</span>
-                    <small>✏️ {m.kuis.length} soal latihan</small>
+                    <small>
+                      ✏️ {m.kuis.length} soal latihan
+                      {nilai && (
+                        <b className="lencana-selesai">
+                          ✔ Sudah dikerjakan · nilai terbaik {nilai.skor}/{nilai.total}
+                        </b>
+                      )}
+                    </small>
                   </span>
                   <span className="aksi-modul">
                     <Bintang jumlah={b} />
-                    <span className="tombol kecil-isi">{b ? 'Ulangi' : 'Mulai'}</span>
+                    <span className="tombol kecil-isi">{nilai ? 'Ulangi' : 'Mulai'}</span>
                   </span>
                 </Link>
               </li>

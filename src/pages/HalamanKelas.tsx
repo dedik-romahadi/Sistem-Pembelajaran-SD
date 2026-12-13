@@ -6,7 +6,7 @@ import { useProgres } from '../lib/progres'
 
 export default function HalamanKelas() {
   const { kelas } = useParams()
-  const { bintangModul } = useProgres()
+  const { bintangModul, nilaiModul } = useProgres()
   return (
     <>
       <p className="remah">
@@ -20,6 +20,7 @@ export default function HalamanKelas() {
         {DAFTAR_MAPEL.map((m, i) => {
           const daftar = MODUL[`${kelas}-${m.id}`] ?? []
           const dapat = daftar.reduce((s, d) => s + bintangModul(d.id), 0)
+          const selesai = daftar.filter((d) => nilaiModul(d.id)).length
           return (
             <Link
               key={m.id}
@@ -29,7 +30,13 @@ export default function HalamanKelas() {
             >
               <span className="ikon-mapel">{m.ikon}</span>
               <strong>{m.nama}</strong>
-              <small>{daftar.length ? `${daftar.length} modul` : 'Segera hadir'}</small>
+              <small>
+                {daftar.length === 0
+                  ? 'Segera hadir'
+                  : selesai
+                    ? `${selesai} dari ${daftar.length} modul selesai`
+                    : `${daftar.length} modul`}
+              </small>
               {daftar.length > 0 && (
                 <div className="bilah-mini" aria-label={`${dapat} dari ${daftar.length * 3} bintang`}>
                   <div style={{ width: `${(dapat / (daftar.length * 3)) * 100}%` }} />

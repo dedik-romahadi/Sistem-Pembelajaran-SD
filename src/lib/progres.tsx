@@ -9,6 +9,8 @@ import { useSinkronSoalSalah } from './ulang'
 type ProgresNilai = {
   hasil: HasilKuis[]
   bintangModul: (modulId: string) => number
+  // Nilai terbaik modul bila sudah pernah dikerjakan sampai selesai (berapa pun nilainya).
+  nilaiModul: (modulId: string) => HasilKuis | undefined
   totalBintang: number
   streak: number
   catat: (h: HasilKuis) => Promise<HasilSimpan>
@@ -45,10 +47,12 @@ export function ProgresProvider({ children }: { children: ReactNode }) {
 
   const nilai = useMemo<ProgresNilai>(() => {
     const milikSiswa = uidSiswa ? hasil.filter((h) => h.uid === uidSiswa) : []
+    const perModul = new Map(milikSiswa.map((h) => [h.modulId, h]))
     const peta = new Map(milikSiswa.map((h) => [h.modulId, hitungBintang(h.skor, h.total)]))
     return {
       hasil: milikSiswa,
       bintangModul: (id) => peta.get(id) ?? 0,
+      nilaiModul: (id) => perModul.get(id),
       totalBintang: [...peta.values()].reduce((a, b) => a + b, 0),
       streak: streakSaatIni(profil?.streakHari, profil?.streakTerakhir),
       catat,

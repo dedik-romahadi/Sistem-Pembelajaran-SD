@@ -1938,3 +1938,11 @@ a.kartu-3d:active {
     grid-template-columns: 1fr 1fr;
   }
 }
+
+/* Tanda modul sudah dikerjakan (berapa pun nilainya) */
+.lencana-selesai {
+  display: block;
+  margin-top: 0.25rem;
+  color: #15803d;
+  font-weight: 800;
+}
