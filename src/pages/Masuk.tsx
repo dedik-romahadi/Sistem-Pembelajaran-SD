@@ -1,0 +1,108 @@
+import { useState, type FormEvent } from 'react'
+import { useNavigate } from 'react-router-dom'
+import { DAFTAR_KELAS } from '../data/kurikulum'
+import { useAuth, type Peran } from '../lib/auth'
+import { firebaseAktif } from '../lib/firebase'
+
+export default function Masuk() {
+  const { masuk, daftar, masukDemo } = useAuth()
+  const navigasi = useNavigate()
+  const [mode, setMode] = useState<'masuk' | 'daftar'>(firebaseAktif ? 'masuk' : 'daftar')
+  const [email, setEmail] = useState('')
+  const [sandi, setSandi] = useState('')
+  const [nama, setNama] = useState('')
+  const [peran, setPeran] = useState<Peran>('siswa')
+  const [kelas, setKelas] = useState(1)
+  const [anak, setAnak] = useState('')
+  const [galat, setGalat] = useState('')
+
+  async function kirim(e: FormEvent) {
+    e.preventDefault()
+    setGalat('')
+    const data = {
+      nama,
+      peran,
+      kelas: peran === 'siswa' ? kelas : undefined,
+      anakUid: peran === 'ortu' ? anak.trim() : undefined,
+    }
+    try {
+      if (!firebaseAktif) masukDemo(data)
+      else if (mode === 'masuk') await masuk(email, sandi)
+      else await daftar(email, sandi, data)
+      navigasi('/')
+    } catch (err) {
+      setGalat(err instanceof Error ? err.message : 'Terjadi kesalahan.')
+    }
+  }
+
+  const isianProfil = mode === 'daftar'
+  // Di mode demo, guru boleh dipilih agar fitur rapor guru bisa dicoba.
+  const peranTersedia: Peran[] = firebaseAktif ? ['siswa', 'ortu'] : ['siswa', 'guru', 'ortu']
+
+  return (
+    <form className="formulir" onSubmit={(e) => void kirim(e)}>
+      <h1>{mode === 'masuk' ? 'Masuk' : firebaseAktif ? 'Daftar Akun' : 'Masuk (Mode Demo)'}</h1>
+
+      {firebaseAktif && (
+        <>
+          <label>
+            Email
+            <input type="email" required value={email} onChange={(e) => setEmail(e.target.value)} />
+          </label>
+          <label>
+            Kata sandi
+            <input type="password" required minLength={6} value={sandi} onChange={(e) => setSandi(e.target.value)} />
+          </label>
+        </>
+      )}
+
+      {isianProfil && (
+        <>
+          <label>
+            Nama
+            <input required value={nama} onChange={(e) => setNama(e.target.value)} />
+          </label>
+          <label>
+            Saya adalah
+            <select value={peran} onChange={(e) => setPeran(e.target.value as Peran)}>
+              {peranTersedia.map((p) => (
+                <option key={p} value={p}>
+                  {p === 'siswa' ? 'Siswa' : p === 'guru' ? 'Guru' : 'Orang tua'}
+                </option>
+              ))}
+            </select>
+          </label>
+          {peran === 'siswa' && (
+            <label>
+              Kelas
+              <select value={kelas} onChange={(e) => setKelas(Number(e.target.value))}>
+                {DAFTAR_KELAS.map((k) => (
+                  <option key={k.nomor} value={k.nomor}>
+                    Kelas {k.nomor}
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
+          {peran === 'ortu' && (
+            <label>
+              {firebaseAktif ? 'Kode siswa anak (lihat di halaman Rapor anak)' : 'Nama anak'}
+              <input required value={anak} onChange={(e) => setAnak(e.target.value)} />
+            </label>
+          )}
+        </>
+      )}
+
+      {galat && <p className="galat">{galat}</p>}
+      <button className="tombol" type="submit">
+        {mode === 'masuk' ? 'Masuk' : firebaseAktif ? 'Daftar' : 'Mulai'}
+      </button>
+
+      {firebaseAktif && (
+        <button type="button" className="tautan" onClick={() => setMode(mode === 'masuk' ? 'daftar' : 'masuk')}>
+          {mode === 'masuk' ? 'Belum punya akun? Daftar' : 'Sudah punya akun? Masuk'}
+        </button>
+      )}
+    </form>
+  )
+}

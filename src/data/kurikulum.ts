@@ -1,0 +1,136 @@
+// Struktur kurikulum: kelas → mata pelajaran → modul (materi + kuis).
+// Isi di bawah adalah CONTOH awal; tambahkan modul baru dengan pola yang sama.
+
+export type Soal = {
+  pertanyaan: string
+  pilihan: string[]
+  jawaban: number // indeks pilihan yang benar
+  pembahasan?: string
+}
+
+export type Modul = {
+  id: string // unik di seluruh aplikasi, mis. "k1-mat-bilangan"
+  judul: string
+  ringkasan: string
+  materi: string[] // paragraf materi
+  kuis: Soal[]
+}
+
+export type Mapel = {
+  id: string
+  nama: string
+  ikon: string
+  warna: string
+}
+
+export type Kelas = {
+  nomor: number
+  fase: 'A' | 'B' | 'C' // fase Kurikulum Merdeka
+}
+
+export const DAFTAR_KELAS: Kelas[] = [
+  { nomor: 1, fase: 'A' },
+  { nomor: 2, fase: 'A' },
+  { nomor: 3, fase: 'B' },
+  { nomor: 4, fase: 'B' },
+  { nomor: 5, fase: 'C' },
+  { nomor: 6, fase: 'C' },
+]
+
+export const DAFTAR_MAPEL: Mapel[] = [
+  { id: 'mat', nama: 'Matematika', ikon: '🔢', warna: '#2563eb' },
+  { id: 'bind', nama: 'Bahasa Indonesia', ikon: '📖', warna: '#dc2626' },
+  { id: 'ipas', nama: 'IPAS', ikon: '🌱', warna: '#16a34a' },
+  { id: 'pp', nama: 'Pendidikan Pancasila', ikon: '🦅', warna: '#b45309' },
+  { id: 'bing', nama: 'Bahasa Inggris', ikon: '🔤', warna: '#7c3aed' },
+]
+
+// Kunci: `${kelas}-${mapelId}`
+export const MODUL: Record<string, Modul[]> = {
+  '1-mat': [
+    {
+      id: 'k1-mat-bilangan',
+      judul: 'Mengenal Bilangan 1 sampai 10',
+      ringkasan: 'Membilang benda dan menulis lambang bilangan.',
+      materi: [
+        'Bilangan dipakai untuk menghitung banyak benda. Kita mulai dari 1, 2, 3, sampai 10.',
+        'Coba hitung jarimu satu per satu. Satu tangan punya 5 jari. Dua tangan punya 10 jari.',
+        'Bilangan yang lebih besar berarti bendanya lebih banyak. 7 lebih banyak daripada 4.',
+      ],
+      kuis: [
+        { pertanyaan: '🍎🍎🍎 Ada berapa apel?', pilihan: ['2', '3', '4'], jawaban: 1 },
+        { pertanyaan: 'Berapa jumlah jari pada satu tangan?', pilihan: ['5', '10', '4'], jawaban: 0 },
+        {
+          pertanyaan: 'Mana yang lebih banyak?',
+          pilihan: ['4', '7', 'Sama banyak'],
+          jawaban: 1,
+          pembahasan: '7 lebih besar daripada 4.',
+        },
+      ],
+    },
+  ],
+  '1-bind': [
+    {
+      id: 'k1-bind-vokal',
+      judul: 'Huruf Vokal',
+      ringkasan: 'Mengenal huruf a, i, u, e, o.',
+      materi: [
+        'Huruf vokal ada lima: a, i, u, e, o.',
+        'Setiap kata dalam bahasa Indonesia memiliki huruf vokal. Contoh: b-a-j-u, b-u-k-u.',
+      ],
+      kuis: [
+        { pertanyaan: 'Manakah huruf vokal?', pilihan: ['b', 'a', 'k'], jawaban: 1 },
+        { pertanyaan: 'Huruf vokal pada kata "buku" adalah …', pilihan: ['b dan k', 'u', 'a'], jawaban: 1 },
+      ],
+    },
+  ],
+  '4-ipas': [
+    {
+      id: 'k4-ipas-tumbuhan',
+      judul: 'Bagian Tubuh Tumbuhan',
+      ringkasan: 'Akar, batang, daun, bunga, dan fungsinya.',
+      materi: [
+        'Akar menyerap air dan zat hara dari tanah serta menahan tumbuhan agar tidak roboh.',
+        'Batang mengangkut air dari akar ke daun. Daun membuat makanan melalui fotosintesis dengan bantuan cahaya matahari.',
+        'Bunga adalah alat perkembangbiakan tumbuhan.',
+      ],
+      kuis: [
+        { pertanyaan: 'Bagian tumbuhan yang menyerap air dari tanah adalah …', pilihan: ['Daun', 'Akar', 'Bunga'], jawaban: 1 },
+        { pertanyaan: 'Fotosintesis terjadi di …', pilihan: ['Daun', 'Batang', 'Akar'], jawaban: 0 },
+        { pertanyaan: 'Fungsi bunga adalah …', pilihan: ['Mengangkut air', 'Perkembangbiakan', 'Menyimpan udara'], jawaban: 1 },
+      ],
+    },
+  ],
+  '5-mat': [
+    {
+      id: 'k5-mat-pecahan',
+      judul: 'Penjumlahan Pecahan',
+      ringkasan: 'Menjumlahkan pecahan berpenyebut sama dan berbeda.',
+      materi: [
+        'Jika penyebutnya sama, jumlahkan pembilangnya saja: 1/5 + 2/5 = 3/5.',
+        'Jika penyebutnya berbeda, samakan dulu penyebutnya dengan KPK. Contoh: 1/2 + 1/3 = 3/6 + 2/6 = 5/6.',
+      ],
+      kuis: [
+        { pertanyaan: '2/7 + 3/7 = …', pilihan: ['5/14', '5/7', '6/7'], jawaban: 1 },
+        {
+          pertanyaan: '1/2 + 1/4 = …',
+          pilihan: ['2/6', '3/4', '2/4'],
+          jawaban: 1,
+          pembahasan: '1/2 = 2/4, jadi 2/4 + 1/4 = 3/4.',
+        },
+      ],
+    },
+  ],
+}
+
+export function cariModul(id: string): { modul: Modul; kelas: number; mapel: Mapel } | null {
+  for (const [kunci, daftar] of Object.entries(MODUL)) {
+    const modul = daftar.find((m) => m.id === id)
+    if (modul) {
+      const [kelas, mapelId] = kunci.split('-')
+      const mapel = DAFTAR_MAPEL.find((m) => m.id === mapelId)!
+      return { modul, kelas: Number(kelas), mapel }
+    }
+  }
+  return null
+}

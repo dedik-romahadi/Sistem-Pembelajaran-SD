@@ -1,0 +1,33 @@
+rules_version = '2';
+
+// Aturan keamanan Firestore. Terapkan dengan: firebase deploy --only firestore:rules
+// Peran 'guru' TIDAK bisa dipilih sendiri; admin mengubah field `peran` di Firebase Console.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function masuk() { return request.auth != null; }
+    function profil() { return get(/databases/$(database)/documents/users/$(request.auth.uid)).data; }
+    function guru() { return masuk() && profil().peran == 'guru'; }
+
+    match /users/{uid} {
+      allow read: if masuk() && (request.auth.uid == uid || guru());
+      allow create: if masuk() && request.auth.uid == uid
+        && request.resource.data.peran in ['siswa', 'ortu'];
+      // Pengguna boleh mengubah profilnya, tetapi tidak boleh mengganti peran.
+      allow update: if masuk() && request.auth.uid == uid
+        && request.resource.data.peran == resource.data.peran;
+    }
+
+    match /hasil/{id} {
+      allow read: if masuk() && (
+        resource.data.uid == request.auth.uid
+        || guru()
+        || (profil().peran == 'ortu' && profil().anakUid == resource.data.uid)
+      );
+      // Hanya siswa yang menulis nilainya sendiri, dengan id dokumen `${uid}_${modulId}`.
+      allow write: if masuk() && profil().peran == 'siswa'
+        && request.resource.data.uid == request.auth.uid
+        && id == request.auth.uid + '_' + request.resource.data.modulId;
+    }
+  }
+}
