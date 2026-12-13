@@ -2,6 +2,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState, t
 import { useAuth } from './auth'
 import { ambilHasil, simpanHasil, type HasilKuis, type HasilSimpan } from './hasil'
 import { hitungBintang, streakSaatIni } from './nilai'
+import { useSinkronSoalSalah } from './ulang'
 
 // Progres siswa yang sedang masuk: nilai terbaik per modul, bintang, dan streak.
 // Untuk guru, orang tua, atau tamu, daftar hasil kosong.
@@ -19,6 +20,7 @@ export function ProgresProvider({ children }: { children: ReactNode }) {
   const { profil, catatAktivitas } = useAuth()
   const [hasil, setHasil] = useState<HasilKuis[]>([])
   const uidSiswa = profil?.peran === 'siswa' ? profil.uid : null
+  useSinkronSoalSalah()
 
   useEffect(() => {
     if (!uidSiswa) return

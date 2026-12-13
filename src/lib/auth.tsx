@@ -12,6 +12,7 @@ export type Profil = {
   anakUids?: string[] // untuk orang tua: kode siswa anak-anaknya (boleh kosong)
   streakHari?: number // untuk siswa: jumlah hari belajar berturut-turut
   streakTerakhir?: string // tanggal terakhir belajar, YYYY-MM-DD (waktu lokal)
+  soalSalah?: string[] // id soal yang terakhir dijawab salah (disinkronkan oleh ./ulang)
 }
 
 type DataDaftar = { nama: string; peran: Peran; kelas?: number; kodeAnak?: string }

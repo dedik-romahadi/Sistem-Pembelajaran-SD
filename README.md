@@ -13,8 +13,9 @@ Dibangun dengan Vite + React + TypeScript, data akun dan nilai di Firebase, disa
 - **Bank soal Bahasa Indonesia Kelas 3**: 100 soal dalam 5 modul (adab di tempat umum, kalimat dan ejaan,
   tokoh cerita dan pendapat, berbakti dan fabel, peristiwa dan pantun). Soal, cerita, puisi, dan pantun
   ditulis sendiri mengikuti cakupan materi kelas 3, bukan disalin dari buku.
-- **Ulangi soal yang salah**: soal yang dijawab salah dicatat per perangkat dan bisa diulang dari hasil
-  latihan, halaman modul, atau halaman mata pelajaran. Soal yang sudah benar keluar dari daftar;
+- **Ulangi soal yang salah**: soal yang dijawab salah dicatat dan bisa diulang dari hasil latihan, halaman
+  modul, atau halaman mata pelajaran. Dengan akun, daftarnya tersimpan di akun sehingga ikut di semua
+  perangkat (mode tamu/demo: hanya di perangkat itu). Soal yang sudah benar keluar dari daftar;
   latihan ulang tidak mengubah nilai rapor.
 - **Bacakan teks**: materi dan soal bisa dibacakan dalam bahasa Indonesia (Web Speech API bawaan peramban).
 - **Gamifikasi**: 1–3 bintang per modul (nilai terbaik disimpan), lencana, dan streak hari belajar.
@@ -50,6 +51,13 @@ login Email/Password). Konfigurasi web ada di [`.env`](.env); nilainya memang pu
 - **Akun guru:** daftar seperti biasa sebagai siswa/orang tua, lalu ubah field `peran` menjadi `guru`
   di dokumen `users/{uid}` lewat Console.
 - **Mode demo lokal** (tanpa Firebase): buat `.env.local` berisi keempat variabel `VITE_FIREBASE_*` dengan nilai kosong.
+- **Uji dengan Firebase Emulator** (tanpa menyentuh data asli; butuh Java dan `firebase-tools`):
+  buat `.env.local` berisi `VITE_FIREBASE_API_KEY=demo-key`, `VITE_FIREBASE_AUTH_DOMAIN=demo-sd.firebaseapp.com`,
+  `VITE_FIREBASE_PROJECT_ID=demo-sd`, `VITE_FIREBASE_APP_ID=demo-app`, `VITE_FIREBASE_EMULATOR=1`, lalu jalankan
+  `npx firebase emulators:start --only auth,firestore --project demo-sd` dan `npm run dev`.
+  Emulator memakai `firestore.rules`, jadi aturan keamanan ikut teruji. Di Windows dengan Java 21+, bila emulator
+  Firestore gagal dengan *Unable to establish loopback connection*, set
+  `JAVA_TOOL_OPTIONS=-Djdk.net.unixdomain.tmpdir=C:\Users\Public\jtmp` (folder pendek tanpa spasi, buat dulu).
 
 ## Menambah materi
 
@@ -60,7 +68,7 @@ Semua materi ada di [`src/data/kurikulum.ts`](src/data/kurikulum.ts). Tambahkan 
 
 | Koleksi | Dokumen | Isi |
 |---|---|---|
-| `users` | `{uid}` | `nama`, `peran` (`siswa`/`guru`/`ortu`), `kelas`, `anakUids` (kode siswa anak, maks. 10), `streakHari`, `streakTerakhir` |
+| `users` | `{uid}` | `nama`, `peran` (`siswa`/`guru`/`ortu`), `kelas`, `anakUids` (kode siswa anak, maks. 10), `streakHari`, `streakTerakhir`, `soalSalah` (id soal yang terakhir dijawab salah) |
 | `hasil` | `{uid}_{modulId}` | nilai **terbaik** per modul: `uid`, `nama`, `kelas`, `modulId`, `skor`, `total`, `waktu` |
 
 Jangan menyimpan data pribadi siswa di repositori ini; repo bersifat publik.
