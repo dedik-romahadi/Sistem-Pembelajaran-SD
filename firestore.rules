@@ -27,7 +27,9 @@ service cloud.firestore {
       // Hanya siswa yang menulis nilainya sendiri, dengan id dokumen `${uid}_${modulId}`.
       allow write: if masuk() && profil().peran == 'siswa'
         && request.resource.data.uid == request.auth.uid
-        && id == request.auth.uid + '_' + request.resource.data.modulId;
+        && id == request.auth.uid + '_' + request.resource.data.modulId
+        && request.resource.data.skor is int && request.resource.data.total is int
+        && request.resource.data.skor >= 0 && request.resource.data.skor <= request.resource.data.total;
     }
   }
 }

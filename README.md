@@ -17,16 +17,18 @@ npm install
 npm run dev
 ```
 
-Tanpa konfigurasi Firebase, aplikasi berjalan dalam **mode demo**: masuk cukup dengan nama dan peran,
-data tersimpan di `localStorage` peramban.
+Aplikasi langsung terhubung ke Firebase. Data yang dibuat saat mencoba di komputer ikut masuk ke database yang sama.
 
-## Menghubungkan Firebase
+## Firebase
 
-1. Buat proyek di Firebase Console, aktifkan **Authentication → Email/Password** dan **Firestore**.
-2. Salin `.env.example` menjadi `.env.local`, isi nilainya dari *Project settings → Your apps (Web)*.
-3. Terapkan aturan keamanan: `firebase deploy --only firestore:rules` (berkas `firestore.rules`).
-4. Akun guru: daftarkan seperti biasa, lalu ubah field `peran` menjadi `guru` di dokumen `users/{uid}` lewat Console.
-5. Untuk build GitHub Pages, isi nilai yang sama sebagai *Actions secrets* di repo.
+Proyek Firebase: `sistem-pembelajaran-sd` (paket Spark, Firestore di `asia-southeast2` Jakarta,
+login Email/Password). Konfigurasi web ada di [`.env`](.env); nilainya memang publik.
+
+- **Aturan keamanan** ada di [`firestore.rules`](firestore.rules). Setelah diubah, salin ke
+  Firebase Console → Firestore → Rules → Publish (atau `firebase deploy --only firestore:rules`).
+- **Akun guru:** daftar seperti biasa sebagai siswa/orang tua, lalu ubah field `peran` menjadi `guru`
+  di dokumen `users/{uid}` lewat Console.
+- **Mode demo lokal** (tanpa Firebase): buat `.env.local` berisi keempat variabel `VITE_FIREBASE_*` dengan nilai kosong.
 
 ## Menambah materi
 
