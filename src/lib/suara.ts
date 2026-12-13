@@ -28,7 +28,7 @@ function nada(frekuensi: number, mulai: number, durasi: number, tipe: Oscillator
   osc.stop(t + durasi + 0.05)
 }
 
-export type JenisBunyi = 'benar' | 'salah' | 'selesai' | 'sempurna' | 'klik'
+export type JenisBunyi = 'benar' | 'salah' | 'selesai' | 'sempurna' | 'klik' | 'owi'
 
 export function bunyi(jenis: JenisBunyi) {
   if (!suaraAktif()) return
@@ -52,6 +52,11 @@ export function bunyi(jenis: JenisBunyi) {
       break
     case 'selesai':
       ;[523, 659, 784].forEach((f, i) => nada(f, i * 0.11, 0.22, 'triangle'))
+      break
+    case 'owi':
+      // "Hu-huu" burung hantu yang lembut.
+      nada(587, 0, 0.16, 'sine', 0.08)
+      nada(494, 0.2, 0.32, 'sine', 0.08)
       break
     case 'sempurna':
       ;[523, 659, 784, 1047, 1319].forEach((f, i) => nada(f, i * 0.09, 0.28, 'triangle'))

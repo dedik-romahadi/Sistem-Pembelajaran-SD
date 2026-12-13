@@ -266,12 +266,368 @@ h2 {
   overflow: visible;
 }
 
-.owi-semangat {
-  animation: lompat 1.6s ease-in-out infinite;
+.owi {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
 }
 
-.owi-senang {
-  animation: melayang 3s ease-in-out infinite;
+/* Setiap bagian berputar/berskala terhadap titik di koordinat viewBox (0–120). */
+.owi g,
+.owi path,
+.owi ellipse {
+  transform-box: view-box;
+}
+
+/* Gerak badan sesuai suasana: melayang, meloncat, atau bergoyang berpikir. */
+.owi-tubuh {
+  transform-origin: 60px 114px;
+  animation: owi-napas 3.2s ease-in-out infinite;
+}
+
+.owi-senang .owi-tubuh {
+  animation: owi-apung 3s ease-in-out infinite;
+}
+
+.owi-semangat .owi-tubuh {
+  animation: owi-loncat 1.6s ease-in-out infinite;
+}
+
+.owi-berpikir .owi-tubuh {
+  animation: owi-timbang 4s ease-in-out infinite;
+}
+
+.owi-bayangan {
+  transform-origin: 60px 117px;
+}
+
+.owi-senang .owi-bayangan {
+  animation: owi-bayang-apung 3s ease-in-out infinite;
+}
+
+.owi-semangat .owi-bayangan {
+  animation: owi-bayang-loncat 1.6s ease-in-out infinite;
+}
+
+/* Kepala sesekali dimiringkan, seperti sedang memperhatikan. */
+.owi-kepala {
+  transform-origin: 60px 66px;
+  animation: owi-miring 6s ease-in-out infinite;
+  animation-delay: var(--jeda, 0s);
+}
+
+.owi-berpikir .owi-kepala {
+  animation: owi-miring-pikir 4s ease-in-out infinite;
+}
+
+/* Kedip: kelopak turun menutup mata terbuka sebentar, lalu naik lagi. */
+.owi-kelopak {
+  transform-origin: 60px 28px;
+  transform: scaleY(0);
+  animation: owi-kedip 4s infinite;
+  animation-delay: var(--jeda, 0s);
+}
+
+.owi-pupil {
+  animation: owi-lirik 5s ease-in-out infinite;
+}
+
+/* Jambul bergerak-gerak. */
+.owi-jambul-kiri {
+  transform-origin: 34px 26px;
+  animation: owi-jambul-kiri 5s ease-in-out infinite;
+  animation-delay: var(--jeda, 0s);
+}
+
+.owi-jambul-kanan {
+  transform-origin: 86px 26px;
+  animation: owi-jambul-kanan 5s ease-in-out infinite;
+  animation-delay: var(--jeda, 0s);
+}
+
+/* Sayap: melambai "hai" saat senang, mengepak saat semangat. */
+.owi-sayap-kiri {
+  transform-origin: 24px 52px;
+}
+
+.owi-sayap-kanan {
+  transform-origin: 96px 52px;
+}
+
+.owi-senang .owi-sayap-kanan {
+  animation: owi-lambai 5s ease-in-out infinite;
+  animation-delay: var(--jeda, 0s);
+}
+
+.owi-semangat .owi-sayap-kiri {
+  animation: owi-kepak-kiri 0.4s ease-in-out infinite alternate;
+}
+
+.owi-semangat .owi-sayap-kanan {
+  animation: owi-kepak-kanan 0.4s ease-in-out infinite alternate;
+}
+
+/* Pipi merona. */
+.owi-senang .owi-pipi,
+.owi-semangat .owi-pipi {
+  transform-origin: center;
+  transform-box: fill-box;
+  animation: owi-rona 2.4s ease-in-out infinite;
+}
+
+/* Diketuk: lompat berputar, sayap mengepak cepat, kilau beterbangan. */
+.owi-reaksi {
+  transform-origin: 60px 70px;
+}
+
+.owi-hore .owi-reaksi {
+  animation: owi-hore 0.9s cubic-bezier(0.3, 0.7, 0.4, 1);
+}
+
+.owi-hore .owi-sayap-kiri {
+  animation: owi-kepak-kiri 0.12s ease-in-out 8 alternate;
+}
+
+.owi-hore .owi-sayap-kanan {
+  animation: owi-kepak-kanan 0.12s ease-in-out 8 alternate;
+}
+
+.owi-kilau path {
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 0;
+  animation: owi-kilau 0.9s ease-out forwards;
+}
+
+.owi-kilau .kilau-2 {
+  animation-delay: 0.1s;
+}
+
+.owi-kilau .kilau-3 {
+  animation-delay: 0.2s;
+}
+
+@keyframes owi-napas {
+  50% {
+    transform: scale(1.025, 0.985);
+  }
+}
+
+@keyframes owi-apung {
+  0%,
+  100% {
+    transform: translateY(0) scale(1, 1);
+  }
+  50% {
+    transform: translateY(-5px) scale(0.98, 1.02);
+  }
+}
+
+@keyframes owi-bayang-apung {
+  50% {
+    transform: scale(0.85);
+    opacity: 0.08;
+  }
+}
+
+@keyframes owi-loncat {
+  0%,
+  70%,
+  100% {
+    transform: translateY(0) scale(1, 1);
+  }
+  15% {
+    transform: translateY(0) scale(1.07, 0.92);
+  }
+  35% {
+    transform: translateY(-14px) scale(0.95, 1.06) rotate(-3deg);
+  }
+  52% {
+    transform: translateY(0) scale(1.05, 0.95);
+  }
+  62% {
+    transform: translateY(-3px) scale(1, 1) rotate(2deg);
+  }
+}
+
+@keyframes owi-bayang-loncat {
+  0%,
+  70%,
+  100% {
+    transform: scale(1);
+  }
+  15% {
+    transform: scale(1.08);
+  }
+  35% {
+    transform: scale(0.65);
+    opacity: 0.06;
+  }
+}
+
+@keyframes owi-timbang {
+  0%,
+  100% {
+    transform: rotate(-3deg);
+  }
+  50% {
+    transform: rotate(3deg);
+  }
+}
+
+@keyframes owi-miring {
+  0%,
+  55%,
+  100% {
+    transform: rotate(0);
+  }
+  62%,
+  78% {
+    transform: rotate(8deg);
+  }
+}
+
+@keyframes owi-miring-pikir {
+  0%,
+  100% {
+    transform: rotate(-6deg);
+  }
+  50% {
+    transform: rotate(-10deg) translateY(-1px);
+  }
+}
+
+@keyframes owi-kedip {
+  0%,
+  90%,
+  98%,
+  100% {
+    transform: scaleY(0);
+  }
+  94% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes owi-lirik {
+  0%,
+  20%,
+  100% {
+    transform: translate(0, 0);
+  }
+  30%,
+  50% {
+    transform: translate(-5px, 1px);
+  }
+  60%,
+  80% {
+    transform: translate(1px, -1px);
+  }
+}
+
+@keyframes owi-jambul-kiri {
+  0%,
+  80%,
+  90%,
+  100% {
+    transform: rotate(0);
+  }
+  85%,
+  95% {
+    transform: rotate(-14deg);
+  }
+}
+
+@keyframes owi-jambul-kanan {
+  0%,
+  80%,
+  90%,
+  100% {
+    transform: rotate(0);
+  }
+  85%,
+  95% {
+    transform: rotate(14deg);
+  }
+}
+
+@keyframes owi-lambai {
+  0%,
+  10%,
+  100% {
+    transform: rotate(0);
+  }
+  18%,
+  30% {
+    transform: rotate(-120deg);
+  }
+  24%,
+  36% {
+    transform: rotate(-90deg);
+  }
+  44% {
+    transform: rotate(0);
+  }
+}
+
+@keyframes owi-kepak-kiri {
+  from {
+    transform: rotate(15deg);
+  }
+  to {
+    transform: rotate(55deg);
+  }
+}
+
+@keyframes owi-kepak-kanan {
+  from {
+    transform: rotate(-15deg);
+  }
+  to {
+    transform: rotate(-55deg);
+  }
+}
+
+@keyframes owi-rona {
+  50% {
+    opacity: 0.85;
+    transform: scale(1.25);
+  }
+}
+
+@keyframes owi-hore {
+  0% {
+    transform: translateY(0) rotate(0) scale(1);
+  }
+  12% {
+    transform: translateY(0) scale(1.1, 0.88);
+  }
+  45% {
+    transform: translateY(-22px) rotate(200deg) scale(1);
+  }
+  75% {
+    transform: translateY(0) rotate(360deg) scale(1);
+  }
+  86% {
+    transform: translateY(0) rotate(360deg) scale(1.08, 0.92);
+  }
+  100% {
+    transform: translateY(0) rotate(360deg) scale(1);
+  }
+}
+
+@keyframes owi-kilau {
+  0% {
+    opacity: 0;
+    transform: scale(0) rotate(0);
+  }
+  30% {
+    opacity: 1;
+    transform: scale(1.4) rotate(45deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-14px) scale(0.6) rotate(120deg);
+  }
 }
 
 .owi-bicara {
