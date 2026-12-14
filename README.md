@@ -53,6 +53,9 @@ login Email/Password). Konfigurasi web ada di [`.env`](.env); nilainya memang pu
   Firebase Console → Firestore → Rules → Publish (atau `firebase deploy --only firestore:rules`).
 - **Akun guru:** daftar seperti biasa sebagai siswa/orang tua, lalu ubah field `peran` menjadi `guru`
   di dokumen `users/{uid}` lewat Console.
+- **Ubah kelas siswa:** hanya akun guru, lewat Rapor → *Daftar Siswa* → **Ubah kelas**. Aturan Firestore
+  mengizinkan guru mengubah field `kelas` (1–6) saja pada akun siswa; siswa dan orang tua tidak bisa
+  mengubah kelas, termasuk kelasnya sendiri.
 - **Mode demo lokal** (tanpa Firebase): buat `.env.local` berisi keempat variabel `VITE_FIREBASE_*` dengan nilai kosong.
 - **Uji dengan Firebase Emulator** (tanpa menyentuh data asli; butuh Java dan `firebase-tools`):
   buat `.env.local` berisi `VITE_FIREBASE_API_KEY=demo-key`, `VITE_FIREBASE_AUTH_DOMAIN=demo-sd.firebaseapp.com`,

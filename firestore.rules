@@ -25,10 +25,18 @@ service cloud.firestore {
       allow create: if masuk() && request.auth.uid == uid
         && request.resource.data.peran in ['siswa', 'ortu']
         && daftarAnakSah(request.resource.data);
-      // Pengguna boleh mengubah profilnya (mis. menghubungkan anak), tetapi tidak boleh mengganti peran.
+      // Pengguna boleh mengubah profilnya (mis. menghubungkan anak), tetapi tidak boleh mengganti peran
+      // atau kelasnya sendiri. Kelas hanya diubah oleh guru (aturan di bawah).
       allow update: if masuk() && request.auth.uid == uid
         && request.resource.data.peran == resource.data.peran
+        && request.resource.data.get('kelas', null) == resource.data.get('kelas', null)
         && daftarAnakSah(request.resource.data);
+      // Guru boleh mengubah kelas siswa (1–6), dan hanya field `kelas`.
+      allow update: if guru() && request.auth.uid != uid
+        && resource.data.peran == 'siswa'
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['kelas'])
+        && request.resource.data.kelas is int
+        && request.resource.data.kelas >= 1 && request.resource.data.kelas <= 6;
     }
 
     match /hasil/{id} {

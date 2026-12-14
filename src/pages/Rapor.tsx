@@ -1,9 +1,10 @@
 import { useEffect, useState, type FormEvent } from 'react'
-import { cariModul, MODUL } from '../data/kurikulum'
+import { cariModul, DAFTAR_KELAS, MODUL } from '../data/kurikulum'
 import { MAKS_ANAK, useAuth, type Profil } from '../lib/auth'
 import { pesanGalat } from '../lib/pesanGalat'
 import { firebaseAktif } from '../lib/firebase'
 import { ambilHasil, type HasilKuis } from '../lib/hasil'
+import { ambilDaftarSiswa, ubahKelasSiswa, type RingkasSiswa } from '../lib/siswa'
 import { hitungBintang, hitungLencana, streakSaatIni } from '../lib/nilai'
 import { Bintang } from '../components/Bintang'
 
@@ -181,6 +182,111 @@ function RaporOrtu({ profil }: { profil: Profil }) {
   )
 }
 
+// Khusus guru: daftar semua siswa beserta tombol untuk mengubah kelasnya.
+function DaftarSiswa() {
+  const [daftar, setDaftar] = useState<RingkasSiswa[] | null>(null)
+  const [diubah, setDiubah] = useState<string | null>(null)
+  const [pilihan, setPilihan] = useState(1)
+  const [menyimpan, setMenyimpan] = useState(false)
+  const [pesan, setPesan] = useState('')
+  const [galat, setGalat] = useState('')
+
+  useEffect(() => {
+    ambilDaftarSiswa()
+      .then(setDaftar)
+      .catch((err) => setGalat(pesanGalat(err)))
+  }, [])
+
+  function mulaiUbah(s: RingkasSiswa) {
+    setDiubah(s.uid)
+    setPilihan(s.kelas ?? 1)
+    setPesan('')
+    setGalat('')
+  }
+
+  async function simpan(s: RingkasSiswa) {
+    if (menyimpan) return
+    setMenyimpan(true)
+    setGalat('')
+    try {
+      await ubahKelasSiswa(s.uid, pilihan)
+      setDaftar((lama) => (lama ?? []).map((x) => (x.uid === s.uid ? { ...x, kelas: pilihan } : x)))
+      setPesan(`Kelas ${s.nama} diubah menjadi Kelas ${pilihan}. Perubahan terlihat saat siswa membuka situs lagi.`)
+      setDiubah(null)
+    } catch (err) {
+      setGalat(pesanGalat(err))
+    } finally {
+      setMenyimpan(false)
+    }
+  }
+
+  return (
+    <section className="kartu-polos daftar-siswa">
+      <h2>👩‍🏫 Daftar Siswa</h2>
+      {!daftar ? (
+        galat ? null : <p>Memuat daftar siswa…</p>
+      ) : daftar.length === 0 ? (
+        <p className="kosong">Belum ada siswa terdaftar.</p>
+      ) : (
+        <table className="tabel">
+          <thead>
+            <tr>
+              <th>Nama</th>
+              <th>Kelas</th>
+              <th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody>
+            {daftar.map((s) => (
+              <tr key={s.uid}>
+                <td>{s.nama}</td>
+                <td>
+                  {diubah === s.uid ? (
+                    <select
+                      aria-label={`Kelas baru untuk ${s.nama}`}
+                      value={pilihan}
+                      disabled={menyimpan}
+                      onChange={(e) => setPilihan(Number(e.target.value))}
+                    >
+                      {DAFTAR_KELAS.map((k) => (
+                        <option key={k.nomor} value={k.nomor}>
+                          Kelas {k.nomor}
+                        </option>
+                      ))}
+                    </select>
+                  ) : s.kelas ? (
+                    `Kelas ${s.kelas}`
+                  ) : (
+                    '–'
+                  )}
+                </td>
+                <td className="aksi-siswa">
+                  {diubah === s.uid ? (
+                    <>
+                      <button className="tombol kecil" disabled={menyimpan} onClick={() => void simpan(s)}>
+                        {menyimpan ? 'Menyimpan…' : 'Simpan'}
+                      </button>
+                      <button className="tautan" disabled={menyimpan} onClick={() => setDiubah(null)}>
+                        Batal
+                      </button>
+                    </>
+                  ) : (
+                    <button className="tombol kecil" disabled={menyimpan} onClick={() => mulaiUbah(s)}>
+                      ✏️ Ubah kelas
+                    </button>
+                  )}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      )}
+      {pesan && <p className="berhasil">{pesan}</p>}
+      {galat && <p className="galat">{galat}</p>}
+    </section>
+  )
+}
+
 function RaporSiswaGuru({ profil }: { profil: Profil }) {
   const [hasil, setHasil] = useState<HasilKuis[] | null>(null)
   const [tersalin, setTersalin] = useState(false)
@@ -265,6 +371,8 @@ function RaporSiswaGuru({ profil }: { profil: Profil }) {
           </div>
         </section>
       )}
+
+      {profil.peran === 'guru' && <DaftarSiswa />}
 
       {hasil.length === 0 ? (
         <p className="kosong">Belum ada latihan yang dikerjakan.</p>

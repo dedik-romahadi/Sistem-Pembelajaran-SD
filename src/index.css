@@ -2343,3 +2343,26 @@ a.kartu-3d:active {
   font-weight: 700;
   opacity: 0.85;
 }
+
+/* Rapor guru: daftar siswa dan ubah kelas. */
+.daftar-siswa {
+  margin-bottom: 1.25rem;
+}
+
+.daftar-siswa .aksi-siswa {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.daftar-siswa select {
+  font: inherit;
+  padding: 0.25rem 0.4rem;
+  border-radius: 8px;
+}
+
+.berhasil {
+  color: #15803d;
+  font-weight: 700;
+}
