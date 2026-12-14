@@ -2366,3 +2366,10 @@ a.kartu-3d:active {
   color: #15803d;
   font-weight: 700;
 }
+
+/* Potongan teks Arab di dalam kalimat berbahasa Indonesia (komponen Teks). */
+bdi.arab {
+  unicode-bidi: isolate;
+  font-size: 1.12em;
+  line-height: 1.6;
+}

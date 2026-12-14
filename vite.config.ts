@@ -5,6 +5,14 @@ import { VitePWA } from 'vite-plugin-pwa'
 // base relatif agar build bisa disajikan di GitHub Pages (/Sistem-Pembelajaran-SD/).
 export default defineConfig({
   base: './',
+  build: {
+    rolldownOptions: {
+      output: {
+        // Bank soal dipisah dari kode aplikasi agar pembaruan kode tidak memaksa unduh ulang semua soal.
+        codeSplitting: { groups: [{ name: 'soal', test: /[\\/]src[\\/]data[\\/]/ }] },
+      },
+    },
+  },
   plugins: [
     react(),
     // PWA: bisa dipasang di HP/laptop dan dibuka tanpa internet. Semua berkas aplikasi
@@ -36,6 +44,8 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
+        // Bank soal besar: jangan sampai berkas data terlewat dari cache offline.
+        maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
       },
     }),
   ],

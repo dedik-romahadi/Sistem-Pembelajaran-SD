@@ -93,10 +93,27 @@ export const DAFTAR_MAPEL: Mapel[] = [
   { id: 'ipas', nama: 'IPAS', ikon: '🌱', warna: '#16a34a' },
   { id: 'pp', nama: 'Pendidikan Pancasila', ikon: '🦅', warna: '#b45309' },
   { id: 'bing', nama: 'Bahasa Inggris', ikon: '🔤', warna: '#7c3aed' },
+  { id: 'pai', nama: 'Pendidikan Agama Islam', ikon: '🕌', warna: '#0d9488' },
+  { id: 'arab', nama: 'Bahasa Arab', ikon: '🌙', warna: '#be185d' },
 ]
+
+// Modul kelas 3 yang tiap babnya disimpan sebagai file sendiri: src/data/kelas3/<mapel>/<nama>.ts
+// (mengekspor MODUL_INI). Urutan bab mengikuti buku pegangan sekolah.
+const BERKAS_KELAS3 = import.meta.glob<{ MODUL_INI: Modul }>('./kelas3/*/*.ts', { eager: true })
+const URUTAN_KELAS3: Record<string, string[]> = {
+  mat: ['bilangan', 'tambah-kurang', 'kali-bagi', 'pengukuran'],
+  pai: ['ibadah', 'hati', 'amalan-hati', 'ibadah-lisan', 'taharah', 'salat'],
+  arab: ['ke-masjid', 'di-masjid-1', 'wudu', 'di-masjid-2', 'pasar-1', 'pasar-2', 'restoran', 'klinik'],
+}
+function modulKelas3(mapel: string): Modul[] {
+  return URUTAN_KELAS3[mapel].flatMap((nama) => BERKAS_KELAS3[`./kelas3/${mapel}/${nama}.ts`]?.MODUL_INI ?? [])
+}
 
 // Kunci: `${kelas}-${mapelId}`
 export const MODUL: Record<string, Modul[]> = {
+  '3-mat': modulKelas3('mat'),
+  '3-pai': modulKelas3('pai'),
+  '3-arab': modulKelas3('arab'),
   '3-bind': MODUL_BIND_3.map((m) => ({ ...m, kuis: [...m.kuis, ...(BANK_BIND_3[m.id] ?? [])] })),
   '1-mat': [
     {

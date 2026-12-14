@@ -13,6 +13,7 @@ import { bunyi, hentikanBacaan } from '../lib/suara'
 import { Bintang } from './Bintang'
 import { OwiBicara } from './Maskot'
 import { TombolBaca } from './TombolBaca'
+import { Teks } from './Teks'
 
 const HURUF = ['A', 'B', 'C', 'D', 'E']
 const PUJIAN = ['Hebat! 🎉', 'Pintar sekali! ⭐', 'Betul! Kamu keren! 👏', 'Mantap! 💪']
@@ -237,9 +238,9 @@ export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚
             <ol>
               {salahRun.map((x) => (
                 <li key={x.id}>
-                  <span>{x.pertanyaan}</span>
+                  <span><Teks>{x.pertanyaan}</Teks></span>
                   <small>
-                    Jawaban benar: <b>{teksJawaban(x)}</b>
+                    Jawaban benar: <b><Teks>{teksJawaban(x)}</Teks></b>
                   </small>
                 </li>
               ))}
@@ -289,7 +290,7 @@ export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚
         <Ilustrasi soal={s} nomor={indeks} />
         {s.bacaan && <blockquote className="bacaan">{s.bacaan}</blockquote>}
         <div className="kepala-soal">
-          <h3>{s.pertanyaan}</h3>
+          <h3><Teks>{s.pertanyaan}</Teks></h3>
           <TombolBaca teks={teksDibacakan(s)} label="Dengarkan" />
         </div>
 
@@ -300,10 +301,10 @@ export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚
             <strong>{umpan}</strong>
             {!tepat && (
               <span>
-                Jawaban yang benar: <b>{teksJawaban(s)}</b>
+                Jawaban yang benar: <b><Teks>{teksJawaban(s)}</Teks></b>
               </span>
             )}
-            {s.pembahasan && <span>💡 {s.pembahasan}</span>}
+            {s.pembahasan && <span>💡 <Teks>{s.pembahasan}</Teks></span>}
             <button ref={tombolLanjut} className="tombol" onClick={() => void lanjut()}>
               {indeks + 1 < daftar.length ? 'Lanjut ➜' : 'Lihat Hasil 🏁'}
             </button>
@@ -361,7 +362,7 @@ function PilihanGanda({ soal, terjawab, onJawab }: PropsJawaban<SoalPilihan>) {
             ) : (
               <span className="huruf">{HURUF[j]}</span>
             )}
-            <span>{p}</span>
+            <span><Teks>{p}</Teks></span>
             {status === 'benar' && <span className="tanda">✔</span>}
             {status === 'salah' && <span className="tanda">✖</span>}
           </button>
@@ -462,7 +463,7 @@ function Susun({
             aria-label={`Lepas: ${item[i]}`}
           >
             {vertikal && <b className="nomor-keping">{n + 1}</b>}
-            {item[i]}
+            <Teks>{item[i]}</Teks>
           </button>
         ))}
       </div>
@@ -480,7 +481,7 @@ function Susun({
                 setSusunan((l) => [...l, i])
               }}
             >
-              {item[i]}
+              <Teks>{item[i]}</Teks>
             </button>
           )
         })}
@@ -548,7 +549,7 @@ function Pasangkan({ soal, terjawab, onJawab }: PropsJawaban<SoalPasangkan>) {
                 }}
               >
                 {n && <b className="nomor-keping">{n}</b>}
-                {kiri}
+                <Teks>{kiri}</Teks>
               </button>
             )
           })}
@@ -565,7 +566,7 @@ function Pasangkan({ soal, terjawab, onJawab }: PropsJawaban<SoalPasangkan>) {
                 onClick={() => pilihKanan(i)}
               >
                 {n && <b className="nomor-keping">{n}</b>}
-                {soal.pasangan[i][1]}
+                <Teks>{soal.pasangan[i][1]}</Teks>
               </button>
             )
           })}

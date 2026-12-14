@@ -7,6 +7,7 @@ import { Kuis } from '../components/Kuis'
 import { OwiBicara } from '../components/Maskot'
 import { PilihAnak } from '../components/PilihAnak'
 import { TombolBaca } from '../components/TombolBaca'
+import { Teks } from '../components/Teks'
 import { cariModul } from '../data/kurikulum'
 import { catatJawaban, useSoalSalah } from '../lib/ulang'
 import { catatPaket, modulBerpaket, pilihPaket, SOAL_PER_LATIHAN } from '../lib/paket'
@@ -77,7 +78,7 @@ export default function HalamanModul() {
         </div>
         <ol className="paragraf-materi">
           {modul.materi.map((p, i) => (
-            <li key={i}>{p}</li>
+            <li key={i}><Teks>{p}</Teks></li>
           ))}
         </ol>
       </section>

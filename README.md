@@ -15,6 +15,16 @@ Dibangun dengan Vite + React + TypeScript, data akun dan nilai di Firebase, disa
   cerita, puisi, dan pantun ditulis sendiri mengikuti cakupan materi kelas 3, bukan disalin dari buku.
   20 soal pertama ada di `src/data/bind-kelas3.ts`, 180 soal tambahan per modul di `src/data/bank/`.
   Periksa format, sebaran jenis, dan soal kembar dengan `node scripts/cek-soal.ts [nama-bab]`.
+- **Matematika, PAI, dan Bahasa Arab Kelas 3**: 18 modul, masing-masing berisi materi dan 200 soal
+  (3.600 soal). Matematika ada 4 modul (bilangan cacah sampai 10.000, penjumlahan dan pengurangan,
+  perkalian dan pembagian, pengukuran), PAI ada 6 modul (ibadah, hati, amalan hati, ibadah perkataan,
+  taharah, salat), dan Bahasa Arab ada 8 modul (ke masjid, di masjid 1 dan 2, tempat wudu, pasar 1 dan 2,
+  restoran, klinik). Cakupannya mengikuti buku pegangan sekolah, tetapi semua materi dan soal ditulis
+  sendiri; buku tidak disalin dan tidak disimpan di repo. Satu file per modul di
+  `src/data/kelas3/<mapel>/<bab>.ts` (ekspor `MODUL_INI`), dimuat otomatis oleh `kurikulum.ts`; urutan
+  bab diatur di `URUTAN_KELAS3`. Periksa dengan `node scripts/cek-modul.ts <file>`.
+- **Teks Arab**: potongan huruf Arab di dalam kalimat Indonesia ditampilkan dengan komponen `Teks`
+  (`<bdi dir="rtl">`), sehingga tanda baca dan angka di sekitarnya tidak terbalik arah.
 - **Latihan selalu berganti soal**: modul yang punya lebih dari 20 soal menampilkan 20 soal acak setiap
   latihan. Soal dari latihan sebelumnya tidak dipakai lagi dan soal yang paling jarang muncul didahulukan,
   sehingga 10 latihan berturut-turut menampilkan seluruh 200 soal. Paket terakhir disimpan di perangkat
