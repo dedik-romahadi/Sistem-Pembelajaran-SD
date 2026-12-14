@@ -760,7 +760,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '📜✅',
+      gambar: '📜',
       pertanyaan: 'Ibadah harus sesuai dengan tuntunan Rasulullah.',
       jawaban: true,
     },
@@ -1119,7 +1119,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '🌙✅',
+      gambar: '🌙',
       pertanyaan: 'Puasa Ramadan termasuk rukun Islam.',
       jawaban: true,
     },
@@ -1340,7 +1340,7 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '🕋❓',
+      gambar: '🖼️❓',
       pertanyaan: 'Rukun Islam yang dikerjakan dengan berkunjung ke Baitullah di Mekah adalah ....',
       pilihan: ['Puasa', 'Zakat', 'Haji', 'Salat'],
       ikonPilihan: ['🌙', '💰', '🕋', '🧎'],
@@ -1361,14 +1361,14 @@ export const MODUL_INI: Modul = {
       jawaban: 3,
     },
     {
-      gambar: '🌅❓',
+      gambar: '🖼️🔎',
       pertanyaan: 'Salat Subuh dikerjakan pada waktu ....',
       pilihan: ['Fajar', 'Tengah hari', 'Matahari terbenam', 'Malam hari'],
       ikonPilihan: ['🌅', '☀️', '🌇', '🌙'],
       jawaban: 0,
     },
     {
-      gambar: '🌇❓',
+      gambar: '🖼️🤔',
       pertanyaan: 'Saat matahari terbenam, kita mengerjakan salat ....',
       pilihan: ['Subuh', 'Zuhur', 'Magrib', 'Isya'],
       ikonPilihan: ['🌅', '☀️', '🌇', '🌙'],

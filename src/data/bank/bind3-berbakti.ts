@@ -580,7 +580,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '📖❌',
+    gambar: '📖',
     pertanyaan: 'Fabel tidak memiliki pesan moral.',
     jawaban: false,
     pembahasan: 'Fabel selalu mengandung pesan moral, yaitu pelajaran baik dari cerita.',

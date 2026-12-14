@@ -784,7 +784,7 @@ export const MODUL_BIND_3: Modul[] = [
         jawaban: 0,
       },
       {
-        gambar: '🗑️✨',
+        gambar: '🖼️🔎',
         bacaan: 'Masalah: Sampah berserakan di kelas sehingga kelas menjadi bau.',
         pertanyaan: 'Kegiatan mana yang menjadi saran tepat untuk masalah itu?',
         pilihan: ['Membuang sampah ke tempatnya', 'Menyimpan sampah di laci', 'Membiarkan sampah', 'Menutup jendela rapat'],

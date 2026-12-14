@@ -498,7 +498,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 2,
   },
   {
-    gambar: '🧹🏘️',
+    gambar: '🖼️❓',
     bacaan: KERJA_BAKTI,
     pertanyaan: 'Alat apa yang dipakai ibu-ibu untuk menyapu jalan?',
     pilihan: ['Sapu', 'Pensil', 'Bantal', 'Piring'],
@@ -580,7 +580,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '📏✅',
+    gambar: '📏',
     pertanyaan: 'Disiplin berarti menjalankan tugas sesuai aturan walaupun ada godaan.',
     jawaban: true,
   },

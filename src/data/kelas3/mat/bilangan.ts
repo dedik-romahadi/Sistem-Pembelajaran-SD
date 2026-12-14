@@ -426,7 +426,7 @@ export const MODUL_INI: Modul = {
         pembahasan: "Bandingkan ribuannya: 4 ribuan paling besar, jadi buku Rp4.500 paling mahal.",
       },
       {
-        gambar: "🎈🔢",
+        gambar: "🖼️🤔",
         pertanyaan: "Mainan mana yang membawa bilangan \"tiga ribu enam ratus\"?",
         pilihan: ["3.060", "3.600", "6.300", "3.006"],
         ikonPilihan: ["🪁", "🎈", "🎁", "🏀"],
@@ -480,7 +480,7 @@ export const MODUL_INI: Modul = {
         jawaban: 3,
       },
       {
-        gambar: "🥖🏪",
+        gambar: "🖼️👀",
         pertanyaan: "Toko mana yang menjual roti paling banyak hari ini?",
         pilihan: ["Toko Anggrek: 2.530", "Toko Melati: 2.350", "Toko Mawar: 2.305", "Toko Kenanga: 2.503"],
         ikonPilihan: ["🥖", "🥐", "🍞", "🥯"],
@@ -512,7 +512,7 @@ export const MODUL_INI: Modul = {
         pembahasan: "3.500 tidak termasuk karena harus kurang dari 3.500.",
       },
       {
-        gambar: "🍰🔢",
+        gambar: "🖼️❓",
         pertanyaan: "Kue mana yang bertuliskan \"dua ribu sembilan puluh\"?",
         pilihan: ["2.090", "2.900", "2.009", "2.190"],
         ikonPilihan: ["🍰", "🧁", "🍩", "🍪"],
@@ -527,7 +527,7 @@ export const MODUL_INI: Modul = {
         pembahasan: "Hanya Rp5.950 yang angka ribuannya 5, jadi kurang dari Rp6.000.",
       },
       {
-        gambar: "🧩8️⃣",
+        gambar: "🖼️🔎",
         pertanyaan: "Manakah bentuk panjang dari 8.304?",
         pilihan: ["8.000 + 30 + 4", "800 + 300 + 4", "8.000 + 300 + 4", "8.000 + 300 + 40"],
         ikonPilihan: ["🎲", "🃏", "🧩", "🎯"],
@@ -611,7 +611,7 @@ export const MODUL_INI: Modul = {
       },
       {
         jenis: "benarSalah",
-        gambar: "📶✅",
+        gambar: "📶",
         pertanyaan: "Urutan 1.023, 1.203, 1.230, 1.320 sudah benar dari yang terkecil.",
         jawaban: true,
       },
@@ -679,7 +679,7 @@ export const MODUL_INI: Modul = {
       },
       {
         jenis: "benarSalah",
-        gambar: "✂️✅",
+        gambar: "✂️",
         pertanyaan: "Bilangan 2.345 dapat diuraikan menjadi 2.000 + 300 + 40 + 5.",
         jawaban: true,
       },
@@ -731,7 +731,7 @@ export const MODUL_INI: Modul = {
       },
       {
         jenis: "benarSalah",
-        gambar: "📉✅",
+        gambar: "📉",
         pertanyaan: "Pola 6.000, 5.000, 4.000, 3.000 adalah pola berkurang 1.000.",
         jawaban: true,
       },

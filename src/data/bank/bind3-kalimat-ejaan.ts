@@ -467,7 +467,7 @@ export const TAMBAHAN: Soal[] = [
   // ───────────── Benar atau salah ─────────────
   {
     jenis: 'benarSalah',
-    gambar: '❓✅',
+    gambar: '❓',
     pertanyaan: 'Kalimat tanya diakhiri dengan tanda tanya (?).',
     jawaban: true,
   },
@@ -545,7 +545,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🏝️✅',
+    gambar: '🏝️',
     pertanyaan: 'Penulisan "Sumatra" sudah sesuai dengan ejaan baku.',
     jawaban: true,
     pembahasan: 'Dalam EYD, nama pulau itu ditulis Sumatra.',
@@ -579,7 +579,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🏞️❌',
+    gambar: '🏞️',
     pertanyaan: 'Penulisan "Danau toba" sudah benar.',
     jawaban: false,
     pembahasan: 'Kata "Toba" juga bagian nama danau, jadi ditulis Danau Toba.',
@@ -607,7 +607,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '📅❌',
+    gambar: '📅',
     pertanyaan: 'Penulisan "hari rabu" sudah benar.',
     jawaban: false,
     pembahasan: 'Nama hari diawali huruf kapital: hari Rabu.',

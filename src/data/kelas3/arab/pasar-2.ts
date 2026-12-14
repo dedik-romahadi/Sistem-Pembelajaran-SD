@@ -40,46 +40,46 @@ export const MODUL_INI: Modul = {
   kuis: [
     // ───────── Pilihan ganda: arti fi'il mudhari' ─────────
     {
-      gambar: '🏪💰',
+      gambar: '🔤',
       pertanyaan: 'Arti kata يَبِيْعُ adalah ....',
       pilihan: ['membeli', 'menjual', 'makan', 'pulang'],
       jawaban: 1,
       pembahasan: 'يَبِيْعُ = (sedang/akan) menjual. Membeli adalah يَشْتَرِي.',
     },
     {
-      gambar: '🛍️',
+      gambar: '📖',
       pertanyaan: 'Arti kata يَشْتَرِي adalah ....',
       pilihan: ['meminta', 'memberi', 'bertanya', 'membeli'],
       jawaban: 3,
     },
     {
-      gambar: '🙋‍♂️❓',
+      gambar: '🧠',
       pertanyaan: 'Arti kata يَسْأَلُ adalah ....',
       pilihan: ['bertanya', 'menjawab', 'melihat', 'minum'],
       jawaban: 0,
       pembahasan: 'يَسْأَلُ = (sedang/akan) bertanya.',
     },
     {
-      gambar: '🙏📦',
+      gambar: '✏️',
       pertanyaan: 'Arti kata يَطْلُبُ adalah ....',
       pilihan: ['menjual', 'pulang', 'meminta', 'mendatangi'],
       jawaban: 2,
     },
     {
-      gambar: '👋😊',
+      gambar: '🎯',
       pertanyaan: 'Arti يُسَلِّمُ عَلَى adalah ....',
       pilihan: ['memberi uang', 'memberi salam', 'meminta maaf', 'melihat barang'],
       jawaban: 1,
       pembahasan: 'يُسَلِّمُ عَلَى = memberi salam kepada seseorang.',
     },
     {
-      gambar: '🤔📕',
+      gambar: '🔎',
       pertanyaan: 'Arti يَحْتَاجُ إِلَى adalah ....',
       pilihan: ['membutuhkan', 'membeli', 'membawa', 'menjual'],
       jawaban: 0,
     },
     {
-      gambar: '🚶‍♂️🏪',
+      gambar: '🧩',
       gerak: 'geser',
       pertanyaan: 'Arti kata يَقْدَمُ adalah ....',
       pilihan: ['meminta', 'minum', 'mendatangi', 'menimbang'],
@@ -87,21 +87,21 @@ export const MODUL_INI: Modul = {
       pembahasan: 'يَقْدَمُ = (sedang/akan) mendatangi atau datang ke suatu tempat.',
     },
     {
-      gambar: '🏠🚶',
+      gambar: '⭐',
       pertanyaan: 'Arti kata يَرْجِعُ adalah ....',
       pilihan: ['pergi', 'masuk', 'duduk', 'pulang'],
       jawaban: 3,
       pembahasan: 'يَرْجِعُ = pulang atau kembali. Pergi adalah يَذْهَبُ.',
     },
     {
-      gambar: '🚶‍♀️➡️',
+      gambar: '📝',
       gerak: 'geser',
       pertanyaan: 'Arti kata يَذْهَبُ adalah ....',
       pilihan: ['pergi', 'pulang', 'makan', 'tidur'],
       jawaban: 0,
     },
     {
-      gambar: '🚪🏪',
+      gambar: '📚',
       pertanyaan: 'Arti kata يَدْخُلُ adalah ....',
       pilihan: ['keluar', 'masuk', 'menjual', 'minum'],
       jawaban: 1,
@@ -168,45 +168,45 @@ export const MODUL_INI: Modul = {
       pembahasan: 'ذَهَبَ (sudah pergi) → يَذْهَبُ (sedang/akan pergi).',
     },
     {
-      gambar: '🔁🛒',
+      gambar: '🔁📝',
       pertanyaan: 'Fi\'il mudhari\' dari اِشْتَرَى adalah ....',
       pilihan: ['يَبِيْعُ', 'يَشْتَرِي', 'يَشْرَبُ', 'يَسْأَلُ'],
       jawaban: 1,
     },
     {
-      gambar: '🔁💰',
+      gambar: '🔁✏️',
       pertanyaan: 'Fi\'il mudhari\' dari بَاعَ adalah ....',
       pilihan: ['يَبْحَثُ', 'يَرْجِعُ', 'يَبِيْعُ', 'يَطْلُبُ'],
       jawaban: 2,
       pembahasan: 'بَاعَ (sudah menjual) → يَبِيْعُ (sedang/akan menjual).',
     },
     {
-      gambar: '🔁🎁',
+      gambar: '🔁🧠',
       pertanyaan: 'Fi\'il mudhari\' dari أَعْطَى adalah ....',
       pilihan: ['يَطْلُبُ', 'يَأْكُلُ', 'يَسْأَلُ', 'يُعْطِي'],
       jawaban: 3,
     },
     {
-      gambar: '🔁👋',
+      gambar: '🔁🔤',
       pertanyaan: 'Fi\'il mudhari\' dari سَلَّمَ adalah ....',
       pilihan: ['يُسَلِّمُ', 'يَسْأَلُ', 'يَشْرَبُ', 'يَنْظُرُ'],
       jawaban: 0,
       pembahasan: 'سَلَّمَ → يُسَلِّمُ; huruf awalnya berharakat dammah: يُـ.',
     },
     {
-      gambar: '🔁👀',
+      gambar: '🔁🧩',
       pertanyaan: 'Fi\'il mudhari\' dari نَظَرَ adalah ....',
       pilihan: ['يَطْلُبُ', 'يَنْظُرُ', 'يَحْتَاجُ', 'يَقْدَمُ'],
       jawaban: 1,
     },
     {
-      gambar: '🔁🤔',
+      gambar: '🔁🎯',
       pertanyaan: 'Fi\'il mudhari\' dari اِحْتَاجَ adalah ....',
       pilihan: ['يَشْتَرِي', 'يَرْجِعُ', 'يَحْتَاجُ', 'يُعْطِي'],
       jawaban: 2,
     },
     {
-      gambar: '🔁🍽️',
+      gambar: '🔁📖',
       pertanyaan: 'Fi\'il mudhari\' dari أَكَلَ adalah ....',
       pilihan: ['يَشْرَبُ', 'يَذْهَبُ', 'يَبِيْعُ', 'يَأْكُلُ'],
       jawaban: 3,
@@ -214,20 +214,20 @@ export const MODUL_INI: Modul = {
     },
     // ───────── Pilihan ganda: mudhari' → madhi ─────────
     {
-      gambar: '⏪🙏',
+      gambar: '⏪📚',
       pertanyaan: 'Fi\'il madhi (sudah terjadi) dari يَطْلُبُ adalah ....',
       pilihan: ['طَلَبَ', 'سَأَلَ', 'رَجَعَ', 'نَظَرَ'],
       jawaban: 0,
     },
     {
-      gambar: '⏪❓',
+      gambar: '⏪🔎',
       pertanyaan: 'Fi\'il madhi dari يَسْأَلُ adalah ....',
       pilihan: ['سَلَّمَ', 'سَأَلَ', 'شَرِبَ', 'بَاعَ'],
       jawaban: 1,
       pembahasan: 'يَسْأَلُ (sedang bertanya) → سَأَلَ (sudah bertanya).',
     },
     {
-      gambar: '⏪🏠',
+      gambar: '⏪⭐',
       pertanyaan: 'Fi\'il madhi dari يَرْجِعُ adalah ....',
       pilihan: ['ذَهَبَ', 'قَدِمَ', 'رَجَعَ', 'أَكَلَ'],
       jawaban: 2,
@@ -260,14 +260,14 @@ export const MODUL_INI: Modul = {
       jawaban: 2,
     },
     {
-      gambar: '🧕🖊️',
+      gambar: '✏️',
       pertanyaan: 'Lengkapi kalimat untuk arti "Khadijah meminta pena": .... خَدِيْجَةُ قَلَمًا',
       pilihan: ['يَطْلُبُ', 'يَأْكُلُ', 'تَأْكُلُ', 'تَطْلُبُ'],
       jawaban: 3,
       pembahasan: 'Meminta = طَلَبَ/يَطْلُبُ. Khadijah perempuan, jadi memakai تَطْلُبُ.',
     },
     {
-      gambar: '👦🏠',
+      gambar: '🗣️',
       pertanyaan: 'Lengkapi kalimat untuk arti "Umar pulang ke rumah": .... عُمَرُ إِلَى الْبَيْتِ',
       pilihan: ['يَرْجِعُ', 'تَرْجِعُ', 'يَشْرَبُ', 'تَشْرَبُ'],
       jawaban: 0,
@@ -327,14 +327,14 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Perhatikan يَذْهَبُ dan يَطْلُبُ: huruf terakhirnya berharakat dammah ( ُ ). Fi\'il madhi seperti ذَهَبَ berakhir fathah. Kata yang berakhiran huruf ya, seperti يَشْتَرِي, tidak memakai dammah di akhir.',
     },
     {
-      gambar: '⚖️',
+      gambar: '🔎',
       pertanyaan: 'Dalam kalimat يَشْتَرِي مُحَمَّدٌ مِيْزَانًا, manakah kata kerjanya?',
       pilihan: ['مُحَمَّدٌ', 'يَشْتَرِي', 'مِيْزَانًا'],
       jawaban: 1,
       pembahasan: 'يَشْتَرِي (membeli) adalah kata kerja; مُحَمَّدٌ pelakunya; مِيْزَانًا bendanya.',
     },
     {
-      gambar: '🧕❓',
+      gambar: '🤔',
       pertanyaan: 'Dalam kalimat تَسْأَلُ عَائِشَةُ الْبَائِعَ, siapakah pelakunya?',
       pilihan: ['تَسْأَلُ', 'الْبَائِعَ', 'عَائِشَةُ'],
       jawaban: 2,
@@ -342,60 +342,60 @@ export const MODUL_INI: Modul = {
     },
     // ───────── Pilihan ganda: terjemahan kalimat ─────────
     {
-      gambar: '👦🛒',
+      gambar: '📖',
       pertanyaan: 'Arti kalimat يَذْهَبُ أَحْمَدُ إِلَى السُّوْقِ adalah ....',
       pilihan: ['Ahmad pulang dari pasar.', 'Ahmad menjual di pasar.', 'Ahmad makan di pasar.', 'Ahmad pergi ke pasar.'],
       jawaban: 3,
     },
     {
-      gambar: '🧕🥚',
+      gambar: '🧠',
       pertanyaan: 'Arti kalimat تَشْتَرِي سَلْمَى بَيْضًا adalah ....',
       pilihan: ['Salma membeli telur.', 'Salma menjual telur.', 'Salma memakan telur.', 'Salma membeli roti.'],
       jawaban: 0,
       pembahasan: 'تَشْتَرِي = membeli, بَيْضًا = telur.',
     },
     {
-      gambar: '🍊🧑‍🌾',
+      gambar: '🔤',
       pertanyaan: 'Arti kalimat يَبِيْعُ الْبَائِعُ الْبُرْتُقَالَ adalah ....',
       pilihan: ['Penjual membeli jeruk.', 'Penjual menjual jeruk.', 'Penjual memakan jeruk.', 'Penjual melihat apel.'],
       jawaban: 1,
     },
     {
-      gambar: '👔👀',
+      gambar: '📝',
       pertanyaan: 'Arti kalimat يَنْظُرُ زَيْدٌ إِلَى الْقَمِيْصِ adalah ....',
       pilihan: ['Zaid membeli kemeja.', 'Zaid memakai kemeja.', 'Zaid melihat kemeja.', 'Zaid meminta kemeja.'],
       jawaban: 2,
       pembahasan: 'يَنْظُرُ إِلَى = melihat; الْقَمِيْصِ = kemeja.',
     },
     {
-      gambar: '👩💵',
+      gambar: '🗨️',
       pertanyaan: 'Arti kalimat تُعْطِي الْأُمُّ النُّقُوْدَ لِلْبَائِعِ adalah ....',
       pilihan: ['Ibu meminta uang dari penjual.', 'Ibu menghitung uang di rumah.', 'Penjual memberi uang kepada ibu.', 'Ibu memberikan uang kepada penjual.'],
       jawaban: 3,
       pembahasan: 'تُعْطِي = memberi; pelakunya الْأُمُّ (ibu); لِلْبَائِعِ = kepada penjual.',
     },
     {
-      gambar: '⚖️🙏',
+      gambar: '🧩',
       pertanyaan: 'Arti kalimat يَطْلُبُ حَسَنٌ الْمِيْزَانَ adalah ....',
       pilihan: ['Hasan meminta timbangan.', 'Hasan menjual timbangan.', 'Hasan melihat keranjang.', 'Hasan membutuhkan kantong.'],
       jawaban: 0,
     },
     {
-      gambar: '🧕🏠',
+      gambar: '⭐',
       pertanyaan: 'Arti kalimat تَرْجِعُ آمِنَةُ مِنَ السُّوْقِ adalah ....',
       pilihan: ['Aminah pergi ke pasar.', 'Aminah pulang dari pasar.', 'Aminah berjualan di pasar.', 'Aminah masuk ke pasar.'],
       jawaban: 1,
       pembahasan: 'تَرْجِعُ = pulang; مِنَ السُّوْقِ = dari pasar.',
     },
     {
-      gambar: '👦🍞',
+      gambar: '💬',
       pertanyaan: 'Bahasa Arab untuk "Umar makan roti" adalah ....',
       pilihan: ['تَأْكُلُ عُمَرُ الْخُبْزَ', 'يَشْرَبُ عُمَرُ الْخُبْزَ', 'يَأْكُلُ عُمَرُ الْخُبْزَ', 'يَبِيْعُ عُمَرُ الْخُبْزَ'],
       jawaban: 2,
       pembahasan: 'Umar laki-laki, jadi memakai يَأْكُلُ, bukan تَأْكُلُ.',
     },
     {
-      gambar: '🧕🐟',
+      gambar: '🎯',
       pertanyaan: 'Bahasa Arab untuk "Fatimah membeli ikan" adalah ....',
       pilihan: ['يَشْتَرِي فَاطِمَةُ سَمَكًا', 'تَبِيْعُ فَاطِمَةُ سَمَكًا', 'تَأْكُلُ فَاطِمَةُ سَمَكًا', 'تَشْتَرِي فَاطِمَةُ سَمَكًا'],
       jawaban: 3,
@@ -408,14 +408,14 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '🧕🗣️',
+      gambar: '💬',
       pertanyaan: 'Bahasa Arab untuk "Zainab bertanya kepada penjual" adalah ....',
       pilihan: ['تُسَلِّمُ زَيْنَبُ عَلَى الْبَائِعِ', 'تَسْأَلُ زَيْنَبُ الْبَائِعَ', 'يَسْأَلُ الْبَائِعُ زَيْنَبَ', 'تَنْظُرُ زَيْنَبُ إِلَى الْبَائِعِ'],
       jawaban: 1,
       pembahasan: 'تَسْأَلُ = bertanya, pelakunya Zainab. يَسْأَلُ الْبَائِعُ زَيْنَبَ berarti penjual yang bertanya.',
     },
     {
-      gambar: '👋🏪',
+      gambar: '🎯',
       pertanyaan: 'Arti kalimat يُسَلِّمُ يُوْسُفُ عَلَى الْبَائِعِ adalah ....',
       pilihan: ['Yusuf bertanya kepada penjual.', 'Yusuf memberi uang kepada penjual.', 'Yusuf memberi salam kepada penjual.', 'Penjual memberi salam kepada Yusuf.'],
       jawaban: 2,
@@ -423,7 +423,7 @@ export const MODUL_INI: Modul = {
     // ───────── Pilihan ganda: bacaan ─────────
     {
       bacaan: CERITA_ZAID,
-      gambar: '👦🛒',
+      gambar: '📖',
       pertanyaan: 'Ke mana Zaid pergi?',
       pilihan: ['Ke sekolah', 'Ke masjid', 'Ke kebun', 'Ke pasar'],
       jawaban: 3,
@@ -431,7 +431,7 @@ export const MODUL_INI: Modul = {
     },
     {
       bacaan: CERITA_ZAID,
-      gambar: '🍎',
+      gambar: '🔎',
       pertanyaan: 'Apa yang dibeli Zaid?',
       pilihan: ['Apel', 'Pisang', 'Ikan', 'Roti'],
       jawaban: 0,
@@ -446,7 +446,7 @@ export const MODUL_INI: Modul = {
     },
     {
       bacaan: CERITA_ZAID,
-      gambar: '🏠',
+      gambar: '🤔',
       pertanyaan: 'Apa yang dilakukan Zaid setelah membeli apel?',
       pilihan: ['Makan di pasar', 'Menjual apel', 'Pulang ke rumah', 'Pergi ke toko buku'],
       jawaban: 2,
@@ -454,7 +454,7 @@ export const MODUL_INI: Modul = {
     },
     {
       bacaan: CERITA_MARYAM,
-      gambar: '🏷️🍞',
+      gambar: '📚',
       pertanyaan: 'Apa yang ditanyakan Maryam?',
       pilihan: ['Nama penjual', 'Harga roti', 'Jalan pulang', 'Harga susu'],
       jawaban: 1,
@@ -462,14 +462,14 @@ export const MODUL_INI: Modul = {
     },
     {
       bacaan: CERITA_MARYAM,
-      gambar: '🍞🏠',
+      gambar: '🧠',
       pertanyaan: 'Di mana Maryam memakan rotinya?',
       pilihan: ['Di toko', 'Di sekolah', 'Di jalan', 'Di rumah'],
       jawaban: 3,
     },
     {
       bacaan: CERITA_MARYAM,
-      gambar: '🧕🔤',
+      gambar: '🔤🤔',
       pertanyaan: 'Mengapa kata kerja dalam cerita ini diawali huruf تَـ?',
       pilihan: ['Karena pelakunya perempuan', 'Karena kejadiannya kemarin', 'Karena ada di toko', 'Karena bendanya roti'],
       jawaban: 0,
@@ -477,20 +477,20 @@ export const MODUL_INI: Modul = {
     },
     {
       bacaan: CERITA_ZAID,
-      gambar: '➡️',
+      gambar: '🔎',
       pertanyaan: 'Kata dalam cerita yang artinya "kemudian" adalah ....',
       pilihan: ['إِلَى', 'عَلَى', 'ثُمَّ', 'زَيْدٌ'],
       jawaban: 2,
     },
     // ───────── Pilihan ganda: kosakata, angka, ungkapan ─────────
     {
-      gambar: '📦🏪',
+      gambar: '📝',
       pertanyaan: 'Arti kata بِضَاعَةٌ adalah ....',
       pilihan: ['penjual', 'pasar', 'uang', 'barang dagangan'],
       jawaban: 3,
     },
     {
-      gambar: '🏷️',
+      gambar: '🧩',
       pertanyaan: 'Arti kata ثَمَنٌ adalah ....',
       pilihan: ['harga', 'timbangan', 'kantong', 'toko'],
       jawaban: 0,
@@ -694,7 +694,7 @@ export const MODUL_INI: Modul = {
       jawaban: 1,
     },
     {
-      gambar: '🧕🛍️',
+      gambar: '🔎',
       pertanyaan: 'تَشْتَرِي سَلْمَى قَمِيْصًا. Apa yang dibeli Salma?',
       pilihan: ['Kemeja', 'Sepatu', 'Topi', 'Tas'],
       ikonPilihan: ['👔', '👟', '🧢', '👜'],
@@ -732,7 +732,7 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '👦🥤',
+      gambar: '👦📖',
       pertanyaan: 'يَشْرَبُ أَحْمَدُ الْحَلِيْبَ. Apa yang diminum Ahmad?',
       pilihan: ['Jus', 'Teh', 'Susu', 'Air putih'],
       ikonPilihan: ['🧃', '🍵', '🥛', '💧'],
@@ -758,20 +758,20 @@ export const MODUL_INI: Modul = {
     // ───────── Benar atau salah ─────────
     {
       jenis: 'benarSalah',
-      gambar: '🚶‍♂️',
+      gambar: '🧠',
       pertanyaan: 'Kata يَذْهَبُ artinya (sedang/akan) pergi.',
       jawaban: true,
     },
     {
       jenis: 'benarSalah',
-      gambar: '🛒',
+      gambar: '🔤',
       pertanyaan: 'Kata يَشْتَرِي artinya menjual.',
       jawaban: false,
       pembahasan: 'يَشْتَرِي = membeli. Menjual adalah يَبِيْعُ.',
     },
     {
       jenis: 'benarSalah',
-      gambar: '⏪',
+      gambar: '🎯',
       pertanyaan: 'Kata بَاعَ termasuk fi\'il madhi (sudah terjadi).',
       jawaban: true,
       pembahasan: 'بَاعَ = sudah menjual; bentuk mudhari\'-nya يَبِيْعُ.',
@@ -805,14 +805,14 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '❓🔁',
+      gambar: '🧩🔁',
       pertanyaan: 'Bentuk mudhari\' dari سَأَلَ adalah يَطْلُبُ.',
       jawaban: false,
       pembahasan: 'سَأَلَ → يَسْأَلُ (bertanya). يَطْلُبُ berasal dari طَلَبَ (meminta).',
     },
     {
       jenis: 'benarSalah',
-      gambar: '🧕💧',
+      gambar: '📝',
       pertanyaan: 'Kalimat تَشْرَبُ مَرْيَمُ الْمَاءَ artinya "Maryam minum air".',
       jawaban: true,
     },
@@ -825,13 +825,13 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '🏷️',
+      gambar: '🗨️',
       pertanyaan: 'Kalimat كَمْ ثَمَنُ هٰذَا؟ dipakai untuk menanyakan harga barang.',
       jawaban: true,
     },
     {
       jenis: 'benarSalah',
-      gambar: '🛒🏠',
+      gambar: '📚',
       pertanyaan: 'Kata سُوْقٌ artinya rumah.',
       jawaban: false,
       pembahasan: 'سُوْقٌ = pasar. Rumah adalah بَيْتٌ.',
@@ -851,40 +851,40 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '👦🐟',
+      gambar: '🔎',
       pertanyaan: 'Dalam kalimat يَشْتَرِي حَسَنٌ سَمَكًا, pelakunya adalah Hasan.',
       jawaban: true,
     },
     {
       jenis: 'benarSalah',
-      gambar: '🧕🍌',
+      gambar: '🤔',
       pertanyaan: 'Dalam kalimat تَأْكُلُ فَاطِمَةُ مَوْزًا, pelakunya laki-laki.',
       jawaban: false,
       pembahasan: 'Pelakunya Fatimah, seorang perempuan. Karena itu kata kerjanya diawali تَـ.',
     },
     {
       jenis: 'benarSalah',
-      gambar: '➡️',
+      gambar: '⭐',
       pertanyaan: 'Kata ثُمَّ artinya "kemudian".',
       jawaban: true,
     },
     {
       jenis: 'benarSalah',
-      gambar: '👋',
+      gambar: '✏️',
       pertanyaan: 'يُسَلِّمُ عَلَى artinya meminta.',
       jawaban: false,
       pembahasan: 'يُسَلِّمُ عَلَى = memberi salam. Meminta adalah يَطْلُبُ.',
     },
     {
       jenis: 'benarSalah',
-      gambar: '🧕🍞',
+      gambar: '🧠',
       pertanyaan: 'Kalimat يَأْكُلُ زَيْنَبُ الْخُبْزَ belum tepat; yang tepat adalah تَأْكُلُ زَيْنَبُ الْخُبْزَ.',
       jawaban: true,
       pembahasan: 'Zainab perempuan, jadi kata kerjanya diawali تَـ.',
     },
     {
       jenis: 'benarSalah',
-      gambar: '👦🥛',
+      gambar: '📖',
       pertanyaan: 'Kalimat تَشْرَبُ عُمَرُ الْحَلِيْبَ sudah tepat.',
       jawaban: false,
       pembahasan: 'Umar laki-laki, jadi yang tepat يَشْرَبُ عُمَرُ الْحَلِيْبَ.',
@@ -911,7 +911,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '🧑‍🌾',
+      gambar: '🔤',
       pertanyaan: 'Kata بَائِعٌ artinya pembeli.',
       jawaban: false,
       pembahasan: 'بَائِعٌ = penjual, dari kata بَاعَ (menjual).',
@@ -924,7 +924,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '👀',
+      gambar: '🧩',
       pertanyaan: 'يَنْظُرُ إِلَى artinya mendengar.',
       jawaban: false,
       pembahasan: 'يَنْظُرُ إِلَى = melihat.',
@@ -932,27 +932,27 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'benarSalah',
       bacaan: CERITA_ZAID,
-      gambar: '🍎🏠',
+      gambar: '📚',
       pertanyaan: 'Menurut cerita, Zaid pulang ke rumah setelah membeli apel.',
       jawaban: true,
     },
     {
       jenis: 'benarSalah',
       bacaan: CERITA_ZAID,
-      gambar: '🍞',
+      gambar: '🤔',
       pertanyaan: 'Menurut cerita, Zaid membeli roti di pasar.',
       jawaban: false,
       pembahasan: 'Zaid membeli تُفَّاحًا, yaitu apel.',
     },
     {
       jenis: 'benarSalah',
-      gambar: '🤔📕',
+      gambar: '🎯',
       pertanyaan: 'يَحْتَاجُ إِلَى artinya membutuhkan.',
       jawaban: true,
     },
     {
       jenis: 'benarSalah',
-      gambar: '⚖️',
+      gambar: '🔎',
       pertanyaan: 'Kata مِيْزَانٌ artinya keranjang.',
       jawaban: false,
       pembahasan: 'مِيْزَانٌ = timbangan. Keranjang adalah سَلَّةٌ.',
@@ -961,77 +961,77 @@ export const MODUL_INI: Modul = {
     // ───────── Isian (ketik arti dalam bahasa Indonesia) ─────────
     {
       jenis: 'isian',
-      gambar: '🚶‍♂️',
+      gambar: '🔤',
       pertanyaan: 'Dalam bahasa Indonesia, kata يَذْهَبُ artinya ....',
       jawaban: arti('pergi', 'berangkat'),
       petunjuk: 'Ketik artinya dalam bahasa Indonesia',
     },
     {
       jenis: 'isian',
-      gambar: '🏪',
+      gambar: '📖',
       pertanyaan: 'Dalam bahasa Indonesia, kata يَبِيْعُ artinya ....',
       jawaban: arti('menjual', 'berjualan', 'jual'),
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '🛒',
+      gambar: '✏️',
       pertanyaan: 'Dalam bahasa Indonesia, kata يَشْتَرِي artinya ....',
       jawaban: arti('membeli', 'beli', 'belanja', 'berbelanja'),
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '🍽️',
+      gambar: '📝',
       pertanyaan: 'Dalam bahasa Indonesia, kata يَأْكُلُ artinya ....',
       jawaban: arti('makan', 'memakan'),
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '🥤',
+      gambar: '🧠',
       pertanyaan: 'Dalam bahasa Indonesia, kata يَشْرَبُ artinya ....',
       jawaban: arti('minum', 'meminum'),
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '🏠',
+      gambar: '🧩',
       pertanyaan: 'Dalam bahasa Indonesia, kata يَرْجِعُ artinya ....',
       jawaban: arti('pulang', 'kembali'),
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '❓',
+      gambar: '🎯',
       pertanyaan: 'Dalam bahasa Indonesia, kata يَسْأَلُ artinya ....',
       jawaban: arti('bertanya', 'menanyakan', 'tanya'),
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '🙏',
+      gambar: '⭐',
       pertanyaan: 'Dalam bahasa Indonesia, kata يَطْلُبُ artinya ....',
       jawaban: arti('meminta', 'minta', 'memesan'),
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '🎁',
+      gambar: '📚',
       pertanyaan: 'Dalam bahasa Indonesia, kata يُعْطِي artinya ....',
       jawaban: arti('memberi', 'memberikan', 'beri'),
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '👀',
+      gambar: '🔎',
       pertanyaan: 'Dalam bahasa Indonesia, يَنْظُرُ إِلَى artinya ....',
       jawaban: arti('melihat', 'memandang', 'lihat', 'memperhatikan'),
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '🤔',
+      gambar: '🗨️',
       pertanyaan: 'Dalam bahasa Indonesia, يَحْتَاجُ إِلَى artinya ....',
       jawaban: arti('membutuhkan', 'memerlukan', 'butuh', 'perlu'),
       petunjuk: 'Ketik satu kata',
@@ -1052,14 +1052,14 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '🛒',
+      gambar: '🧩',
       pertanyaan: 'Dalam bahasa Indonesia, kata سُوْقٌ artinya ....',
       jawaban: ['pasar', 'sebuah pasar'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '🧑‍🌾',
+      gambar: '🧠',
       pertanyaan: 'Dalam bahasa Indonesia, kata بَائِعٌ artinya ....',
       jawaban: ['penjual', 'pedagang', 'penjual laki-laki', 'seorang penjual'],
       petunjuk: 'Ketik satu kata',
@@ -1087,14 +1087,14 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '➡️',
+      gambar: '🔤',
       pertanyaan: 'Dalam bahasa Indonesia, kata ثُمَّ artinya ....',
       jawaban: ['kemudian', 'lalu', 'setelah itu', 'sesudah itu', 'selanjutnya'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '⏰',
+      gambar: '📝',
       pertanyaan: 'Kata يَدْخُلُ dan يَجْلِسُ termasuk fi\'il ....',
       jawaban: ["mudhari'", 'mudhari', "mudhori'", 'mudhori', "mudhaari'", 'mudhaari', "mudlari'", 'mudlari', "mudori'", 'mudori', "mudari'", 'mudari', 'mudhari’', 'mudhori’', 'mudhārī', "mudhāri'"],
       petunjuk: 'Ketik satu kata',
@@ -1102,7 +1102,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '⏪',
+      gambar: '🤔',
       pertanyaan: 'Kata دَخَلَ dan جَلَسَ termasuk fi\'il ....',
       jawaban: ['madhi', 'madi', 'madli', 'maadhi', 'madhii', 'madhy', 'madzi', 'mādhī', 'maadi'],
       petunjuk: 'Ketik satu kata',
@@ -1110,7 +1110,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '🏷️',
+      gambar: '💬',
       pertanyaan: 'كَمْ ثَمَنُ هٰذَا؟ artinya "Berapa .... ini?"',
       jawaban: ['harga', 'harganya'],
       petunjuk: 'Ketik satu kata',
@@ -1281,7 +1281,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🔗🛒',
+      gambar: '🔗📝',
       pertanyaan: 'Pasangkan fi\'il madhi dengan bentuk mudhari\'-nya!',
       pasangan: [
         ['اِشْتَرَى', 'يَشْتَرِي'],
@@ -1292,7 +1292,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🔗👀',
+      gambar: '🔗🧠',
       pertanyaan: 'Hubungkan kata kerja yang sudah terjadi dengan bentuk sedang terjadinya!',
       pasangan: [
         ['نَظَرَ', 'يَنْظُرُ'],
@@ -1303,7 +1303,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🔗🚶',
+      gambar: '🔗✏️',
       pertanyaan: 'Pasangkan madhi dan mudhari\' yang sama artinya!',
       pasangan: [
         ['قَدِمَ', 'يَقْدَمُ'],
@@ -1325,7 +1325,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🔗❓',
+      gambar: '🔗🔎',
       pertanyaan: 'Hubungkan kata kerja bahasa Arab dengan arti yang tepat!',
       pasangan: [
         ['يَنْظُرُ إِلَى', 'melihat'],
@@ -1336,7 +1336,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🔗👋',
+      gambar: '🔗🎯',
       pertanyaan: 'Pasangkan kata kerja dengan maknanya!',
       pasangan: [
         ['يُسَلِّمُ عَلَى', 'memberi salam'],
@@ -1390,7 +1390,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🔗🏪',
+      gambar: '🔗🧩',
       pertanyaan: 'Pasangkan kata benda di pasar dengan artinya!',
       pasangan: [
         ['سُوْقٌ', 'pasar'],
@@ -1401,7 +1401,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🔗🍞',
+      gambar: '🔗⭐',
       pertanyaan: 'Pasangkan nama makanan dan minuman dengan artinya!',
       pasangan: [
         ['طَعَامٌ', 'makanan'],
@@ -1412,7 +1412,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🔗🍎',
+      gambar: '🔗📚',
       pertanyaan: 'Pasangkan barang belanjaan dengan artinya!',
       pasangan: [
         ['تُفَّاحٌ', 'apel'],
@@ -1423,7 +1423,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🔗📕',
+      gambar: '🔗🔤',
       pertanyaan: 'Hubungkan kata benda dengan arti yang tepat!',
       pasangan: [
         ['كِتَابٌ', 'buku'],
@@ -1497,7 +1497,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🔗🚪',
+      gambar: '🔗🤔',
       pertanyaan: 'Pasangkan arti dengan kata kerjanya!',
       pasangan: [
         ['pergi', 'يَذْهَبُ'],
@@ -1508,7 +1508,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🔗🪑',
+      gambar: '🔗📝',
       pertanyaan: 'Pasangkan madhi dengan mudhari\' berikut!',
       pasangan: [
         ['دَخَلَ', 'يَدْخُلُ'],
@@ -1563,7 +1563,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🔗🥛',
+      gambar: '🔗🎯',
       pertanyaan: 'Pasangkan kata dengan gambarnya!',
       pasangan: [
         ['سَمَكٌ', '🐟 Ikan'],
@@ -1574,7 +1574,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🔗🤲',
+      gambar: '🔗💬',
       pertanyaan: 'Pasangkan ungkapan dengan artinya!',
       pasangan: [
         ['عَفْوًا', 'sama-sama'],
@@ -1585,7 +1585,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🔗➡️',
+      gambar: '🔗🔎',
       pertanyaan: 'Pasangkan kata kecil dalam kalimat dengan artinya!',
       pasangan: [
         ['ثُمَّ', 'kemudian'],
@@ -1596,7 +1596,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🔗🧺',
+      gambar: '🔗⭐',
       pertanyaan: 'Hubungkan kata benda berikut dengan artinya!',
       pasangan: [
         ['بَيْتٌ', 'rumah'],

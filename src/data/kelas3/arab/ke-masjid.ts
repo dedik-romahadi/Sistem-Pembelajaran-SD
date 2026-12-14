@@ -48,32 +48,32 @@ export const MODUL_INI: Modul = {
   kuis: [
     // ───────── Pilihan ganda: kosakata ─────────
     {
-      gambar: '🧑🕌',
+      gambar: '🔤',
       pertanyaan: 'Arti قَلَنْسُوَةٌ adalah ...',
       pilihan: ['Peci', 'Sandal', 'Masker', 'Parfum'],
       jawaban: 0,
       pembahasan: 'قَلَنْسُوَةٌ adalah peci atau kopiah yang dipakai di kepala.',
     },
     {
-      gambar: '😷',
+      gambar: '❓',
       pertanyaan: 'Apa arti كِمَامَةٌ?',
       pilihan: ['Kacamata', 'Masker', 'Sajadah', 'Sarung'],
       jawaban: 1,
     },
     {
-      gambar: '🕌🧎',
+      gambar: '📖',
       pertanyaan: 'Kata سَجَّادَةٌ artinya ...',
       pilihan: ['Jilbab', 'Peci', 'Sajadah', 'Baju'],
       jawaban: 2,
     },
     {
-      gambar: '👕👖',
+      gambar: '🧠',
       pertanyaan: 'Arti kata ثَوْبٌ adalah ...',
       pilihan: ['Parfum', 'Sandal', 'Kacamata', 'Pakaian'],
       jawaban: 3,
     },
     {
-      gambar: '🧕',
+      gambar: '💬',
       gerak: 'goyang',
       pertanyaan: 'Kata جِلْبَابٌ artinya ...',
       pilihan: ['Jilbab', 'Sarung', 'Masker', 'Peci'],
@@ -146,19 +146,19 @@ export const MODUL_INI: Modul = {
       jawaban: 2,
     },
     {
-      gambar: '👧',
+      gambar: '🤔',
       pertanyaan: 'Kata benda muannats artinya kata benda ...',
       pilihan: ['Maskulin (laki-laki)', 'Untuk bertanya', 'Untuk sifat', 'Feminin (perempuan)'],
       jawaban: 3,
     },
     {
-      gambar: '👦',
+      gambar: '🧠',
       pertanyaan: 'Kata benda mudzakkar artinya kata benda ...',
       pilihan: ['Maskulin (laki-laki)', 'Feminin (perempuan)', 'Untuk bertanya', 'Untuk sifat'],
       jawaban: 0,
     },
     {
-      gambar: '🧕🤔',
+      gambar: '🔎',
       gerak: 'goyang',
       pertanyaan: 'Kata جِلْبَابٌ termasuk ...',
       pilihan: ['Muannats', 'Mudzakkar', 'Kata kerja'],
@@ -166,7 +166,7 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Jilbab memang dipakai perempuan, tetapi kata جِلْبَابٌ termasuk mudzakkar (tidak berakhiran ة).',
     },
     {
-      gambar: '🧑🤔',
+      gambar: '🧩',
       pertanyaan: 'Kata قَلَنْسُوَةٌ (peci) termasuk ...',
       pilihan: ['Mudzakkar', 'Kata kerja', 'Muannats'],
       jawaban: 2,
@@ -174,38 +174,38 @@ export const MODUL_INI: Modul = {
     },
     // ───────── Pilihan ganda: arti sifat ─────────
     {
-      gambar: '🪨',
+      gambar: '❓',
       pertanyaan: 'Kata خَشِنٌ artinya ...',
       pilihan: ['Lembut', 'Tebal', 'Kering', 'Kasar'],
       jawaban: 3,
     },
     {
-      gambar: '📄',
+      gambar: '📝',
       gerak: 'melayang',
       pertanyaan: 'Kata رَقِيقٌ artinya ...',
       pilihan: ['Tipis', 'Tebal', 'Basah', 'Baru'],
       jawaban: 0,
     },
     {
-      gambar: '📚',
+      gambar: '🔤',
       pertanyaan: 'Kata غَلِيظٌ artinya ...',
       pilihan: ['Kecil', 'Tebal', 'Dekat', 'Lezat'],
       jawaban: 1,
     },
     {
-      gambar: '🏚️',
+      gambar: '🧠',
       pertanyaan: 'Kata قَدِيمٌ artinya ...',
       pilihan: ['Baru', 'Jauh', 'Lama', 'Bersih'],
       jawaban: 2,
     },
     {
-      gambar: '☀️👕',
+      gambar: '✏️',
       pertanyaan: 'Kata جَافٌّ artinya ...',
       pilihan: ['Basah', 'Lembut', 'Kasar', 'Kering'],
       jawaban: 3,
     },
     {
-      gambar: '🌷',
+      gambar: '⭐',
       pertanyaan: 'Kata جَمِيلٌ artinya ...',
       pilihan: ['Indah', 'Kotor', 'Kecil', 'Jauh'],
       jawaban: 0,
@@ -236,31 +236,31 @@ export const MODUL_INI: Modul = {
     },
     // ───────── Pilihan ganda: lawan kata ─────────
     {
-      gambar: '🐘🐜',
+      gambar: '↔️',
       pertanyaan: 'Lawan kata كَبِيرٌ (besar) adalah ...',
       pilihan: ['جَمِيلٌ', 'صَغِيرٌ', 'نَظِيفٌ', 'جَدِيدٌ'],
       jawaban: 1,
     },
     {
-      gambar: '💧☀️',
+      gambar: '🔁',
       pertanyaan: 'Lawan kata مُبْتَلٌّ (basah) adalah ...',
       pilihan: ['قَرِيبٌ', 'نَاعِمٌ', 'جَافٌّ', 'لَذِيذٌ'],
       jawaban: 2,
     },
     {
-      gambar: '📚📄',
+      gambar: '🎯',
       pertanyaan: 'Lawan kata غَلِيظٌ (tebal) adalah ...',
       pilihan: ['خَشِنٌ', 'بَعِيدٌ', 'قَدِيمٌ', 'رَقِيقٌ'],
       jawaban: 3,
     },
     {
-      gambar: '🆕🏚️',
+      gambar: '🧩',
       pertanyaan: 'Lawan kata جَدِيدٌ (baru) adalah ...',
       pilihan: ['قَدِيمٌ', 'كَبِيرٌ', 'جَافٌّ', 'نَاعِمٌ'],
       jawaban: 0,
     },
     {
-      gambar: '🪨🧸',
+      gambar: '🤔',
       pertanyaan: 'Lawan kata خَشِنٌ (kasar) adalah ...',
       pilihan: ['غَلِيظٌ', 'نَاعِمٌ', 'مُبْتَلٌّ', 'صَغِيرٌ'],
       jawaban: 1,
@@ -335,7 +335,7 @@ export const MODUL_INI: Modul = {
       pembahasan: 'غَلِيظٌ (tebal) menyifati إِزَارٌ (sarung).',
     },
     {
-      gambar: '🎒🔍',
+      gambar: '🧩',
       pertanyaan: 'Dalam kalimat هٰذِهِ حَقِيبَةٌ صَغِيرَةٌ, kata yang menjadi mausuf (مَوْصُوفٌ) adalah ...',
       pilihan: ['صَغِيرَةٌ', 'هٰذِهِ', 'حَقِيبَةٌ'],
       jawaban: 2,
@@ -371,26 +371,26 @@ export const MODUL_INI: Modul = {
     },
     // ───────── Pilihan ganda: percakapan ─────────
     {
-      gambar: '🧒🕌',
+      gambar: '🗣️',
       gerak: 'lompat',
       pertanyaan: 'Untuk mengajak teman pergi ke masjid, kita berkata ...',
       pilihan: ['اَلْحَمْدُ لِلّٰهِ', 'مَا شَاءَ اللّٰهُ', 'وَعَلَيْكُمُ السَّلَامُ', 'هَيَّا نَذْهَبُ إِلَى الْمَسْجِدِ'],
       jawaban: 3,
     },
     {
-      gambar: '❓🕌',
+      gambar: '🗨️',
       pertanyaan: 'Arti هَلْ أَنْتَ تَذْهَبُ إِلَى الْمَسْجِدِ؟ adalah ...',
       pilihan: ['Apakah kamu pergi ke masjid?', 'Ke mana kamu pergi?', 'Apa yang kamu pakai?', 'Ayo pergi ke masjid!'],
       jawaban: 0,
     },
     {
-      gambar: '❓👕',
+      gambar: '❓',
       pertanyaan: 'Arti مَاذَا تَلْبَسُ يَا صَدِيقِي؟ adalah ...',
       pilihan: ['Ke mana kamu pergi, temanku?', 'Apa yang kamu pakai, temanku?', 'Apakah kamu ke masjid, temanku?'],
       jawaban: 1,
     },
     {
-      gambar: '👦👓',
+      gambar: '👂',
       pertanyaan: 'Arti أَنَا أَلْبَسُ النَّظَّارَةَ adalah ...',
       pilihan: ['Saya memakai masker.', 'Saya memakai sajadah.', 'Saya memakai kacamata.', 'Saya memakai peci.'],
       jawaban: 2,
@@ -428,7 +428,7 @@ export const MODUL_INI: Modul = {
       jawaban: 3,
     },
     {
-      gambar: '➡️🕌',
+      gambar: '📖',
       gerak: 'geser',
       pertanyaan: 'Dalam إِلَى الْمَسْجِدِ, kata إِلَى artinya ...',
       pilihan: ['Ke', 'Dari', 'Di', 'Dengan'],
@@ -448,25 +448,25 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Saat dipuji, kita bersyukur dengan mengucapkan اَلْحَمْدُ لِلّٰهِ.',
     },
     {
-      gambar: '🤝',
+      gambar: '💬',
       pertanyaan: 'Arti يَا صَدِيقِي adalah ...',
       pilihan: ['Wahai guruku', 'Wahai ayahku', 'Wahai adikku', 'Wahai temanku'],
       jawaban: 3,
     },
     {
-      gambar: '👧',
+      gambar: '🤔',
       pertanyaan: 'Kata أَنْتِ dipakai untuk berbicara kepada ...',
       pilihan: ['Seorang perempuan', 'Seorang laki-laki', 'Diri sendiri', 'Banyak orang'],
       jawaban: 0,
     },
     {
-      gambar: '🙋',
+      gambar: '🧠',
       pertanyaan: 'Kata أَنَا artinya ...',
       pilihan: ['Kamu', 'Saya', 'Kita', 'Dia'],
       jawaban: 1,
     },
     {
-      gambar: '🚶‍♀️',
+      gambar: '🔤',
       pertanyaan: 'Kata kerja تَذْهَبِينَ dipakai bersama kata ...',
       pilihan: ['أَنَا (saya)', 'أَنْتَ (kamu laki-laki)', 'أَنْتِ (kamu perempuan)'],
       jawaban: 2,
@@ -481,7 +481,7 @@ export const MODUL_INI: Modul = {
     },
     {
       bacaan: HIWAR_YUSUF,
-      gambar: '👔✨',
+      gambar: '📖',
       pertanyaan: 'Apa yang dipuji oleh Ahmad?',
       pilihan: ['Baju yang indah', 'Sarung yang baru', 'Peci yang bersih', 'Sajadah yang lembut'],
       jawaban: 0,
@@ -497,14 +497,14 @@ export const MODUL_INI: Modul = {
     },
     {
       bacaan: HIWAR_KHADIJAH,
-      gambar: '🧕',
+      gambar: '🔎',
       pertanyaan: 'Apa yang dipakai Khadijah?',
       pilihan: ['Masker', 'Kacamata', 'Jilbab', 'Sandal'],
       jawaban: 2,
     },
     {
       bacaan: HIWAR_KHADIJAH,
-      gambar: '✨',
+      gambar: '🎯',
       pertanyaan: 'Menurut Aisyah, jilbab Khadijah ...',
       pilihan: ['Baru', 'Tebal', 'Lembut', 'Bersih'],
       jawaban: 3,
@@ -697,7 +697,7 @@ export const MODUL_INI: Modul = {
       pembahasan: 'خَشِنٌ artinya kasar, seperti permukaan batu.',
     },
     {
-      gambar: '🔭',
+      gambar: '🔎',
       pertanyaan: 'Manakah yang بَعِيدٌ dari kita?',
       pilihan: ['Topi di kepala', 'Sepatu di kaki', 'Hidung', 'Bintang di langit'],
       ikonPilihan: ['🧢', '👟', '👃', '⭐'],
@@ -743,8 +743,8 @@ export const MODUL_INI: Modul = {
       jawaban: 3,
     },
     {
-      gambar: '✨',
-      pertanyaan: 'Ali akan memakai baju ke masjid. Baju manakah yang نَظِيفٌ?',
+      gambar: '🔎',
+      pertanyaan: 'Baju manakah yang نَظِيفٌ?',
       pilihan: ['Baju penuh lumpur', 'Baju kena tumpahan kuah', 'Baju penuh cat', 'Baju yang sudah dicuci bersih'],
       ikonPilihan: ['🟫', '🍜', '🎨', '👕'],
       jawaban: 3,
@@ -752,18 +752,18 @@ export const MODUL_INI: Modul = {
     },
 
     // ───────── Benar atau salah ─────────
-    { jenis: 'benarSalah', gambar: '👓', pertanyaan: 'Kata نَظَّارَةٌ artinya kacamata.', jawaban: true },
+    { jenis: 'benarSalah', gambar: '📝', pertanyaan: 'Kata نَظَّارَةٌ artinya kacamata.', jawaban: true },
     {
       jenis: 'benarSalah',
-      gambar: '😷',
+      gambar: '🤔',
       pertanyaan: 'Kata كِمَامَةٌ artinya sajadah.',
       jawaban: false,
       pembahasan: 'كِمَامَةٌ artinya masker. Sajadah adalah سَجَّادَةٌ.',
     },
-    { jenis: 'benarSalah', gambar: '🧑🕌', pertanyaan: 'Kata إِزَارٌ artinya sarung.', jawaban: true },
+    { jenis: 'benarSalah', gambar: '🧠', pertanyaan: 'Kata إِزَارٌ artinya sarung.', jawaban: true },
     {
       jenis: 'benarSalah',
-      gambar: '🌸',
+      gambar: '🔤',
       pertanyaan: 'Kata عِطْرٌ artinya jilbab.',
       jawaban: false,
       pembahasan: 'عِطْرٌ artinya parfum. Jilbab adalah جِلْبَابٌ.',
@@ -794,7 +794,7 @@ export const MODUL_INI: Modul = {
       jawaban: false,
       pembahasan: 'Sifat datang sesudah kata benda, jadi yang benar بَيْتٌ كَبِيرٌ.',
     },
-    { jenis: 'benarSalah', gambar: '🚗✨', pertanyaan: 'Frasa سَيَّارَةٌ جَمِيلَةٌ artinya "mobil yang indah".', jawaban: true },
+    { jenis: 'benarSalah', gambar: '🗨️', pertanyaan: 'Frasa سَيَّارَةٌ جَمِيلَةٌ artinya "mobil yang indah".', jawaban: true },
     {
       jenis: 'benarSalah',
       gambar: '🧑',
@@ -877,14 +877,14 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '🕌',
+      gambar: '⭐',
       gerak: 'denyut',
       pertanyaan: 'هَيَّا نَذْهَبُ إِلَى الْمَسْجِدِ artinya "Ayo kita pergi ke masjid!"',
       jawaban: true,
     },
     {
       jenis: 'benarSalah',
-      gambar: '🍳',
+      gambar: '🔎',
       pertanyaan: 'Kata الْمَطْبَخُ artinya perpustakaan.',
       jawaban: false,
       pembahasan: 'الْمَطْبَخُ artinya dapur. Perpustakaan adalah الْمَكْتَبَةُ.',
@@ -911,7 +911,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '💧',
+      gambar: '🧩',
       pertanyaan: 'Kata مُبْتَلٌّ artinya kering.',
       jawaban: false,
       pembahasan: 'مُبْتَلٌّ artinya basah. Kering adalah جَافٌّ.',
@@ -924,7 +924,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '🙆',
+      gambar: '🎯',
       pertanyaan: 'Jawaban نَعَمْ artinya "tidak".',
       jawaban: false,
       pembahasan: 'نَعَمْ artinya "iya". "Tidak" adalah لَا.',
@@ -933,56 +933,56 @@ export const MODUL_INI: Modul = {
     // ───────── Isian ─────────
     {
       jenis: 'isian',
-      gambar: '👓',
+      gambar: '✏️',
       pertanyaan: 'Arti نَظَّارَةٌ dalam bahasa Indonesia adalah ....',
       jawaban: ['kacamata', 'kaca mata'],
       petunjuk: 'Ketik artinya',
     },
     {
       jenis: 'isian',
-      gambar: '😷',
+      gambar: '📝',
       pertanyaan: 'Arti كِمَامَةٌ dalam bahasa Indonesia adalah ....',
       jawaban: ['masker'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '🧎',
+      gambar: '🔤',
       pertanyaan: 'Benda سَجَّادَةٌ dalam bahasa Indonesia disebut ....',
       jawaban: ['sajadah', 'sejadah', 'sajada'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '🧑🕌',
+      gambar: '🧠',
       pertanyaan: 'Pada kalimat أَنَا أَلْبَسُ الْإِزَارَ, kata الْإِزَارَ artinya ....',
       jawaban: ['sarung', 'kain sarung'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '🌸',
+      gambar: '💬',
       pertanyaan: 'Arti عِطْرٌ dalam bahasa Indonesia adalah ....',
       jawaban: ['parfum', 'parfume', 'minyak wangi', 'wewangian', 'pewangi', 'wangi-wangian'],
       petunjuk: 'Ketik artinya',
     },
     {
       jenis: 'isian',
-      gambar: '👡',
+      gambar: '❓',
       pertanyaan: 'Alas kaki نَعْلٌ dalam bahasa Indonesia disebut ....',
       jawaban: ['sandal', 'sendal'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '🧑',
+      gambar: '📖',
       pertanyaan: 'Arti قَلَنْسُوَةٌ dalam bahasa Indonesia adalah ....',
       jawaban: ['peci', 'kopiah', 'kopyah', 'songkok', 'kopiyah'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '🕌🚶',
+      gambar: '🗣️',
       gerak: 'geser',
       pertanyaan: 'هَيَّا نَذْهَبُ إِلَى الْمَسْجِدِ artinya "Ayo kita pergi ke ...."',
       jawaban: ['masjid', 'mesjid'],
@@ -990,63 +990,63 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '🐘',
+      gambar: '🤔',
       pertanyaan: 'Kata كَبِيرٌ artinya ....',
       jawaban: ['besar'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '🐜',
+      gambar: '🔎',
       pertanyaan: 'Pada frasa حَقِيبَةٌ صَغِيرَةٌ, kata صَغِيرَةٌ artinya ....',
       jawaban: ['kecil'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '🆕',
+      gambar: '⭐',
       pertanyaan: 'Kata جَدِيدٌ artinya ....',
       jawaban: ['baru'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '✨',
+      gambar: '🎯',
       pertanyaan: 'Pada frasa ثَوْبٌ نَظِيفٌ, kata نَظِيفٌ artinya ....',
       jawaban: ['bersih'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '😋',
+      gambar: '🧩',
       pertanyaan: 'Kata لَذِيذٌ artinya ....',
       jawaban: ['lezat', 'enak', 'nikmat'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '⭐',
+      gambar: '👂',
       pertanyaan: 'Kata بَعِيدٌ artinya ....',
       jawaban: ['jauh'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '🌧️',
+      gambar: '✏️',
       pertanyaan: 'Kata مُبْتَلٌّ artinya ....',
       jawaban: ['basah'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '🍳',
+      gambar: '📝',
       pertanyaan: 'Tempat الْمَطْبَخُ dalam bahasa Indonesia disebut ....',
       jawaban: ['dapur'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '📚',
+      gambar: '🔤',
       pertanyaan: 'Tempat الْمَكْتَبَةُ dalam bahasa Indonesia disebut ....',
       jawaban: ['perpustakaan', 'pustaka'],
       petunjuk: 'Ketik satu kata',
@@ -1081,7 +1081,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '👔',
+      gambar: '🧠',
       pertanyaan: 'Pada kalimat أَنَا أَلْبَسُ الْقَمِيصَ, kata الْقَمِيصَ artinya ....',
       jawaban: ['baju', 'kemeja', 'gamis'],
       petunjuk: 'Ketik satu kata',
@@ -1249,7 +1249,7 @@ export const MODUL_INI: Modul = {
     // ───────── Pasangkan ─────────
     {
       jenis: 'pasangkan',
-      gambar: '🔗👓',
+      gambar: '🔗',
       pertanyaan: 'Pasangkan kata Arab dengan artinya!',
       pasangan: [
         ['نَظَّارَةٌ', 'Kacamata'],
@@ -1260,7 +1260,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🔗👔',
+      gambar: '🔗📝',
       pertanyaan: 'Pasangkan nama benda dengan artinya!',
       pasangan: [
         ['ثَوْبٌ', 'Pakaian'],
@@ -1283,7 +1283,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🔗🧸',
+      gambar: '🧩',
       pertanyaan: 'Pasangkan kata sifat dengan artinya!',
       pasangan: [
         ['نَاعِمٌ', 'Lembut'],
@@ -1294,7 +1294,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🔗🆕',
+      gambar: '🔗🔤',
       pertanyaan: 'Pasangkan sifat berikut dengan artinya!',
       pasangan: [
         ['قَرِيبٌ', 'Dekat'],
@@ -1305,7 +1305,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🔗💧',
+      gambar: '🎯',
       pertanyaan: 'Cocokkan kata sifat dengan arti yang benar!',
       pasangan: [
         ['مُبْتَلٌّ', 'Basah'],
@@ -1316,7 +1316,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🔗🐘',
+      gambar: '🔗🧠',
       pertanyaan: 'Hubungkan sifat dengan artinya!',
       pasangan: [
         ['كَبِيرٌ', 'Besar'],
@@ -1338,7 +1338,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '↔️🐜',
+      gambar: '🔁',
       pertanyaan: 'Hubungkan sifat dengan lawan katanya!',
       pasangan: [
         ['كَبِيرٌ', 'صَغِيرٌ'],
@@ -1381,7 +1381,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🏠🚗',
+      gambar: '📖',
       pertanyaan: 'Pasangkan frasa sifat dengan artinya!',
       pasangan: [
         ['بَيْتٌ كَبِيرٌ', 'Rumah yang besar'],
@@ -1392,7 +1392,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🕌🏫',
+      gambar: '🧩',
       pertanyaan: 'Hubungkan frasa Arab dengan artinya!',
       pasangan: [
         ['إِزَارٌ جَدِيدٌ', 'Sarung yang baru'],
@@ -1403,7 +1403,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '📕😷',
+      gambar: '✏️',
       pertanyaan: 'Cocokkan frasa Arab dengan arti yang tepat!',
       pasangan: [
         ['كِتَابٌ غَلِيظٌ', 'Buku yang tebal'],
@@ -1414,7 +1414,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🍞🎒',
+      gambar: '📝',
       pertanyaan: 'Pasangkan frasa berikut dengan artinya!',
       pasangan: [
         ['خُبْزٌ لَذِيذٌ', 'Roti yang lezat'],
@@ -1425,7 +1425,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🏠✨',
+      gambar: '⭐',
       pertanyaan: "Pasangkan frasa ma'rifah (memakai ال) dengan artinya!",
       pasangan: [
         ['الْبَيْتُ الْجَدِيدُ', 'Rumah baru itu'],
@@ -1482,7 +1482,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '👕🤝',
+      gambar: '🗨️',
       pertanyaan: 'Hubungkan kata-kata Arab dengan artinya!',
       pasangan: [
         ['أَنَا أَلْبَسُ', 'Saya memakai'],
@@ -1571,7 +1571,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🕌🏫',
+      gambar: '📚',
       pertanyaan: 'Pasangkan kalimat Arab dengan artinya!',
       pasangan: [
         ['هٰذَا مَسْجِدٌ كَبِيرٌ', 'Ini masjid yang besar'],

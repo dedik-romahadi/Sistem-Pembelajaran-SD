@@ -408,7 +408,7 @@ export const MODUL_INI: Modul = {
       jawaban: 1,
     },
     {
-      gambar: '🏜️🤲',
+      gambar: '🖼️👀',
       pertanyaan: 'Pilih benda yang bisa dipakai untuk bertayamum!',
       pilihan: ['Sabun', 'Handuk', 'Debu tanah yang suci', 'Sisir'],
       ikonPilihan: ['🧼', '🧺', '🏜️', '💇'],
@@ -422,7 +422,7 @@ export const MODUL_INI: Modul = {
       jawaban: 3,
     },
     {
-      gambar: '🐟🤔',
+      gambar: '🖼️❓',
       pertanyaan: 'Pilih bangkai yang TIDAK najis!',
       pilihan: ['Ikan', 'Tikus', 'Ayam', 'Kucing'],
       ikonPilihan: ['🐟', '🐀', '🐔', '🐈'],
@@ -443,7 +443,7 @@ export const MODUL_INI: Modul = {
       jawaban: 2,
     },
     {
-      gambar: '🥾💧',
+      gambar: '🖼️🔎',
       pertanyaan: 'Pilih alas kaki yang termasuk khuf!',
       pilihan: ['Sandal jepit', 'Sepatu balet', 'Sepatu hak tinggi', 'Sepatu bot tinggi'],
       ikonPilihan: ['🩴', '🩰', '👠', '🥾'],
@@ -464,7 +464,7 @@ export const MODUL_INI: Modul = {
       jawaban: 1,
     },
     {
-      gambar: '🪥✨',
+      gambar: '🖼️🤔',
       pertanyaan: 'Pilih alat yang dipakai untuk bersiwak!',
       pilihan: ['Sisir', 'Sendok', 'Sikat gigi', 'Pensil'],
       ikonPilihan: ['💇', '🥄', '🪥', '✏️'],
@@ -478,7 +478,7 @@ export const MODUL_INI: Modul = {
       jawaban: 3,
     },
     {
-      gambar: '🧳🗺️',
+      gambar: '🖼️👀',
       pertanyaan: 'Pilih orang yang disebut musafir!',
       pilihan: ['Orang yang bepergian jauh', 'Orang yang sedang tidur', 'Orang yang sedang makan', 'Orang yang sedang membaca'],
       ikonPilihan: ['🧳', '😴', '🍽️', '📖'],

@@ -481,7 +481,7 @@ export const MODUL_INI: Modul = {
       jawaban: 1,
     },
     {
-      gambar: '🪶⚖️',
+      gambar: '🖼️❓',
       pertanyaan: 'Benda manakah yang paling ringan?',
       pilihan: ['Batu bata', 'Semangka', 'Bulu burung', 'Sepeda'],
       ikonPilihan: ['🧱', '🍉', '🪶', '🚲'],
@@ -653,7 +653,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '⚖️❌',
+      gambar: '⚖️',
       pertanyaan: 'Kilogram adalah satuan panjang.',
       jawaban: false,
       pembahasan: 'Kilogram adalah satuan berat.',

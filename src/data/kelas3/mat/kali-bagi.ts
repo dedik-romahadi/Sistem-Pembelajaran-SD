@@ -454,7 +454,7 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Laba-laba berkaki 8. 4 × 8 = 32.',
     },
     {
-      gambar: '🦆',
+      gambar: '🖼️🤔',
       pertanyaan: 'Ada 6 ekor hewan yang sama dengan jumlah kaki 12. Hewan apakah itu?',
       pilihan: ['Sapi', 'Semut', 'Ular', 'Bebek'],
       ikonPilihan: ['🐄', '🐜', '🐍', '🦆'],
@@ -471,7 +471,7 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Ular tidak berkaki. 7 × 0 = 0.',
     },
     {
-      gambar: '🐞',
+      gambar: '🖼️👀',
       pertanyaan: 'Ada 5 ekor serangga yang sama dengan jumlah kaki 30. Hewan apakah itu?',
       pilihan: ['Laba-laba', 'Kepik', 'Ayam', 'Kucing'],
       ikonPilihan: ['🕷️', '🐞', '🐔', '🐈'],
@@ -596,7 +596,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '✖️',
+      gambar: '🤔',
       pertanyaan: '4 × 25 = 75',
       jawaban: false,
       pembahasan: '4 × 25 = 100.',

@@ -530,7 +530,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🔢✅',
+    gambar: '🔢',
     pertanyaan: 'Petunjuk dikerjakan sesuai urutannya agar hasilnya benar.',
     jawaban: true,
   },

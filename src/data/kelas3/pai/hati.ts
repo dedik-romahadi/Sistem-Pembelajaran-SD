@@ -416,7 +416,7 @@ export const MODUL_INI: Modul = {
       jawaban: 1,
     },
     {
-      gambar: '📿',
+      gambar: '🖼️🤔',
       pertanyaan: 'Benda apa yang sering dipakai untuk menghitung zikir?',
       pilihan: ['Bola', 'Gitar', 'Tasbih', 'Dadu'],
       ikonPilihan: ['⚽', '🎸', '📿', '🎲'],
@@ -430,7 +430,7 @@ export const MODUL_INI: Modul = {
       jawaban: 3,
     },
     {
-      gambar: '🍽️',
+      gambar: '🖼️👀',
       pertanyaan: 'Manakah sikap yang benar saat makan?',
       pilihan: ['Makan secukupnya', 'Makan sampai sakit perut', 'Makan sambil berlari', 'Membuang-buang makanan'],
       ikonPilihan: ['🍽️', '🤢', '🏃', '🗑️'],
