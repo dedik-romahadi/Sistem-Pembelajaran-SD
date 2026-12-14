@@ -19,7 +19,7 @@ export const MODUL_INI: Modul = {
   kuis: [
     // ───────────── Pilihan ganda ─────────────
     {
-      gambar: '🤲',
+      gambar: '❓🤔',
       pertanyaan: 'Apa arti doa?',
       pilihan: ['Meminta atau memohon kepada Allah', 'Bercerita kepada teman', 'Bernyanyi bersama keluarga', 'Membaca buku cerita'],
       jawaban: 0,
@@ -33,31 +33,31 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Doa adalah ibadah, dan ibadah hanya ditujukan kepada Allah.',
     },
     {
-      gambar: '📿',
+      gambar: '🔤❓',
       pertanyaan: 'Bacaan "Subhanallah" disebut ....',
       pilihan: ['Tahmid', 'Takbir', 'Tasbih', 'Tahlil'],
       jawaban: 2,
     },
     {
-      gambar: '😊🍚',
+      gambar: '💬❓',
       pertanyaan: 'Apa arti "Alhamdulillah"?',
       pilihan: ['Allah Mahabesar', 'Mahasuci Allah', 'Aku memohon ampun kepada Allah', 'Segala puji bagi Allah'],
       jawaban: 3,
     },
     {
-      gambar: '🕌📢',
+      gambar: '🔎📝',
       pertanyaan: 'Manakah yang merupakan kalimat takbir?',
       pilihan: ['Allahu Akbar', 'Astagfirullah', 'Subhanallah', 'Alhamdulillah'],
       jawaban: 0,
     },
     {
-      gambar: '🙇',
+      gambar: '🧠💬',
       pertanyaan: 'Apa arti "Astagfirullah"?',
       pilihan: ['Dengan nama Allah', 'Aku memohon ampun kepada Allah', 'Segala puji bagi Allah', 'Allah Mahabesar'],
       jawaban: 1,
     },
     {
-      gambar: '☝️',
+      gambar: '📖❓',
       pertanyaan: 'Bacaan "La ilaha illallah" disebut kalimat ....',
       pilihan: ['Takbir', 'Istigfar', 'Tahlil', 'Tasbih'],
       jawaban: 2,
@@ -105,7 +105,7 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '📿💭',
+      gambar: '🤔💭',
       pertanyaan: 'Apa arti zikir?',
       pilihan: ['Berlari pada pagi hari', 'Mengingat dan menyebut nama Allah', 'Membaca komik bersama', 'Bermain dengan teman'],
       jawaban: 1,
@@ -130,7 +130,7 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '🤲🙂',
+      gambar: '🤲🤔',
       pertanyaan: 'Bagaimana sikap yang benar ketika berdoa?',
       pilihan: ['Sambil berteriak keras', 'Rendah hati dan bersuara lembut', 'Sambil tertawa-tawa', 'Sambil bermain gawai'],
       jawaban: 1,
@@ -142,20 +142,20 @@ export const MODUL_INI: Modul = {
       jawaban: 2,
     },
     {
-      gambar: '🕌⏰',
+      gambar: '⏰🤔',
       pertanyaan: 'Manakah waktu yang baik untuk berdoa?',
       pilihan: ['Saat sedang bercanda', 'Saat berada di toilet', 'Saat sedang bertengkar', 'Antara azan dan ikamah'],
       jawaban: 3,
     },
     {
-      gambar: '📝🤲',
+      gambar: '👧💭',
       pertanyaan: 'Nadia ingin nilai ujiannya bagus. Apa yang sebaiknya Nadia lakukan?',
       pilihan: ['Berdoa sambil rajin belajar', 'Cukup berdoa tanpa belajar', 'Tidak perlu berdoa', 'Melihat jawaban teman'],
       jawaban: 0,
       pembahasan: 'Kita berdoa kepada Allah dan juga berusaha sungguh-sungguh.',
     },
     {
-      gambar: '😤',
+      gambar: '🤔❓',
       pertanyaan: 'Orang yang tidak mau berdoa karena merasa tidak butuh kepada Allah termasuk orang yang ....',
       pilihan: ['Rendah hati', 'Sombong', 'Sabar', 'Jujur'],
       jawaban: 1,
@@ -168,7 +168,7 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Kita boleh meminta apa saja yang baik kepada Allah, termasuk hal yang kecil.',
     },
     {
-      gambar: '🤲✅',
+      gambar: '🤲❓',
       pertanyaan: 'Doa biasanya ditutup dengan ucapan ....',
       pilihan: ['Selamat tinggal', 'Halo', 'Sampai jumpa', 'Amin'],
       jawaban: 3,
@@ -186,20 +186,20 @@ export const MODUL_INI: Modul = {
       jawaban: 1,
     },
     {
-      gambar: '📖💗',
+      gambar: '📖🤔',
       pertanyaan: "Apa manfaat rajin membaca Al-Qur'an bagi iman kita?",
       pilihan: ['Mengurangi iman', 'Membuat malas', 'Menambah iman', 'Membuat lupa'],
       jawaban: 2,
     },
     {
-      gambar: '📖🛡️',
+      gambar: '📖🔎',
       pertanyaan: "Manakah bacaan ta'awuz?",
       pilihan: ['Bismillahirrahmanirrahim', 'Alhamdulillah', 'Subhanallah', "A'udzu billahi minasy syaitanir rajim"],
       jawaban: 3,
       pembahasan: "Ta'awuz dibaca lebih dulu, kemudian basmalah (Bismillahirrahmanirrahim).",
     },
     {
-      gambar: '🛡️',
+      gambar: '🗨️❓',
       pertanyaan: "Apa arti bacaan ta'awuz?",
       pilihan: ['Aku berlindung kepada Allah dari setan yang terkutuk', 'Segala puji bagi Allah, Tuhan semesta alam', 'Dengan nama Allah Yang Maha Pengasih', 'Allah Mahabesar dan Mahasuci'],
       jawaban: 0,
@@ -230,19 +230,19 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '👂📖',
+      gambar: '🏠📖',
       pertanyaan: "Kakak sedang membaca Al-Qur'an di ruang tamu. Apa yang sebaiknya Adik lakukan?",
       pilihan: ['Berteriak memanggil teman', 'Mendengarkan dengan tenang', 'Menyalakan musik keras', 'Mengajak Kakak bermain'],
       jawaban: 1,
     },
     {
-      gambar: '📖🌟',
+      gambar: '📖❓',
       pertanyaan: "Pada hari kiamat, Al-Qur'an akan menjadi .... bagi orang yang membacanya.",
       pilihan: ['musuh', 'beban', 'pemberi syafaat', 'penghalang'],
       jawaban: 2,
     },
     {
-      gambar: '📖📚',
+      gambar: '📖🤔',
       pertanyaan: "Di manakah sebaiknya mushaf Al-Qur'an diletakkan?",
       pilihan: ['Di lantai kamar mandi', 'Di bawah kaki', 'Di dekat tempat sampah', 'Di rak yang bersih'],
       jawaban: 3,
@@ -260,7 +260,7 @@ export const MODUL_INI: Modul = {
       jawaban: 1,
     },
     {
-      gambar: '👋✨',
+      gambar: '💬❓',
       pertanyaan: 'Apa arti "Assalamualaikum"?',
       pilihan: ['Selamat jalan', 'Mahasuci Allah', 'Semoga keselamatan tercurah untukmu', 'Allah Mahabesar'],
       jawaban: 2,
@@ -280,7 +280,7 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '💗',
+      gambar: '🔤🤔',
       pertanyaan: 'Apa arti "Yarhamukallah"?',
       pilihan: ['Segala puji bagi Allah', 'Semoga Allah merahmatimu', 'Dengan nama Allah', 'Allah Mahabesar'],
       jawaban: 1,
@@ -292,7 +292,7 @@ export const MODUL_INI: Modul = {
       jawaban: 2,
     },
     {
-      gambar: '📅',
+      gambar: '🧠💬',
       pertanyaan: 'Apa arti "Insyaallah"?',
       pilihan: ['Allah Mahabesar', 'Segala puji bagi Allah', 'Aku memohon ampun kepada Allah', 'Jika Allah menghendaki'],
       jawaban: 3,
@@ -323,7 +323,7 @@ export const MODUL_INI: Modul = {
       jawaban: 3,
     },
     {
-      gambar: '↪️🕌',
+      gambar: '🕌🔚',
       pertanyaan: 'Salat diakhiri dengan mengucapkan ....',
       pilihan: ['Salam', 'Amin', 'Tasbih', 'Bismillah'],
       jawaban: 0,
@@ -342,19 +342,19 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Jazakallah khairan artinya semoga Allah membalasmu dengan kebaikan.',
     },
     {
-      gambar: '🤐💬',
+      gambar: '📖🤔',
       pertanyaan: 'Rasulullah mengajarkan, orang yang beriman kepada Allah dan hari akhir hendaklah ....',
       pilihan: ['Banyak bicara', 'Diam selamanya', 'Berbicara dengan keras', 'Berkata baik atau diam'],
       jawaban: 3,
     },
     {
-      gambar: '🗣️🙈',
+      gambar: '🔤❓',
       pertanyaan: 'Apa yang dimaksud dengan gibah?',
       pilihan: ['Membicarakan keburukan orang di belakangnya', 'Memuji kebaikan teman di depannya', 'Menasihati teman dengan kata lembut', 'Mengucapkan salam saat bertemu'],
       jawaban: 0,
     },
     {
-      gambar: '👥⚡',
+      gambar: '🤔💭',
       pertanyaan: 'Apa yang dimaksud dengan mengadu domba?',
       pilihan: ['Mengajak teman bermain domba', 'Menyampaikan omongan agar orang bertengkar', 'Mendamaikan dua teman yang marahan', 'Menolong teman yang kesulitan'],
       jawaban: 1,
@@ -366,31 +366,31 @@ export const MODUL_INI: Modul = {
       jawaban: 2,
     },
     {
-      gambar: '😢🏷️',
+      gambar: '👦🏷️',
       pertanyaan: 'Hafiz memanggil temannya dengan julukan yang buruk. Perbuatan itu ....',
       pilihan: ['Terpuji', 'Lucu dan boleh', 'Tanda sayang', 'Dilarang karena menyakiti'],
       jawaban: 3,
     },
     {
-      gambar: '👅',
+      gambar: '🧍🤔',
       pertanyaan: 'Bagian tubuh yang harus kita jaga agar tidak berkata buruk adalah ....',
       pilihan: ['Lisan', 'Rambut', 'Kuku', 'Lutut'],
       jawaban: 0,
     },
     {
-      gambar: '🤐',
+      gambar: '💬🤔',
       pertanyaan: 'Jika kita tidak bisa berkata yang baik, sebaiknya kita ....',
       pilihan: ['Berkata kasar', 'Diam', 'Mengejek', 'Berbohong'],
       jawaban: 1,
     },
     {
-      gambar: '❤️👄',
+      gambar: '🤔📖',
       pertanyaan: 'Ibadah perkataan dilakukan dengan ....',
       pilihan: ['Kaki dan tangan', 'Mata dan telinga', 'Hati dan lisan', 'Rambut dan kuku'],
       jawaban: 2,
     },
     {
-      gambar: '👁️❤️',
+      gambar: '☝️✨',
       pertanyaan: "Apa saja yang diketahui oleh Allah Ta'ala?",
       pilihan: ['Ucapan yang keras saja', 'Tulisan kita saja', 'Yang dilihat orang saja', 'Ucapan lisan dan isi hati'],
       jawaban: 3,
@@ -405,7 +405,7 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '📚🔎',
+      gambar: '🔎❓',
       pertanyaan: 'Manakah kitab suci umat Islam?',
       pilihan: ['Koran', "Al-Qur'an", 'Komik', 'Kalender'],
       ikonPilihan: ['📰', '📖', '📚', '📅'],
@@ -469,14 +469,14 @@ export const MODUL_INI: Modul = {
       jawaban: 1,
     },
     {
-      gambar: '😢',
+      gambar: '💬🤔',
       pertanyaan: "Dalam keadaan apa kita mengucapkan \"Innalillahi wa inna ilaihi raji'un\"?",
       pilihan: ['Mendapat hadiah', 'Ulang tahun', 'Rumah terbakar', 'Melihat bunga'],
       ikonPilihan: ['🎁', '🎂', '🔥', '🌸'],
       jawaban: 2,
     },
     {
-      gambar: '👋',
+      gambar: '🗨️🤔',
       pertanyaan: 'Kita mengucapkan salam ketika ....',
       pilihan: ['Bersin', 'Menguap', 'Makan', 'Bertemu teman'],
       ikonPilihan: ['🤧', '🥱', '🍚', '🤝'],
@@ -526,7 +526,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '📿',
+      gambar: '🔎',
       pertanyaan: '"Subhanallah" artinya Mahasuci Allah.',
       jawaban: true,
     },
@@ -539,7 +539,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '🚌📿',
+      gambar: '🚌📝',
       pertanyaan: 'Kita boleh berzikir ketika sedang duduk di dalam bus atau menunggu antrean.',
       jawaban: true,
     },
@@ -682,13 +682,13 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '🕌📿',
+      gambar: '🕌🧠',
       pertanyaan: 'Setelah salat, kita dianjurkan berzikir dengan membaca tasbih, tahmid, dan takbir.',
       jawaban: true,
     },
     {
       jenis: 'benarSalah',
-      gambar: '🤲🐜',
+      gambar: '🤲❓',
       pertanyaan: 'Kita hanya boleh berdoa untuk meminta hal-hal yang besar.',
       jawaban: false,
       pembahasan: 'Kita boleh meminta apa saja yang baik kepada Allah, besar maupun kecil.',
@@ -701,7 +701,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '👥⚡',
+      gambar: '👥💬',
       pertanyaan: 'Mengadu domba teman membuat persahabatan semakin erat.',
       jawaban: false,
       pembahasan: 'Mengadu domba membuat orang bertengkar. Perbuatan ini dilarang.',
@@ -723,21 +723,21 @@ export const MODUL_INI: Modul = {
     // ───────────── Isian ─────────────
     {
       jenis: 'isian',
-      gambar: '🤲',
+      gambar: '👨🕌',
       pertanyaan: 'Selesai salat, Ayah memohon kepada Allah agar keluarganya diberi kesehatan. Ayah sedang ....',
       jawaban: ['berdoa', 'doa', "berdo'a", "do'a"],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '📿💭',
+      gambar: '👴🕌',
       pertanyaan: 'Kakek duduk tenang sambil berulang kali mengucapkan Subhanallah dan Alhamdulillah. Kakek sedang ....',
       jawaban: ['zikir', 'dzikir', 'berzikir', 'berdzikir', 'zikrullah', 'dzikrullah'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '📿',
+      gambar: '🔤✏️',
       pertanyaan: 'Zikir dengan mengucapkan "Subhanallah" (Mahasuci Allah) dinamakan ....',
       jawaban: ['tasbih', 'tasbeh'],
       petunjuk: 'Ketik satu kata',
@@ -800,7 +800,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '📖🔟',
+      gambar: '📖🔢',
       pertanyaan: "Satu huruf Al-Qur'an yang dibaca diberi satu kebaikan yang dilipatkan menjadi .... kebaikan.",
       jawaban: ['10', 'sepuluh'],
       petunjuk: 'Ketik angkanya',
@@ -856,7 +856,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '🤥',
+      gambar: '💬❓',
       pertanyaan: 'Mengatakan sesuatu yang tidak sesuai dengan kenyataan disebut ....',
       jawaban: ['berbohong', 'bohong', 'berdusta', 'dusta'],
       petunjuk: 'Ketik satu kata',
@@ -870,14 +870,14 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '🙏📦',
+      gambar: '📦👦',
       pertanyaan: 'Kata sopan yang kita ucapkan ketika meminta bantuan kepada orang lain adalah ....',
       jawaban: ['tolong', 'minta tolong'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '❤️👄',
+      gambar: '📿🤲',
       pertanyaan: 'Bagian tubuh yang kita pakai untuk mengucapkan zikir dan doa adalah ....',
       jawaban: ['lisan', 'lidah', 'mulut'],
       petunjuk: 'Ketik satu kata',
@@ -1033,7 +1033,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'urutkan',
-      gambar: '😔➡️😊',
+      gambar: '👦🤔',
       pertanyaan: 'Urutkan sikap ketika kita berbuat salah kepada teman!',
       langkah: ['Menyadari kesalahan', 'Meminta maaf kepada teman', 'Berjanji tidak mengulanginya'],
     },
@@ -1063,7 +1063,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'urutkan',
-      gambar: '😠➡️😌',
+      gambar: '🧒💭',
       pertanyaan: 'Urutkan sikap yang baik ketika kita merasa marah!',
       langkah: ['Merasa marah karena diejek', "Membaca ta'awuz dan diam menahan diri", 'Berbicara baik setelah tenang'],
     },
@@ -1167,7 +1167,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '👋🤝',
+      gambar: '🔗💬',
       pertanyaan: 'Pasangkan keadaan dengan ucapan yang tepat!',
       pasangan: [
         ['Bertemu teman', 'Assalamualaikum'],
@@ -1245,7 +1245,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🌸✏️',
+      gambar: '🔗🗨️',
       pertanyaan: 'Pasangkan keadaan dengan ucapan yang tepat!',
       pasangan: [
         ['Melihat bunga yang indah', 'Masyaallah'],
@@ -1336,7 +1336,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'ketuk',
-      gambar: '📿',
+      gambar: '🔎📝',
       pertanyaan: 'Ketuk nama bacaan yang salah!',
       kalimat: 'Bacaan Subhanallah disebut takbir oleh guru kami.',
       salah: 3,
@@ -1369,7 +1369,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'ketuk',
-      gambar: '📖👂',
+      gambar: '📖🔎',
       pertanyaan: 'Ketuk kata yang menunjukkan sikap yang salah!',
       kalimat: "Saat teman membaca Al-Qur'an, kita mengobrol dengan tenang.",
       salah: 5,
@@ -1402,7 +1402,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'ketuk',
-      gambar: '🤐',
+      gambar: '💬🔎',
       pertanyaan: 'Ketuk kata yang membuat nasihat ini salah!',
       kalimat: 'Kalau tidak bisa berkata baik, lebih baik berteriak saja.',
       salah: 7,
@@ -1426,7 +1426,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'ketuk',
-      gambar: '📖🛡️',
+      gambar: '📖🔍',
       pertanyaan: "Ketuk nama bacaan yang salah! Bacaan itu seharusnya dibaca sebelum basmalah saat akan membaca Al-Qur'an.",
       kalimat: "Sebelum membaca Al-Qur'an, kita membaca istigfar lalu basmalah.",
       salah: 5,

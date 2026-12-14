@@ -46,14 +46,14 @@ const baris = (p: string[]) => p.join('\n')
 export const TAMBAHAN: Soal[] = [
   // ───────────── Pilihan ganda: Perang Uhud ─────────────
   {
-    gambar: '⛰️📜',
+    gambar: '📜🔎',
     bacaan: UHUD,
     pertanyaan: 'Perang Uhud terjadi di dekat ...',
     pilihan: ['tepi laut', 'Gunung Uhud', 'tengah hutan', 'pinggir danau'],
     jawaban: 1,
   },
   {
-    gambar: '🏹💰',
+    gambar: '🏹🤔',
     bacaan: UHUD,
     pertanyaan: 'Mengapa sebagian pemanah meninggalkan bukit?',
     pilihan: ['karena lapar dan haus', 'karena disuruh Nabi', 'karena tergiur harta rampasan', 'karena hari sudah malam'],
@@ -61,7 +61,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Sebagian pemanah turun dari bukit karena tergiur harta rampasan, padahal Nabi berpesan agar mereka tetap di bukit.',
   },
   {
-    gambar: '⚔️😟',
+    gambar: '⚔️🤔',
     bacaan: UHUD,
     pertanyaan: 'Apa akibatnya ketika sebagian pemanah meninggalkan pos di bukit?',
     pilihan: ['kaum muslimin menang dengan mudah', 'pasukan pulang lebih cepat', 'harta rampasan bertambah', 'kaum muslimin menjadi terdesak'],
@@ -82,7 +82,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Seperti pemanah yang seharusnya tetap di bukit, Kakak harus tetap menjalankan tugas dari Ibu.',
   },
   {
-    gambar: '💰🙅',
+    gambar: '💬🔤',
     pertanyaan: 'Kata "serakah" artinya ...',
     pilihan: ['suka berbagi dengan semua teman', 'rajin bekerja setiap hari', 'ingin memiliki semuanya sendiri', 'takut berbicara di depan orang'],
     jawaban: 2,
@@ -104,35 +104,35 @@ export const TAMBAHAN: Soal[] = [
 
   // ───────────── Pilihan ganda: unsur cerita & peristiwa ─────────────
   {
-    gambar: '🌧️🏠',
+    gambar: '📰🔎',
     bacaan: BANJIR,
     pertanyaan: 'Peristiwa apa yang diceritakan dalam bacaan itu?',
     pilihan: ['kebakaran', 'gempa bumi', 'banjir', 'tanah longsor'],
     jawaban: 2,
   },
   {
-    gambar: '📦🏛️',
+    gambar: '📦❓',
     bacaan: BANJIR,
     pertanyaan: 'Ke mana warga memindahkan barang-barang?',
     pilihan: ['ke balai desa', 'ke pos ronda', 'ke sekolah', 'ke pasar'],
     jawaban: 0,
   },
   {
-    gambar: '🧹🌊',
+    gambar: '🧹🤔',
     bacaan: BANJIR,
     pertanyaan: 'Mengapa Pak RT mengajak warga membersihkan selokan?',
     pilihan: ['agar anak-anak bisa berenang', 'agar ikan di selokan bertambah', 'agar jalan menjadi licin', 'agar banjir tidak terulang'],
     jawaban: 3,
   },
   {
-    gambar: '🏃🏁',
+    gambar: '🏃🤔',
     bacaan: LOMBA,
     pertanyaan: 'Bagaimana sikap Dimas setelah terjatuh?',
     pilihan: ['menangis lalu pulang', 'marah kepada temannya', 'bangun dan melanjutkan lomba', 'diam di tempat sampai sore'],
     jawaban: 2,
   },
   {
-    gambar: '💪🏅',
+    gambar: '🏃📖',
     bacaan: LOMBA,
     pertanyaan: 'Pelajaran dari cerita Dimas adalah ...',
     pilihan: ['pantang menyerah', 'mudah marah', 'suka mengejek', 'malas berlatih'],
@@ -146,7 +146,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 1,
   },
   {
-    gambar: '🤝😊',
+    gambar: '✏️🤔',
     bacaan: HILANG,
     pertanyaan: 'Sifat Raka yang patut dicontoh adalah ...',
     pilihan: ['pelit', 'sombong', 'pemalas', 'jujur'],
@@ -154,14 +154,14 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Raka menyerahkan barang temuan kepada Bu Guru, bukan menyimpannya. Itu sikap jujur.',
   },
   {
-    gambar: '🤒🍭',
+    gambar: '🤒🤔',
     bacaan: SAKIT,
     pertanyaan: 'Mengapa Yoga jatuh sakit?',
     pilihan: ['terlalu rajin berolahraga', 'jajan sembarangan dan kurang istirahat', 'terlalu banyak minum air putih', 'sering makan sayur dan buah'],
     jawaban: 1,
   },
   {
-    gambar: '🥗😴',
+    gambar: '🤒💬',
     bacaan: SAKIT,
     pertanyaan: 'Saran yang tepat untuk Yoga adalah ...',
     pilihan: [
@@ -194,7 +194,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 0,
   },
   {
-    gambar: '🌬️🌳',
+    gambar: '🌳🤔',
     bacaan: POHON,
     pertanyaan: 'Apa penyebab pohon itu tumbang?',
     pilihan: ['hujan es', 'gempa bumi', 'angin bertiup kencang', 'ditebang warga'],
@@ -260,7 +260,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 2,
   },
   {
-    gambar: '🏫📋',
+    gambar: '🏫💬',
     pertanyaan: 'Manakah yang merupakan kalimat saran?',
     pilihan: [
       'Kelas kita sangat bersih hari ini.',
@@ -284,7 +284,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 0,
   },
   {
-    gambar: '🚧👷',
+    gambar: '🕳️💬',
     bacaan: 'Peristiwa: Jalan di depan sekolah berlubang dan sering membuat pengendara jatuh.',
     pertanyaan: 'Saran yang tepat untuk peristiwa itu adalah ...',
     pilihan: [
@@ -308,7 +308,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 2,
   },
   {
-    gambar: '🗣️🙂',
+    gambar: '🗣️💬',
     pertanyaan: 'Saat memberi tanggapan atau saran, kita harus ...',
     pilihan: ['berteriak dengan keras', 'memakai kata-kata kasar', 'memotong pembicaraan orang', 'berbicara dengan sopan'],
     jawaban: 3,
@@ -334,7 +334,7 @@ export const TAMBAHAN: Soal[] = [
 
   // ───────────── Pilihan ganda: pantun ─────────────
   {
-    gambar: '🐦🌳',
+    gambar: '🎋🔎',
     bacaan: P_PIPIT,
     pertanyaan: 'Baris yang termasuk sampiran adalah ...',
     pilihan: ['Burung pipit hinggap di dahan,', 'Jika bermain jangan sembarangan,', 'jaga teman sepenuh hati.'],
@@ -342,7 +342,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Sampiran adalah baris 1 dan 2. Baris 3 dan 4 adalah isi.',
   },
   {
-    gambar: '🌹💛',
+    gambar: '📜🤔',
     bacaan: baris(P_MELATI),
     pertanyaan: 'Isi pantun itu menasihati kita agar ...',
     pilihan: ['menanam bunga mawar', 'pergi ke taman', 'memetik bunga melati', 'tidak menyakiti hati teman'],
@@ -384,14 +384,14 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 1,
   },
   {
-    gambar: '🥭🤝',
+    gambar: '🥭📜',
     bacaan: baris(P_MANGGA),
     pertanyaan: 'Pantun itu termasuk pantun ...',
     pilihan: ['jenaka', 'teka-teki', 'nasihat'],
     jawaban: 2,
   },
   {
-    gambar: '🥦🛌',
+    gambar: '📜💬',
     bacaan: P_EMBUN,
     pertanyaan: 'Pesan pantun itu adalah ...',
     pilihan: [
@@ -409,7 +409,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 3,
   },
   {
-    gambar: '📚🔁',
+    gambar: '📚🔎',
     bacaan: baris(P_BALI),
     pertanyaan: 'Kata yang berima dengan kata "Bali" pada pantun itu adalah ...',
     pilihan: ['berkali-kali', 'kecak', 'banyak', 'penari'],
@@ -423,7 +423,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 3,
   },
   {
-    gambar: '👴👓',
+    gambar: '😂📜',
     bacaan: P_SELAR,
     pertanyaan: 'Bagian yang membuat pantun itu lucu adalah ...',
     pilihan: [
@@ -437,7 +437,7 @@ export const TAMBAHAN: Soal[] = [
 
   // ───────────── Pilihan ganda: kata depan ke dan dari ─────────────
   {
-    gambar: '✍️✅',
+    gambar: '✍️🔎',
     pertanyaan: 'Kalimat yang penulisan kata depannya benar adalah ...',
     pilihan: [
       'Adik pergi kesekolah naik sepeda.',
@@ -455,7 +455,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: '"Ketua" adalah satu kata, jadi ditulis serangkai. "Ke pasar", "ke rumah", dan "ke kebun" memakai kata depan yang ditulis terpisah.',
   },
   {
-    gambar: '🧳🏠',
+    gambar: '✏️🤔',
     bacaan: 'Paman tinggal di Medan. Hari ini Paman datang .... Medan untuk menengok kami.',
     pertanyaan: 'Kata depan yang tepat untuk mengisi titik-titik adalah ...',
     pilihan: ['dari', 'ke', 'di'],
@@ -482,7 +482,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Jam punya jarum penunjuk waktu, tetapi tidak bisa menjahit.',
   },
   {
-    gambar: '🤔📝',
+    gambar: '🤔🧩',
     bacaan: baris(P_PENSIL),
     pertanyaan: 'Apakah jawaban teka-teki pantun itu?',
     pilihan: ['Buku', 'Pensil', 'Gunting', 'Penggaris'],
@@ -491,7 +491,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Pensil makin pendek setiap kali diraut dan dipakai untuk menulis.',
   },
   {
-    gambar: '⛰️🛡️',
+    gambar: '⛰️❓',
     pertanyaan: 'Pasukan yang berjaga di atas bukit dalam Perang Uhud memakai senjata ...',
     pilihan: ['Pedang', 'Perisai', 'Busur dan panah'],
     ikonPilihan: ['🗡️', '🛡️', '🏹'],
@@ -563,7 +563,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Barang temuan sebaiknya diserahkan kepada polisi atau orang dewasa yang bertugas agar sampai kepada pemiliknya.',
   },
   {
-    gambar: '🧴♻️',
+    gambar: '🧴❓',
     bacaan: KERJA_BAKTI,
     pertanyaan: 'Ke mana sampah plastik yang dikumpulkan anak-anak sebaiknya dibuang?',
     pilihan: ['Sungai', 'Tempat sampah', 'Selokan'],
@@ -683,21 +683,21 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '💰🙅',
+    gambar: '💰🏹',
     pertanyaan: 'Pelajaran dari Perang Uhud adalah kita boleh meninggalkan tugas jika melihat harta.',
     jawaban: false,
     pembahasan: 'Pelajarannya justru sebaliknya: tidak serakah dan tetap menjalankan tugas.',
   },
   {
     jenis: 'benarSalah',
-    gambar: '🖼️😠',
+    gambar: '🖼️💬',
     pertanyaan: 'Kalimat "Gambarmu jelek sekali!" adalah tanggapan yang sopan.',
     jawaban: false,
     pembahasan: 'Kalimat itu menyakiti hati. Tanggapan yang sopan misalnya "Gambarmu bagus, tetapi warnanya bisa dibuat lebih cerah."',
   },
   {
     jenis: 'benarSalah',
-    gambar: '🌧️📰',
+    gambar: '🌧️💬',
     pertanyaan: 'Kalimat "Kemarin hujan turun sangat deras." adalah kalimat saran.',
     jawaban: false,
     pembahasan: 'Kalimat itu hanya memberi tahu kejadian. Kalimat saran berisi usulan, misalnya diawali "sebaiknya".',
@@ -739,7 +739,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🏃🏁',
+    gambar: '🏃🤔',
     bacaan: LOMBA,
     pertanyaan: 'Dimas berhenti mengikuti lomba setelah terjatuh.',
     jawaban: false,
@@ -770,7 +770,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '👴👓',
+    gambar: '🎋🤔',
     bacaan: P_SELAR,
     pertanyaan: 'Pantun itu termasuk pantun teka-teki.',
     jawaban: false,
@@ -787,7 +787,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '🏹⛰️',
+    gambar: '⛰️❓',
     pertanyaan: 'Pasukan yang ditempatkan Nabi di atas bukit dalam Perang Uhud adalah pasukan ....',
     jawaban: ['pemanah'],
     petunjuk: 'Ketik satu kata',
@@ -832,7 +832,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '🍈🤝',
+    gambar: '🍈🚲',
     bacaan: 'Buah pepaya buah kedondong,\ndibawa pulang naik sepeda.\nJadi anak suka ....,\nagar disayang tua dan muda.',
     pertanyaan: 'Kata yang tepat untuk melengkapi baris ketiga adalah ....',
     jawaban: ['menolong'],
@@ -840,7 +840,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '🕊️🧍',
+    gambar: '🕊️❓',
     bacaan: 'Burung merpati terbang berpasangan,\nhinggap sebentar di atas pagar.\nKalau antre tunggulah ....,\njangan menyerobot, mari bersabar.',
     pertanyaan: 'Kata yang tepat untuk melengkapi baris ketiga adalah ....',
     jawaban: ['giliran'],
@@ -881,7 +881,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '🏥🤒',
+    gambar: '🤒❓',
     bacaan: SAKIT,
     pertanyaan: 'Ibu membawa Yoga berobat ke ....',
     jawaban: ['puskesmas'],
@@ -933,7 +933,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '🐿️😆',
+    gambar: '🐢😆',
     bacaan: KURA,
     pertanyaan: 'Hewan yang menertawakan Kura-kura adalah ....',
     jawaban: ['tupai', 'si tupai'],
@@ -1063,7 +1063,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '🌧️🏠',
+    gambar: '📰🔢',
     bacaan: BANJIR,
     pertanyaan: 'Urutkan kejadian dalam cerita itu!',
     langkah: [
@@ -1075,7 +1075,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '🏃🏁',
+    gambar: '🏃🔢',
     bacaan: LOMBA,
     pertanyaan: 'Urutkan kejadian dalam cerita Dimas!',
     langkah: ['Lomba balap karung dimulai.', 'Dimas terjatuh di tengah lomba.', 'Dimas segera bangun lagi.', 'Dimas sampai di garis akhir.'],
@@ -1106,7 +1106,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '🐱🪜',
+    gambar: '🐱🔢',
     bacaan: KUCING,
     pertanyaan: 'Urutkan kejadian dalam cerita Wayan!',
     langkah: [
@@ -1130,59 +1130,59 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '🌹🌼',
+    gambar: '🎋🔢',
     pertanyaan: 'Urutkan baris-baris pantun berikut!',
     langkah: P_MELATI,
     pembahasan: 'Rimanya a-b-a-b: melati – hati, taman – teman.',
   },
   {
     jenis: 'urutkan',
-    gambar: '🌴📢',
+    gambar: '🎋🧩',
     pertanyaan: 'Urutkan baris-baris pantun berikut!',
     langkah: P_PANTAI,
     pembahasan: 'Rimanya a-b-a-b: pantai – lalai, angin – pemimpin.',
   },
   {
     jenis: 'urutkan',
-    gambar: '🥭🤝',
+    gambar: '📜🔢',
     pertanyaan: 'Urutkan baris-baris pantun berikut!',
     langkah: P_MANGGA,
     pembahasan: 'Rimanya a-b-a-b: lebat – sahabat, adik – baik.',
   },
   {
     jenis: 'urutkan',
-    gambar: '👂💡',
+    gambar: '💬🔢',
     pertanyaan: 'Urutkan langkah memberi saran kepada teman!',
     langkah: ['Dengarkan masalah teman dengan baik.', 'Pikirkan cara memperbaikinya.', 'Sampaikan saran dengan sopan.'],
   },
   {
     jenis: 'urutkan',
-    gambar: '🌦️🌈',
+    gambar: '🔢🧩',
     pertanyaan: 'Urutkan peristiwa berikut!',
     langkah: ['Langit mendung dan gelap.', 'Hujan turun dengan deras.', 'Hujan berhenti.', 'Pelangi muncul di langit.'],
   },
   {
     jenis: 'urutkan',
-    gambar: '🌬️🌳',
+    gambar: '📰🧩',
     bacaan: POHON,
     pertanyaan: 'Urutkan kejadian dalam cerita itu!',
     langkah: ['Angin bertiup kencang.', 'Pohon tumbang dan menutup jalan.', 'Warga memotong batang pohon.', 'Jalan dapat dilewati lagi.'],
   },
   {
     jenis: 'urutkan',
-    gambar: '🚲🩹',
+    gambar: '👧🔢',
     pertanyaan: 'Urutkan peristiwa berikut!',
     langkah: ['Adik bersepeda terlalu cepat.', 'Adik terjatuh dan lututnya luka.', 'Ibu membersihkan luka Adik.', 'Ibu menempelkan plester pada luka.'],
   },
   {
     jenis: 'urutkan',
-    gambar: '📚🌴',
+    gambar: '🎋📝',
     pertanyaan: 'Urutkan baris-baris pantun berikut!',
     langkah: P_BALI,
   },
   {
     jenis: 'urutkan',
-    gambar: '✏️⚓',
+    gambar: '🤔🧩',
     pertanyaan: 'Urutkan baris-baris pantun teka-teki berikut!',
     langkah: P_PENSIL,
     pembahasan: 'Rimanya a-b-a-b: dermaga – juga, kapal – tebal.',
@@ -1297,7 +1297,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'pasangkan',
-    gambar: '🌧️🔗',
+    gambar: '📰🔗',
     bacaan: BANJIR,
     pertanyaan: 'Pasangkan kata tanya dengan jawabannya menurut cerita itu!',
     pasangan: [
@@ -1309,7 +1309,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'pasangkan',
-    gambar: '🧹👨‍👩‍👧',
+    gambar: '🏘️🔗',
     bacaan: KERJA_BAKTI,
     pertanyaan: 'Pasangkan warga dengan tugasnya saat kerja bakti!',
     pasangan: [
@@ -1330,7 +1330,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'pasangkan',
-    gambar: '😊😢',
+    gambar: '💭🔗',
     pertanyaan: 'Pasangkan peristiwa dengan perasaan yang biasanya muncul!',
     pasangan: [
       ['Mendapat hadiah ulang tahun', 'senang'],
@@ -1342,7 +1342,7 @@ export const TAMBAHAN: Soal[] = [
   // ───────────── Temukan kesalahan (ketuk) ─────────────
   {
     jenis: 'ketuk',
-    gambar: '🎒🏫',
+    gambar: '🎒✏️',
     pertanyaan: 'Ketuk kata depan yang penulisannya salah!',
     kalimat: 'Rani berangkat kesekolah pukul enam pagi.',
     salah: 2,
@@ -1351,7 +1351,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🏖️🔍',
+    gambar: '🔎✏️',
     pertanyaan: 'Ketuk kata depan yang penulisannya salah!',
     kalimat: 'Kami pergi kepantai pada hari libur.',
     salah: 2,
@@ -1359,7 +1359,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🏙️🎁',
+    gambar: '🎁📝',
     pertanyaan: 'Ketuk kata depan yang seharusnya ditulis terpisah!',
     kalimat: 'Paman baru pulang darikota membawa oleh-oleh.',
     salah: 3,
@@ -1368,7 +1368,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '📚🔍',
+    gambar: '🔎📝',
     pertanyaan: 'Ketuk kata depan yang penulisannya salah!',
     kalimat: 'Bu Guru mengajak kami keperpustakaan sekolah.',
     salah: 4,
@@ -1376,7 +1376,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🏞️⛰️',
+    gambar: '🏞️✏️',
     pertanyaan: 'Ketuk kata depan yang seharusnya ditulis terpisah!',
     kalimat: 'Air sungai itu mengalir darigunung yang tinggi.',
     salah: 4,
@@ -1384,7 +1384,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🚉👵',
+    gambar: '👵🔎',
     pertanyaan: 'Ketuk kata depan yang penulisannya salah!',
     kalimat: 'Sore itu, Ayah mengantar Nenek kestasiun kereta.',
     salah: 5,
@@ -1393,7 +1393,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🐟🛒',
+    gambar: '🐟✏️',
     pertanyaan: 'Ketuk kata depan yang penulisannya salah!',
     kalimat: 'Ikan-ikan ini dibeli Ibu daripasar ikan.',
     salah: 4,
@@ -1401,7 +1401,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🏹⛰️',
+    gambar: '🏹📝',
     pertanyaan: 'Ketuk kata depan yang seharusnya ditulis terpisah!',
     kalimat: 'Para pemanah turun daribukit untuk mengambil harta rampasan.',
     salah: 3,
@@ -1410,7 +1410,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🕌👴',
+    gambar: '👴✏️',
     pertanyaan: 'Ketuk kata depan yang penulisannya salah!',
     kalimat: 'Setiap Jumat, kami berjalan kemasjid bersama Kakek.',
     salah: 4,
@@ -1418,7 +1418,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '📦🏛️',
+    gambar: '📦🔎',
     pertanyaan: 'Ketuk kata depan yang penulisannya salah!',
     kalimat: 'Warga membawa barang-barang kebalai desa.',
     salah: 3,
@@ -1427,7 +1427,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '✉️🤝',
+    gambar: '✉️✏️',
     pertanyaan: 'Ketuk kata depan yang seharusnya ditulis terpisah!',
     kalimat: 'Bayu menerima surat darisahabatnya di Ambon.',
     salah: 3,
@@ -1435,7 +1435,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🐈🛏️',
+    gambar: '🐈📝',
     pertanyaan: 'Ketuk kata depan yang penulisannya salah!',
     kalimat: 'Kucing itu melompat kekasur Adik.',
     salah: 3,
@@ -1443,7 +1443,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🚌🏙️',
+    gambar: '🚌✏️',
     pertanyaan: 'Ketuk kata yang penulisannya salah! Ingat: nama kota diawali huruf kapital.',
     kalimat: 'Rombongan kami tiba darijakarta tadi malam.',
     salah: 3,
@@ -1452,7 +1452,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🏥💐',
+    gambar: '💐🔎',
     pertanyaan: 'Ketuk kata depan yang penulisannya salah!',
     kalimat: 'Hari ini Tono pergi kerumah sakit menjenguk Nenek.',
     salah: 4,
@@ -1460,7 +1460,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🐦🧭',
+    gambar: '🐦✏️',
     pertanyaan: 'Ketuk kata depan yang penulisannya salah!',
     kalimat: 'Burung-burung terbang kearah selatan.',
     salah: 2,
@@ -1486,7 +1486,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🪑🏡',
+    gambar: '🪑📝',
     pertanyaan: 'Ketuk kata depan yang penulisannya salah!',
     kalimat: 'Kakak membawa kursi keteras rumah.',
     salah: 3,
@@ -1494,7 +1494,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🏃🏫',
+    gambar: '🏃✏️',
     pertanyaan: 'Ketuk kata depan yang seharusnya ditulis terpisah!',
     kalimat: 'Mereka berlari darilapangan menuju kelas.',
     salah: 2,

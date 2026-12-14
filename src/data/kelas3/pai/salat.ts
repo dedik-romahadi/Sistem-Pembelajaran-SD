@@ -20,7 +20,7 @@ export const MODUL_INI: Modul = {
   kuis: [
     // ───────── Kewajiban salat dan waktunya ─────────
     {
-      gambar: '🕌🖐️',
+      gambar: '🕌🔢',
       pertanyaan: 'Ada berapa salat wajib dalam sehari semalam?',
       pilihan: ['Tiga waktu', 'Empat waktu', 'Lima waktu', 'Enam waktu'],
       jawaban: 2,
@@ -39,33 +39,33 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Salat subuh hanya 2 rakaat. Salat wajib lainnya 3 atau 4 rakaat.',
     },
     {
-      gambar: '➕🕌',
+      gambar: '🧮🕌',
       pertanyaan: 'Jika dihitung semua, salat wajib sehari semalam berjumlah berapa rakaat?',
       pilihan: ['15 rakaat', '17 rakaat', '19 rakaat', '20 rakaat'],
       jawaban: 1,
       pembahasan: 'Subuh 2 + zuhur 4 + asar 4 + magrib 3 + isya 4 = 17 rakaat.',
     },
     {
-      gambar: '🌇',
+      gambar: '🕌❓',
       gerak: 'melayang',
       pertanyaan: 'Waktu salat magrib dimulai ketika ....',
       pilihan: ['matahari tepat di atas kepala', 'fajar mulai terbit', 'matahari terbenam', 'tengah malam tiba'],
       jawaban: 2,
     },
     {
-      gambar: '☀️🕛',
+      gambar: '⏰❓',
       pertanyaan: 'Waktu salat zuhur dimulai ketika ....',
       pilihan: ['matahari baru terbit', 'matahari tergelincir dari tengah langit', 'matahari terbenam', 'cahaya merah di langit hilang'],
       jawaban: 1,
     },
     {
-      gambar: '🌌🕌',
+      gambar: '🤔🕌',
       pertanyaan: 'Waktu salat isya dimulai setelah ....',
       pilihan: ['cahaya merah di langit barat hilang', 'fajar terbit di timur', 'matahari tergelincir', 'matahari naik setinggi tombak'],
       jawaban: 0,
     },
     {
-      gambar: '🌄⏰',
+      gambar: '🕌⏰',
       pertanyaan: 'Waktu salat subuh berakhir ketika ....',
       pilihan: ['tengah hari tiba', 'azan magrib berkumandang', 'matahari terbit', 'bayangan benda memanjang'],
       jawaban: 2,
@@ -82,7 +82,7 @@ export const MODUL_INI: Modul = {
       jawaban: 3,
     },
     {
-      gambar: '🤒🪑',
+      gambar: '🤒🤔',
       bacaan: 'Rafa sedang demam tinggi. Badannya lemas dan ia tidak kuat berdiri lama.',
       pertanyaan: 'Bagaimana sebaiknya Rafa mengerjakan salat zuhur?',
       pilihan: ['Tidak usah salat sampai sembuh', 'Salat sambil duduk', 'Mengganti semua salat setelah sembuh', 'Memaksa berdiri walau hampir jatuh'],
@@ -130,7 +130,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '🌙4️⃣',
+      gambar: '🌙🔢',
       pertanyaan: 'Salat isya terdiri atas .... rakaat.',
       jawaban: ['4', 'empat'],
       petunjuk: 'Ketik angkanya',
@@ -170,7 +170,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'urutkan',
-      gambar: '🌄☀️🌇🌙',
+      gambar: '🕌🔢',
       pertanyaan: 'Urutkan salat wajib berikut mulai dari waktu paling pagi!',
       langkah: ['Salat subuh', 'Salat zuhur', 'Salat asar', 'Salat magrib', 'Salat isya'],
     },
@@ -183,7 +183,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'urutkan',
-      gambar: '🌅☀️🌇',
+      gambar: '🌍🔢',
       pertanyaan: 'Urutkan perjalanan matahari dalam sehari berikut!',
       langkah: ['Matahari terbit', 'Matahari tepat di tengah langit', 'Matahari mulai tergelincir', 'Matahari terbenam'],
     },
@@ -199,7 +199,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🌅🌇🌙',
+      gambar: '🧩🔗',
       pertanyaan: 'Pasangkan tanda waktu dengan salat yang dimulai saat itu!',
       pasangan: [
         ['Fajar terbit', 'Subuh'],
@@ -226,7 +226,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'ketuk',
-      gambar: '🖐️🕌',
+      gambar: '🔍🕌',
       pertanyaan: 'Ketuk kata bilangan yang salah dalam kalimat ini!',
       kalimat: 'Salat wajib dalam sehari semalam ada enam waktu.',
       salah: 6,
@@ -270,7 +270,7 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Azan dan ikamah hanya untuk salat wajib lima waktu.',
     },
     {
-      gambar: '🛌🌄',
+      gambar: '📢❓',
       pertanyaan: 'Kalimat "assalatu khairum minan naum" ditambahkan pada azan salat ....',
       pilihan: ['zuhur', 'asar', 'magrib', 'subuh'],
       jawaban: 3,
@@ -283,7 +283,7 @@ export const MODUL_INI: Modul = {
       jawaban: 1,
     },
     {
-      gambar: '🏆📢',
+      gambar: '📢📖',
       pertanyaan: 'Arti kalimat "hayya ’alal-falah" adalah ....',
       pilihan: ['marilah salat', 'Allah Maha Besar', 'marilah menuju kemenangan', 'salat lebih baik daripada tidur'],
       jawaban: 2,
@@ -295,13 +295,13 @@ export const MODUL_INI: Modul = {
       jawaban: 3,
     },
     {
-      gambar: '🤲✨',
+      gambar: '⏳🕌',
       pertanyaan: 'Waktu di antara azan dan ikamah sebaiknya kita pakai untuk ....',
       pilihan: ['bercanda dengan teman', 'berdoa kepada Allah', 'tidur sebentar', 'bermain gawai'],
       jawaban: 1,
     },
     {
-      gambar: '🧍‍♂️🧍‍♂️🧍‍♂️',
+      gambar: '📢❓',
       pertanyaan: 'Ikamah dikumandangkan ketika ....',
       pilihan: ['waktu salat belum masuk', 'salat sudah selesai', 'imam sudah salam', 'salat akan segera dimulai'],
       jawaban: 3,
@@ -348,7 +348,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '📢⏰',
+      gambar: '🕌⏰',
       pertanyaan: 'Panggilan yang menandakan waktu salat wajib sudah masuk disebut ....',
       jawaban: ['azan', 'adzan', 'adhan', 'azhan'],
       petunjuk: 'Ketik satu kata',
@@ -406,13 +406,13 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'urutkan',
-      gambar: '📢🤲🧍‍♂️',
+      gambar: '🕌🔢',
       pertanyaan: 'Urutkan kejadian di masjid sebelum salat berjamaah berikut!',
       langkah: ['Muazin mengumandangkan azan', 'Jamaah berdoa sambil menunggu', 'Muazin mengumandangkan ikamah', 'Imam bertakbiratul ihram'],
     },
     {
       jenis: 'urutkan',
-      gambar: '👂📢🤲',
+      gambar: '📢🔢',
       pertanyaan: 'Urutkan amalan saat mendengar azan berikut!',
       langkah: ['Mendengarkan azan dengan tenang', 'Menirukan ucapan muazin', 'Membaca selawat kepada Nabi', 'Membaca doa setelah azan'],
     },
@@ -463,19 +463,19 @@ export const MODUL_INI: Modul = {
       jawaban: 3,
     },
     {
-      gambar: '🧭🕋',
+      gambar: '🧭❓',
       pertanyaan: 'Kiblat umat Islam saat salat adalah ....',
       pilihan: ['Kakbah di Makkah', 'Masjid Nabawi', 'Masjid Al-Aqsa', 'Gunung Uhud'],
       jawaban: 0,
     },
     {
-      gambar: '👳‍♂️👖',
+      gambar: '👳‍♂️❓',
       pertanyaan: 'Aurat laki-laki yang wajib ditutup saat salat adalah antara ....',
       pilihan: ['kepala dan leher', 'bahu dan siku', 'lutut dan mata kaki', 'pusar dan lutut'],
       jawaban: 3,
     },
     {
-      gambar: '💨🚿',
+      gambar: '💨🤔',
       bacaan: 'Raka sudah berwudu untuk salat asar. Sebelum salat, ia buang angin (kentut).',
       pertanyaan: 'Apa yang harus Raka lakukan sebelum salat?',
       pilihan: ['Langsung salat saja', 'Mengganti bajunya', 'Berwudu lagi', 'Menyemprot minyak wangi'],
@@ -483,7 +483,7 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Buang angin membatalkan wudu, jadi Raka harus berwudu lagi.',
     },
     {
-      gambar: '👕🧼',
+      gambar: '👕🤔',
       pertanyaan: 'Sebelum salat, Ali melihat bajunya terkena kotoran ayam. Apa yang harus Ali lakukan?',
       pilihan: ['Langsung salat saja', 'Membersihkan najis itu dulu', 'Menutupinya dengan sajadah', 'Salat sambil duduk'],
       jawaban: 1,
@@ -565,14 +565,14 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '🚽🙅',
+      gambar: '🚽🤔',
       pertanyaan: 'Salat boleh dikerjakan di dalam kamar mandi.',
       jawaban: false,
       pembahasan: 'Kamar mandi termasuk tempat yang tidak boleh dipakai untuk salat.',
     },
     {
       jenis: 'isian',
-      gambar: '🕋📍',
+      gambar: '🧭📍',
       pertanyaan: 'Bangunan yang menjadi kiblat umat Islam bernama ....',
       jawaban: ['Kakbah', "Ka'bah", 'Ka’bah', 'Kabah', 'Kaabah'],
       petunjuk: 'Ketik satu kata',
@@ -633,7 +633,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'ketuk',
-      gambar: '💧✏️',
+      gambar: '🔍✏️',
       pertanyaan: 'Ketuk kata yang membuat kalimat ini salah!',
       kalimat: 'Sebelum salat, Fatimah membersihkan najis dengan minyak.',
       salah: 6,
@@ -650,7 +650,7 @@ export const MODUL_INI: Modul = {
 
     // ───────── Tata cara salat ─────────
     {
-      gambar: '🙌🕌',
+      gambar: '🕌❓',
       pertanyaan: 'Salat dimulai dengan ....',
       pilihan: ['takbiratul ihram', 'salam', 'rukuk', 'sujud'],
       jawaban: 0,
@@ -668,19 +668,19 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '🙌👂',
+      gambar: '🙌❓',
       pertanyaan: 'Saat takbiratul ihram, kedua tangan diangkat sejajar dengan ....',
       pilihan: ['perut', 'lutut', 'ubun-ubun', 'bahu atau telinga'],
       jawaban: 3,
     },
     {
-      gambar: '🙇↔️',
+      gambar: '🧍❓',
       pertanyaan: 'Gerakan membungkuk dengan kedua tangan memegang lutut dan punggung lurus disebut ....',
       pilihan: ['sujud', 'iktidal', 'tasyahud', 'rukuk'],
       jawaban: 3,
     },
     {
-      gambar: '🧎7️⃣',
+      gambar: '🧎🔢',
       pertanyaan: 'Saat sujud, ada berapa anggota tubuh yang menempel di lantai?',
       pilihan: ['Tiga', 'Lima', 'Tujuh', 'Sepuluh'],
       jawaban: 2,
@@ -700,7 +700,7 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Pada tasyahud akhir salat 3 atau 4 rakaat, kita duduk tawarruk.',
     },
     {
-      gambar: '☀️2️⃣',
+      gambar: '☀️🔢',
       pertanyaan: 'Pada salat zuhur, tasyahud awal dikerjakan setelah rakaat ke berapa?',
       pilihan: ['Pertama', 'Kedua', 'Ketiga', 'Keempat'],
       jawaban: 1,
@@ -713,7 +713,7 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Bacaan salat zuhur dan asar dibaca pelan. Subuh, magrib, dan isya dikeraskan pada rakaat awal.',
     },
     {
-      gambar: '🦶🧎',
+      gambar: '🧎❓',
       ikonPilihan: ['✋', '👂', '🦵', '🦶'],
       pertanyaan: 'Saat sujud, bagian tubuh manakah yang TIDAK menempel di lantai?',
       pilihan: ['Telapak tangan', 'Telinga', 'Lutut', 'Ujung jari kaki'],
@@ -727,7 +727,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '🙇❓',
+      gambar: '🙇🔎',
       pertanyaan: 'Bacaan "subhana rabbiyal-a’la" dibaca ketika rukuk.',
       jawaban: false,
       pembahasan: 'Saat rukuk kita membaca "subhana rabbiyal-’azim". "Subhana rabbiyal-a’la" dibaca ketika sujud.',
@@ -740,7 +740,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '🌄❓',
+      gambar: '🌄📝',
       pertanyaan: 'Pada salat subuh terdapat tasyahud awal.',
       jawaban: false,
       pembahasan: 'Salat subuh hanya dua rakaat, jadi langsung tasyahud akhir.',
@@ -767,7 +767,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '🧎🙏',
+      gambar: '🕌✏️',
       pertanyaan: 'Gerakan meletakkan dahi dan hidung di lantai disebut ....',
       jawaban: ['sujud'],
       petunjuk: 'Ketik satu kata',
@@ -827,19 +827,19 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'urutkan',
-      gambar: '🧎🪑🧎',
+      gambar: '🕌🔢',
       pertanyaan: 'Urutkan gerakan berikut sesuai urutan dalam satu rakaat!',
       langkah: ['Sujud pertama', 'Duduk di antara dua sujud', 'Sujud kedua', 'Berdiri untuk rakaat berikutnya'],
     },
     {
       jenis: 'urutkan',
-      gambar: '🪑👉👈',
+      gambar: '🔢🕌',
       pertanyaan: 'Urutkan bagian akhir salat berikut!',
       langkah: ['Duduk tasyahud akhir', 'Salam sambil menoleh ke kanan', 'Salam sambil menoleh ke kiri'],
     },
     {
       jenis: 'urutkan',
-      gambar: '🙌📖',
+      gambar: '📖🔢',
       pertanyaan: 'Urutkan bacaan pada awal rakaat pertama berikut!',
       langkah: ['Takbiratul ihram', 'Doa iftitah', 'Surah Al-Fatihah', 'Surah pendek'],
     },
@@ -868,7 +868,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'urutkan',
-      gambar: '🧍🧎',
+      gambar: '🧩🔢',
       pertanyaan: 'Urutkan gerakan dan bacaan setelah rukuk berikut!',
       langkah: [
         'Berdiri tegak membaca "rabbana wa lakal-hamd"',
@@ -954,7 +954,7 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '⚠️🕌',
+      gambar: '🤔🕌',
       pertanyaan: 'Jika rukun salat sengaja ditinggalkan, salatnya ....',
       pilihan: ['tetap sah', 'menjadi salat sunah', 'tidak sah', 'bertambah pahalanya'],
       jawaban: 2,
@@ -980,7 +980,7 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Jika ragu, ambil jumlah yang lebih sedikit karena itu yang yakin, lalu sujud sahwi.',
     },
     {
-      gambar: '🧑‍🤝‍🧑🧎',
+      gambar: '🧑‍🤝‍🧑❓',
       pertanyaan: 'Imam melakukan sujud sahwi. Apa yang dilakukan makmum?',
       pilihan: ['Tetap duduk diam', 'Langsung salam sendiri', 'Ikut sujud bersama imam', 'Berdiri dan pulang'],
       jawaban: 2,
@@ -994,7 +994,7 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Jika sudah berdiri tegak, ia tidak kembali duduk. Ia meneruskan salat dan sujud sahwi.',
     },
     {
-      gambar: '🤔🧎',
+      gambar: '🧎❓',
       pertanyaan: 'Sujud sahwi dilakukan karena ....',
       pilihan: ['lupa di dalam salat', 'mendapat hadiah', 'hujan turun deras', 'salat di masjid baru'],
       jawaban: 0,
@@ -1007,7 +1007,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '⚠️📋',
+      gambar: '📋🧠',
       pertanyaan: 'Jika rukun salat ditinggalkan, salat tetap sah tanpa perlu diperbaiki.',
       jawaban: false,
       pembahasan: 'Rukun tidak boleh ditinggalkan. Jika tertinggal, salat tidak sah sampai rukun itu dikerjakan.',
@@ -1076,13 +1076,13 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Setelah salat subuh sampai matahari terbit adalah waktu terlarang untuk salat sunah.',
     },
     {
-      gambar: '🌄🚫',
+      gambar: '⏰🚫',
       pertanyaan: 'Manakah waktu yang dilarang untuk salat?',
       pilihan: ['Setelah salat magrib', 'Setelah salat subuh sampai matahari terbit', 'Setelah salat zuhur', 'Setelah salat isya'],
       jawaban: 1,
     },
     {
-      gambar: '☀️🚫',
+      gambar: '☀️❓',
       pertanyaan: 'Matahari tepat berada di tengah langit, belum tergelincir. Waktu ini adalah ....',
       pilihan: ['waktu terlarang untuk salat', 'awal waktu zuhur', 'waktu paling utama salat duha', 'awal waktu asar'],
       jawaban: 0,
@@ -1096,7 +1096,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '📿❓',
+      gambar: '📿💬',
       pertanyaan: 'Salat rawatib hukumnya wajib.',
       jawaban: false,
       pembahasan: 'Salat rawatib hukumnya sunah: berpahala bila dikerjakan.',
@@ -1109,14 +1109,14 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '🌄🚫',
+      gambar: '🌄✏️',
       pertanyaan: 'Setelah salat subuh sampai matahari terbit adalah waktu yang paling utama untuk salat sunah.',
       jawaban: false,
       pembahasan: 'Waktu itu justru termasuk waktu terlarang untuk salat.',
     },
     {
       jenis: 'benarSalah',
-      gambar: '☀️⛔',
+      gambar: '☀️🤔',
       pertanyaan: 'Saat matahari tepat di tengah langit termasuk waktu terlarang untuk salat.',
       jawaban: true,
     },
@@ -1171,20 +1171,20 @@ export const MODUL_INI: Modul = {
       jawaban: 2,
     },
     {
-      gambar: '🧍‍♂️➡️',
+      gambar: '🧍‍♂️❓',
       pertanyaan: 'Jika makmum hanya seorang laki-laki, ia berdiri di ....',
       pilihan: ['sebelah kanan imam', 'sebelah kiri imam', 'depan imam', 'jauh di belakang imam'],
       jawaban: 0,
     },
     {
-      gambar: '👦📖',
+      gambar: '👦🤔',
       bacaan: 'Empat anak laki-laki akan salat berjamaah di musala sekolah. Mereka memilih siapa yang menjadi imam.',
       pertanyaan: 'Siapa yang paling didahulukan menjadi imam?',
       pilihan: ['Yang badannya paling tinggi', 'Yang paling baik bacaan Al-Qur’annya', 'Yang bajunya paling bagus', 'Yang rumahnya paling dekat'],
       jawaban: 1,
     },
     {
-      gambar: '🕌👳‍♂️',
+      gambar: '🕌❓',
       pertanyaan: 'Di masjid yang sudah memiliki imam tetap, siapa yang paling berhak menjadi imam?',
       pilihan: ['Tamu yang baru datang', 'Anak yang paling muda', 'Siapa saja yang datang paling awal', 'Imam tetap masjid itu'],
       jawaban: 3,
@@ -1231,7 +1231,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'urutkan',
-      gambar: '🚶‍♂️🕌',
+      gambar: '🧑‍🤝‍🧑🔢',
       pertanyaan: 'Urutkan kegiatan berikut saat salat berjamaah di masjid!',
       langkah: ['Berwudu di rumah', 'Berjalan ke masjid dengan tenang', 'Merapikan saf di belakang imam', 'Mengikuti takbir imam'],
     },
@@ -1256,7 +1256,7 @@ export const MODUL_INI: Modul = {
 
     // ───────── Salat orang sakit ─────────
     {
-      gambar: '🛌🤲',
+      gambar: '🤒❓',
       pertanyaan: 'Orang sakit yang tidak mampu berdiri dan tidak mampu duduk salat dengan cara ....',
       pilihan: ['berbaring miring', 'berdiri bersandar', 'berjalan pelan', 'tidak salat'],
       jawaban: 0,
@@ -1307,13 +1307,13 @@ export const MODUL_INI: Modul = {
       jawaban: 3,
     },
     {
-      gambar: '🚆🌙',
+      gambar: '🚆❓',
       pertanyaan: 'Salat manakah yang boleh diqasar oleh musafir?',
       pilihan: ['Magrib', 'Isya', 'Subuh', 'Jumat'],
       jawaban: 1,
     },
     {
-      gambar: '🚌🌄',
+      gambar: '🚌❓',
       pertanyaan: 'Salat manakah yang tidak boleh dijamak dengan salat lain?',
       pilihan: ['Zuhur', 'Asar', 'Subuh', 'Isya'],
       jawaban: 2,

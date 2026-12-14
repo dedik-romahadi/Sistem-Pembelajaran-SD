@@ -707,7 +707,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '📖',
+      gambar: '🔎',
       pertanyaan: 'Untuk dokter perempuan kita memakai kata طَبِيْبَةٌ.',
       jawaban: true,
     },
@@ -773,7 +773,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '📖',
+      gambar: '📝',
       pertanyaan: 'Apoteker dalam bahasa Arab disebut صَيْدَلِيٌّ.',
       jawaban: true,
     },
@@ -825,7 +825,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '📖',
+      gambar: '🧠',
       pertanyaan: 'Kata رَأْسٌ artinya kepala.',
       jawaban: true,
     },

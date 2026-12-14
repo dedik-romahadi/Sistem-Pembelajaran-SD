@@ -41,7 +41,7 @@ const LALA =
 export const TAMBAHAN: Soal[] = [
   // ───────── Pilihan ganda ─────────
   {
-    gambar: '🐱☔',
+    gambar: '📖🔎',
     bacaan: WULAN,
     pertanyaan: 'Tokoh utama dalam cerita di atas adalah ...',
     pilihan: ['anak kucing', 'Wulan', 'tetangga Wulan', 'guru Wulan'],
@@ -49,21 +49,21 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Wulan paling banyak diceritakan dan melakukan semua perbuatan dalam cerita.',
   },
   {
-    gambar: '👧💗🐱',
+    gambar: '👧🤔',
     bacaan: WULAN,
     pertanyaan: 'Sifat Wulan yang tampak dalam cerita adalah ...',
     pilihan: ['penyayang binatang', 'pemarah', 'penakut', 'pelupa'],
     jawaban: 0,
   },
   {
-    gambar: '🧺🐱',
+    gambar: '👧🔎',
     bacaan: WULAN,
     pertanyaan: 'Perbuatan yang menunjukkan sifat Wulan adalah ...',
     pilihan: ['pulang dari sekolah', 'melihat pagar rumah', 'membungkus kucing dengan handuk', 'tertidur dengan nyenyak'],
     jawaban: 2,
   },
   {
-    gambar: '🏃‍♂️😤',
+    gambar: '🏃‍♂️🤔',
     bacaan: GILANG,
     pertanyaan: 'Sifat Gilang dalam cerita di atas adalah ...',
     pilihan: ['rendah hati', 'pemalu', 'pendiam', 'sombong'],
@@ -90,7 +90,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 1,
   },
   {
-    gambar: '👛😇',
+    gambar: '👛🤔',
     bacaan: MADE,
     pertanyaan: 'Sifat Made dalam cerita di atas adalah ...',
     pilihan: ['serakah', 'malas', 'jujur', 'cengeng'],
@@ -105,21 +105,21 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 3,
   },
   {
-    gambar: '😢🍱',
+    gambar: '😢🤔',
     bacaan: SITI,
     pertanyaan: 'Mengapa Hana menangis?',
     pilihan: ['rotinya jatuh ke tanah', 'bekalnya tertinggal di rumah', 'ia dimarahi temannya', 'ia sakit perut'],
     jawaban: 1,
   },
   {
-    gambar: '🥪🤝',
+    gambar: '🏫🤔',
     bacaan: SITI,
     pertanyaan: 'Sifat Siti yang tampak dalam cerita adalah ...',
     pilihan: ['pelit', 'suka mengejek', 'pemalas', 'suka berbagi'],
     jawaban: 3,
   },
   {
-    gambar: '📱😴',
+    gambar: '📝🤔',
     bacaan: BUTET,
     pertanyaan: 'Sifat Butet dalam cerita di atas adalah ...',
     pilihan: ['dermawan', 'jujur', 'malas', 'rajin'],
@@ -139,14 +139,14 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 0,
   },
   {
-    gambar: '📞👦',
+    gambar: '📞🤔',
     bacaan: DIMAS,
     pertanyaan: 'Siapa yang menelepon dalam percakapan di atas?',
     pilihan: ['Kakek', 'Dimas', 'Ayah Dimas', 'Nenek'],
     jawaban: 1,
   },
   {
-    gambar: '📞🏡',
+    gambar: '📞💬',
     bacaan: DIMAS,
     pertanyaan: 'Apa maksud Dimas menelepon Kakek?',
     pilihan: ['meminta uang jajan', 'mengabarkan bahwa ia sakit', 'mengajak Kakek ke pasar', 'memberi tahu akan berkunjung hari Minggu'],
@@ -167,7 +167,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 2,
   },
   {
-    gambar: '📞🙏',
+    gambar: '📞🧠',
     bacaan: INTAN,
     pertanyaan: 'Sikap Intan saat salah sambung adalah ...',
     pilihan: ['marah-marah', 'meminta maaf dan berterima kasih', 'langsung menutup telepon', 'menelepon berulang-ulang'],
@@ -182,14 +182,14 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 0,
   },
   {
-    gambar: '🐜🌊',
+    gambar: '🌊🔎',
     bacaan: SEMUT,
     pertanyaan: 'Siapa yang ditolong dalam cerita itu?',
     pilihan: ['merpati', 'pohon', 'semut', 'ikan'],
     jawaban: 2,
   },
   {
-    gambar: '🖍️🗑️',
+    gambar: '🖍️💬',
     bacaan: KELAS,
     pertanyaan: 'Pendapat yang tepat tentang anak-anak yang langsung pulang adalah ...',
     pilihan: [
@@ -208,7 +208,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 2,
   },
   {
-    gambar: '🙇‍♂️🪴',
+    gambar: '⚽🤔',
     bacaan: YUSUF,
     pertanyaan: 'Sifat Yusuf dalam cerita di atas adalah ...',
     pilihan: ['penakut dan pembohong', 'sombong dan pemarah', 'malas dan pelupa', 'jujur dan bertanggung jawab'],
@@ -234,7 +234,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 0,
   },
   {
-    gambar: '🖍️😊',
+    gambar: '🖍️🤔',
     bacaan: JOKO,
     pertanyaan: 'Sifat Joko dalam cerita di atas adalah ...',
     pilihan: ['pelit', 'penakut', 'pemarah', 'pemaaf'],
@@ -248,7 +248,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 2,
   },
   {
-    gambar: '⏰🧹',
+    gambar: '📖🧠',
     bacaan: ZAHRA,
     pertanyaan: 'Sifat Zahra dalam cerita di atas adalah ...',
     pilihan: ['rajin', 'malas', 'sombong', 'pemarah'],
@@ -262,21 +262,21 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 1,
   },
   {
-    gambar: '🤒📞',
+    gambar: '☎️🔎',
     bacaan: AYU,
     pertanyaan: 'Mengapa Ayu menelepon Bu Endah?',
     pilihan: ['menanyakan PR', 'mengajak Bu Endah bermain', 'meminta izin karena demam', 'mengucapkan selamat ulang tahun'],
     jawaban: 2,
   },
   {
-    gambar: '👧🏫',
+    gambar: '👧🗣️',
     bacaan: AYU,
     pertanyaan: 'Saat memperkenalkan diri, Ayu menyebutkan ...',
     pilihan: ['nama dan kelasnya', 'alamat rumahnya', 'nama ibunya', 'hobinya'],
     jawaban: 0,
   },
   {
-    gambar: '🖍️🙅‍♂️',
+    gambar: '🖍️🧠',
     bacaan: KETUT,
     pertanyaan: 'Sifat Ketut dalam cerita di atas adalah ...',
     pilihan: ['dermawan', 'rajin', 'sabar', 'pelit'],
@@ -295,7 +295,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 1,
   },
   {
-    gambar: '☎️👦',
+    gambar: '☎️🤔',
     bacaan: RIZKI,
     pertanyaan: 'Dalam cerita itu, siapa yang menerima telepon?',
     pilihan: ['Om Beni', 'Pak Hasan', 'Rizki'],
@@ -309,14 +309,14 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 1,
   },
   {
-    gambar: '🌧️☂️',
+    gambar: '🌧️💬',
     pertanyaan: 'Kalimat berikut yang berisi saran adalah ...',
     pilihan: ['Hari ini hujan turun deras.', 'Adik suka bermain hujan.', 'Payungku berwarna biru.', 'Sebaiknya kamu memakai jas hujan.'],
     jawaban: 3,
     pembahasan: 'Kata "sebaiknya" menandakan kalimat saran.',
   },
   {
-    gambar: '📖🤔',
+    gambar: '📚🔎',
     pertanyaan: 'Kalimat berikut yang berisi pendapat adalah ...',
     pilihan: [
       'Menurut saya, membaca buku itu menyenangkan.',
@@ -344,38 +344,38 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 2,
   },
   {
-    gambar: '📞🌅',
+    gambar: '📞🤔',
     pertanyaan: 'Saat menelepon, yang pertama kali kita ucapkan adalah ...',
     pilihan: ['maksud menelepon', 'salam pembuka', 'alamat rumah', 'salam penutup'],
     jawaban: 1,
   },
   {
-    gambar: '📞🙋',
+    gambar: '📞🧩',
     pertanyaan: 'Setelah mengucapkan salam di telepon, kita sebaiknya ...',
     pilihan: ['langsung menutup telepon', 'berteriak memanggil nama', 'diam menunggu', 'memperkenalkan diri'],
     jawaban: 3,
   },
   {
-    gambar: '📞🔊',
+    gambar: '📞👂',
     pertanyaan: 'Suara yang baik saat bertelepon adalah ...',
     pilihan: ['sangat pelan seperti berbisik', 'keras seperti berteriak', 'jelas dan tidak terlalu keras', 'sambil mengunyah makanan'],
     jawaban: 2,
   },
   {
-    gambar: '🥬✅',
+    gambar: '🔁✏️',
     pertanyaan: 'Kata ulang yang penulisannya benar terdapat pada kalimat ...',
     pilihan: ['Anak2 bermain di taman.', 'Ibu membeli sayur-mayur di pasar.', 'Kakak memetik bunga bunga.', 'Adik melihat kupukupu.'],
     jawaban: 1,
   },
   {
-    gambar: '📚🦋',
+    gambar: '🔁🤔',
     pertanyaan: 'Kata ulang berikut yang artinya "banyak benda" adalah ...',
     pilihan: ['kupu-kupu', 'laba-laba', 'kura-kura', 'buku-buku'],
     jawaban: 3,
     pembahasan: 'Kupu-kupu, laba-laba, dan kura-kura adalah nama hewan, bukan berarti banyak. Buku-buku berarti banyak buku.',
   },
   {
-    gambar: '🌈🎨',
+    gambar: '🔁💬',
     pertanyaan: 'Arti kata ulang "warna-warni" adalah ...',
     pilihan: ['bermacam-macam warna', 'satu warna saja', 'tidak berwarna', 'warna yang pudar'],
     jawaban: 0,
@@ -400,7 +400,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Pelangi dipenggal menjadi pe-la-ngi, jadi ada tiga suku kata. Huruf ng dihitung satu bunyi.',
   },
   {
-    gambar: '☀️🔢',
+    gambar: '🔢🧩',
     pertanyaan: 'Kata yang terdiri atas empat suku kata adalah ...',
     pilihan: ['sepeda', 'buku', 'tempat', 'matahari'],
     jawaban: 3,
@@ -428,7 +428,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 1,
   },
   {
-    gambar: '☎️❓',
+    gambar: '🔎❓',
     pertanyaan: 'Benda apa yang kita pakai untuk bertelepon?',
     pilihan: ['telepon', 'radio', 'televisi', 'buku'],
     ikonPilihan: ['📱', '📻', '📺', '📖'],
@@ -453,7 +453,7 @@ export const TAMBAHAN: Soal[] = [
   {
     gambar: '🧺🛒',
     pertanyaan: 'Ibu membeli sayur-mayur. Gambar yang cocok dengan kata "sayur-mayur" adalah ...',
-    pilihan: ['bermacam-macam sayuran', 'bermacam-macam buah', 'bermacam-macam mainan'],
+    pilihan: ['wortel, sawi, dan jagung', 'apel, jeruk, dan pisang', 'boneka, yoyo, dan bola'],
     ikonPilihan: ['🥬🥕🌽', '🍎🍊🍌', '🧸🪀⚽'],
     jawaban: 0,
   },
@@ -525,7 +525,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🏁🥇',
+    gambar: '🏁🤔',
     bacaan: GILANG,
     pertanyaan: 'Gilang menang dalam lomba lari itu.',
     jawaban: false,
@@ -533,14 +533,14 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '👛🏠',
+    gambar: '👛🔎',
     bacaan: MADE,
     pertanyaan: 'Made mengembalikan dompet beserta uangnya kepada Pak Darto.',
     jawaban: true,
   },
   {
     jenis: 'benarSalah',
-    gambar: '🥪👭',
+    gambar: '🥪🤔',
     bacaan: SITI,
     pertanyaan: 'Siti termasuk tokoh yang pelit.',
     jawaban: false,
@@ -548,21 +548,21 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '📝🙋‍♂️',
+    gambar: '📝🔎',
     bacaan: BUTET,
     pertanyaan: 'Butet meminta Ucok mengerjakan tugasnya.',
     jawaban: true,
   },
   {
     jenis: 'benarSalah',
-    gambar: '📞👋',
+    gambar: '📞📝',
     bacaan: DIMAS,
     pertanyaan: 'Dimas menutup percakapan telepon dengan salam.',
     jawaban: true,
   },
   {
     jenis: 'benarSalah',
-    gambar: '👴😊',
+    gambar: '👴🤔',
     bacaan: DIMAS,
     pertanyaan: 'Kakek tidak senang mendengar Dimas akan berkunjung.',
     jawaban: false,
@@ -577,7 +577,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🪴🙅',
+    gambar: '🪴🔎',
     bacaan: YUSUF,
     pertanyaan: 'Yusuf menyalahkan temannya atas pot yang pecah.',
     jawaban: false,
@@ -585,7 +585,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🧃⏳',
+    gambar: '🧃🤔',
     bacaan: KANTIN,
     pertanyaan: 'Kirana menyerobot antrean di kantin.',
     jawaban: false,
@@ -593,14 +593,14 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🤒☎️',
+    gambar: '☎️🧠',
     bacaan: AYU,
     pertanyaan: 'Ayu menyebutkan alasan ia tidak masuk sekolah.',
     jawaban: true,
   },
   {
     jenis: 'benarSalah',
-    gambar: '☎️🤝',
+    gambar: '☎️🔎',
     bacaan: RIZKI,
     pertanyaan: 'Rizki berjanji akan menyampaikan pesan Om Beni kepada Ayah.',
     jawaban: true,
@@ -628,14 +628,14 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🗣️👂',
+    gambar: '🗣️🤔',
     pertanyaan: 'Saat memberi pendapat, kita boleh mengejek pendapat teman yang berbeda.',
     jawaban: false,
     pembahasan: 'Kita menghargai pendapat teman walaupun berbeda dengan pendapat kita.',
   },
   {
     jenis: 'benarSalah',
-    gambar: '💭🙋',
+    gambar: '💬🙋',
     pertanyaan: 'Kata "menurut saya" sering dipakai untuk menyampaikan pendapat.',
     jawaban: true,
   },
@@ -668,7 +668,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🐢➖',
+    gambar: '🐢🤔',
     pertanyaan: 'Kata "kura-kura" ditulis dengan tanda hubung.',
     jawaban: true,
   },
@@ -707,7 +707,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🎭⭐',
+    gambar: '🎭🤔',
     pertanyaan: 'Tokoh utama adalah tokoh yang paling banyak diceritakan dalam cerita.',
     jawaban: true,
   },
@@ -862,7 +862,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '🤒🌡️',
+    gambar: '📞🔎',
     bacaan: AYU,
     pertanyaan: 'Ayu tidak masuk sekolah karena ....',
     jawaban: ['demam', 'sakit demam', 'sakit'],
@@ -1021,7 +1021,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '🐱🧺🥛',
+    gambar: '👧🔢',
     bacaan: WULAN,
     pertanyaan: 'Urutkan kejadian dalam cerita di atas!',
     langkah: [
@@ -1033,7 +1033,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '🏃‍♂️💥🏁',
+    gambar: '🏃‍♂️🔢',
     bacaan: GILANG,
     pertanyaan: 'Urutkan kejadian dalam cerita di atas!',
     langkah: [
@@ -1045,7 +1045,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '👛🪪🏠',
+    gambar: '📖🔢',
     bacaan: MADE,
     pertanyaan: 'Urutkan kejadian dalam cerita di atas!',
     langkah: [
@@ -1056,7 +1056,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '⚽🪴🙇‍♂️',
+    gambar: '⚽🔢',
     bacaan: YUSUF,
     pertanyaan: 'Urutkan kejadian dalam cerita di atas!',
     langkah: [
@@ -1068,7 +1068,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '☎️🔔',
+    gambar: '☎️🔢',
     bacaan: RIZKI,
     pertanyaan: 'Urutkan kejadian dalam cerita di atas!',
     langkah: [
@@ -1110,7 +1110,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '⏰🛏️🧹',
+    gambar: '📝🔢',
     bacaan: ZAHRA,
     pertanyaan: 'Urutkan kegiatan Zahra dalam cerita di atas!',
     langkah: [
@@ -1122,7 +1122,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '🐜🍃🕊️',
+    gambar: '🐜🔢',
     bacaan: SEMUT,
     pertanyaan: 'Urutkan kejadian dalam cerita di atas!',
     langkah: [
@@ -1144,7 +1144,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '🍱😢🥪',
+    gambar: '🏫🔢',
     bacaan: SITI,
     pertanyaan: 'Urutkan kejadian dalam cerita di atas!',
     langkah: [
@@ -1181,7 +1181,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'pasangkan',
-    gambar: '😤🔗😊',
+    gambar: '🤔🔗',
     pertanyaan: 'Pasangkan perbuatan dengan sifat yang ditunjukkannya!',
     pasangan: [
       ['Membanggakan diri sendiri', 'sombong'],
@@ -1203,7 +1203,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'pasangkan',
-    gambar: '🌈🥬🔗',
+    gambar: '🔁💬',
     pertanyaan: 'Pasangkan kata ulang dengan artinya!',
     pasangan: [
       ['sayur-mayur', 'bermacam-macam sayuran'],
@@ -1322,7 +1322,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'pasangkan',
-    gambar: '☎️👨‍👦',
+    gambar: '☎️🔗',
     bacaan: RIZKI,
     pertanyaan: 'Pasangkan tokoh dengan perannya dalam cerita!',
     pasangan: [
@@ -1335,7 +1335,7 @@ export const TAMBAHAN: Soal[] = [
   // ───────── Ketuk kata yang salah ─────────
   {
     jenis: 'ketuk',
-    gambar: '👦👧🏫',
+    gambar: '🏫🔎',
     pertanyaan: 'Ketuk kata ulang yang penulisannya SALAH!',
     kalimat: 'Anak2 berbaris di halaman sekolah.',
     salah: 0,
@@ -1344,7 +1344,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🥬🍲',
+    gambar: '🍲🔎',
     pertanyaan: 'Ketuk kata ulang yang penulisannya SALAH!',
     kalimat: 'Ibu memasak sayurmayur untuk makan siang.',
     salah: 2,
@@ -1352,7 +1352,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🦋🌼',
+    gambar: '🌼📸',
     pertanyaan: 'Ketuk kata ulang yang penulisannya SALAH!',
     kalimat: 'Kakak memotret kupukupu di kebun.',
     salah: 2,
@@ -1360,7 +1360,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🕷️🕸️',
+    gambar: '🛏️🔎',
     pertanyaan: 'Ketuk kata ulang yang penulisannya SALAH!',
     kalimat: 'Ada laba2 di sudut kamar.',
     salah: 1,
@@ -1368,7 +1368,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '👫🏠',
+    gambar: '🏠🔎',
     pertanyaan: 'Ketuk kata ulang yang penulisannya SALAH!',
     kalimat: 'Nyoman mengajak teman2 bermain di rumahnya.',
     salah: 2,
@@ -1376,7 +1376,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🌳🌳',
+    gambar: '🏞️👀',
     pertanyaan: 'Ketuk kata ulang yang penulisannya SALAH!',
     kalimat: 'Pohon2 di taman itu sangat rindang.',
     salah: 0,
@@ -1384,7 +1384,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🐢🐌',
+    gambar: '👧👀',
     pertanyaan: 'Ketuk kata ulang yang penulisannya SALAH!',
     kalimat: 'Adik melihat kura2 berjalan pelan.',
     salah: 2,
@@ -1392,7 +1392,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🚸⚠️',
+    gambar: '🚸🔎',
     pertanyaan: 'Ketuk kata ulang yang penulisannya SALAH!',
     kalimat: 'Kita harus berhati2 saat menyeberang jalan.',
     salah: 2,
@@ -1400,7 +1400,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🌷🌈',
+    gambar: '🌷🧐',
     pertanyaan: 'Ketuk kata ulang yang penulisannya SALAH!',
     kalimat: 'Bunga di taman itu warnawarni sekali.',
     salah: 4,
@@ -1408,7 +1408,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '👩👨🧹',
+    gambar: '🧹🔎',
     pertanyaan: 'Ketuk kata ulang yang penulisannya SALAH!',
     kalimat: 'Ibu-ibu dan bapak2 bekerja bakti.',
     salah: 2,
@@ -1416,7 +1416,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🐬🌊',
+    gambar: '🏖️👀',
     pertanyaan: 'Ketuk kata ulang yang penulisannya SALAH!',
     kalimat: 'Kami melihat lumbalumba di pantai.',
     salah: 2,

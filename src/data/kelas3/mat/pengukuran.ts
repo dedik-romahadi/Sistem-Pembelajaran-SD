@@ -18,13 +18,13 @@ export const MODUL_INI: Modul = {
   ],
   kuis: [
     {
-      gambar: '📏📓',
+      gambar: '📓🤔',
       pertanyaan: 'Alat yang paling tepat untuk mengukur panjang buku tulis adalah ....',
       pilihan: ['penggaris', 'timbangan', 'termometer', 'jam dinding'],
       jawaban: 0,
     },
     {
-      gambar: '🧵👗',
+      gambar: '👗🤔',
       pertanyaan: 'Bu Aisyah seorang penjahit. Ia ingin mengukur lingkar pinggang pembelinya. Alat yang tepat adalah ....',
       pilihan: ['penggaris kayu', 'meteran pita', 'jangka sorong', 'timbangan kue'],
       jawaban: 1,
@@ -148,7 +148,7 @@ export const MODUL_INI: Modul = {
       pembahasan: '6 kuintal = 600 kg. Jadi 600 : 50 = 12 peti.',
     },
     {
-      gambar: '⚽📏',
+      gambar: '⚽🤔',
       pertanyaan: 'Kak Bima ingin mengukur panjang lapangan sepak bola di sekolahnya. Alat yang paling tepat adalah ....',
       pilihan: ['jangka sorong', 'penggaris', 'timbangan barang', 'meteran gulung'],
       jawaban: 3,
@@ -246,7 +246,7 @@ export const MODUL_INI: Modul = {
       pembahasan: '2 gros = 2 × 144 = 288 buah. Sisanya 288 − 100 = 188 buah.',
     },
     {
-      gambar: '👶⚖️',
+      gambar: '👶❓',
       pertanyaan: 'Bidan di posyandu ingin mengetahui berat badan seorang bayi. Alat yang tepat adalah ....',
       pilihan: ['meteran pita', 'timbangan bayi', 'penggaris', 'jangka sorong'],
       jawaban: 1,
@@ -309,7 +309,7 @@ export const MODUL_INI: Modul = {
       pembahasan: '3 ons = 300 g, 4 hg = 400 g, 35 dag = 350 g. Yang teringan 250 g.',
     },
     {
-      gambar: '🟰',
+      gambar: '🤔',
       pertanyaan: 'Tanda yang tepat untuk mengisi 5 m .... 500 cm adalah ....',
       pilihan: ['= (sama dengan)', '> (lebih dari)', '< (kurang dari)'],
       jawaban: 0,
@@ -653,7 +653,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '⚖️',
+      gambar: '🤔',
       pertanyaan: 'Kilogram adalah satuan panjang.',
       jawaban: false,
       pembahasan: 'Kilogram adalah satuan berat.',
@@ -1009,7 +1009,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '🥚',
+      gambar: '🔢',
       pertanyaan: 'Dua belas buah barang disebut satu ....',
       jawaban: ['lusin'],
       petunjuk: 'Ketik satu kata',
@@ -1257,7 +1257,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'urutkan',
-      gambar: '🐜🐘',
+      gambar: '⚖️🤔',
       pertanyaan: 'Urutkan hewan dari yang teringan!',
       langkah: ['Semut', 'Ayam', 'Kambing', 'Gajah'],
     },
@@ -1289,7 +1289,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'urutkan',
-      gambar: '🍚🚆',
+      gambar: '📏🤔',
       pertanyaan: 'Urutkan benda dari yang terpendek!',
       langkah: ['Sebutir beras', 'Pensil', 'Pintu kelas', 'Kereta api'],
     },
@@ -1301,7 +1301,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '📏⚖️',
+      gambar: '🔎🔗',
       pertanyaan: 'Pasangkan alat ukur dengan kegunaannya!',
       pasangan: [['Penggaris', 'Panjang buku'], ['Meteran pita', 'Lingkar pinggang'], ['Timbangan badan', 'Berat badan'], ['Jangka sorong', 'Tebal koin']],
     },
@@ -1337,7 +1337,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🛣️🐜',
+      gambar: '📏🔗',
       pertanyaan: 'Pasangkan benda dengan satuan panjang yang paling tepat!',
       pasangan: [['Jarak antarkota', 'km'], ['Panjang lapangan bola', 'm'], ['Lebar buku tulis', 'cm'], ['Panjang seekor semut', 'mm']],
     },
@@ -1355,7 +1355,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🐈🐘',
+      gambar: '⚖️🔗',
       pertanyaan: 'Pasangkan benda dengan perkiraan beratnya!',
       pasangan: [['Seekor kucing', '4 kg'], ['Sebutir telur', '60 g'], ['Seekor gajah', '4 ton'], ['Seekor sapi', '5 kuintal']],
     },

@@ -27,7 +27,7 @@ const PESAN_YUSUF = 'Bu Ani berpesan kepada Yusuf, "Tolong bawa pulang buku rapo
 export const TAMBAHAN: Soal[] = [
   // ───────────── Pilihan ganda (50) ─────────────
   {
-    gambar: '👩‍🏫📩',
+    gambar: '📩🤔',
     bacaan: PESAN_RAKA,
     pertanyaan: 'Siapa yang memberi pesan dalam bacaan itu?',
     pilihan: ['Bu Guru', 'Raka', 'Ibu Raka', 'Kepala sekolah'],
@@ -35,7 +35,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Bu Guru yang berbicara dan menitipkan pesan kepada Raka.',
   },
   {
-    gambar: '👦➡️👩',
+    gambar: '👦📩',
     bacaan: PESAN_RAKA,
     pertanyaan: 'Pesan itu harus Raka sampaikan kepada ....',
     pilihan: ['Bu Guru', 'ibunya', 'teman sekelasnya', 'kepala sekolah'],
@@ -43,7 +43,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Bu Guru berkata, "Tolong sampaikan kepada ibumu." Jadi, pesan itu untuk ibu Raka.',
   },
   {
-    gambar: '📅🕘',
+    gambar: '📩💬',
     bacaan: PESAN_RAKA,
     pertanyaan: 'Isi pesan Bu Guru adalah ....',
     pilihan: [
@@ -62,20 +62,20 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Pesan dikerjakan sesuai isinya: menyiram cabai setiap sore.',
   },
   {
-    gambar: '🗣️✅',
+    gambar: '🗣️📩',
     pertanyaan: 'Saat menyampaikan pesan, kita harus ....',
     pilihan: ['menyampaikannya dengan lengkap dan jelas', 'mengubah isinya sesuka hati', 'menyampaikan sebagian saja', 'menundanya sampai lupa'],
     jawaban: 0,
   },
   {
-    gambar: '📝🧠',
+    gambar: '🧠❓',
     pertanyaan: 'Agar tidak lupa isi pesan yang panjang, sebaiknya kita ....',
     pilihan: ['langsung pergi bermain', 'mencatat pesan itu', 'membuang kertas pesannya', 'mendengarkan sambil berlari'],
     jawaban: 1,
     pembahasan: 'Pesan yang dicatat tidak mudah terlupa sehingga bisa disampaikan dengan tepat.',
   },
   {
-    gambar: '👂👨‍👩‍👦',
+    gambar: '👨‍👩‍👦💬',
     pertanyaan: 'Ketika orang tua sedang menasihati, sikap kita sebaiknya ....',
     pilihan: ['bermain gawai', 'memotong pembicaraan', 'mendengarkan dengan baik', 'pergi ke luar rumah'],
     jawaban: 2,
@@ -93,20 +93,20 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Menjawab panggilan orang tua dengan lembut dan siap membantu adalah sikap berbakti.',
   },
   {
-    gambar: '🏍️🧽',
+    gambar: '🏠👨‍👩‍👧',
     pertanyaan: 'Berikut ini yang termasuk perbuatan berbakti kepada orang tua adalah ....',
     pilihan: ['membantu Ayah mencuci motor', 'membentak Ibu saat disuruh', 'pergi bermain tanpa pamit', 'berpura-pura tidur saat dipanggil'],
     jawaban: 0,
   },
   {
-    gambar: '🎒🤝',
+    gambar: '🎒🏫',
     gerak: 'geser',
     pertanyaan: 'Sebelum berangkat ke sekolah, anak yang berbakti akan ....',
     pilihan: ['langsung pergi tanpa pamit', 'berpamitan dan mencium tangan orang tua', 'meminta uang jajan berlebihan', 'membanting pintu rumah'],
     jawaban: 1,
   },
   {
-    gambar: '🤲💞',
+    gambar: '🤲👨‍👩‍👧',
     pertanyaan: 'Doa yang baik untuk orang tua adalah memohon agar Allah ....',
     pilihan: [
       'memberi kita mainan baru',
@@ -118,19 +118,19 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Kita memohon agar Allah mengasihi orang tua sebagaimana mereka merawat kita sejak kecil.',
   },
   {
-    gambar: '👨‍💼🥤',
+    gambar: '👨‍💼😓',
     pertanyaan: 'Ayah pulang kerja dalam keadaan lelah. Hal yang sebaiknya dilakukan Nisa adalah ....',
     pilihan: ['meminta diantar ke taman', 'menyalakan musik keras-keras', 'mengajak Ayah bermain bola', 'membawakan Ayah segelas air minum'],
     jawaban: 3,
   },
   {
-    gambar: '🐑👵',
+    gambar: '📖🤔',
     pertanyaan: 'Uwais Al-Qarni sangat ingin bertemu Nabi, tetapi ia tetap menaati pesan ibunya. Sifat Uwais yang patut kita contoh adalah ....',
     pilihan: ['berbakti kepada ibu', 'suka bepergian jauh', 'pandai berdagang', 'senang berlomba'],
     jawaban: 0,
   },
   {
-    gambar: '😴⏰',
+    gambar: '😴🌙',
     gerak: 'goyang',
     pertanyaan: 'Ibu menasihati Bagas agar tidur lebih awal. Bagas menaati nasihat itu. Akibatnya, ....',
     pilihan: ['Bagas terlambat ke sekolah', 'Bagas bangun pagi dengan segar', 'Bagas mengantuk di kelas', 'Bagas lupa sarapan'],
@@ -138,13 +138,13 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Nasihat orang tua membawa kebaikan. Tidur cukup membuat badan segar.',
   },
   {
-    gambar: '🔢🏁',
+    gambar: '🔢📝',
     pertanyaan: 'Kata yang biasa dipakai untuk menunjukkan langkah paling akhir adalah ....',
     pilihan: ['pertama', 'kemudian', 'terakhir', 'mula-mula'],
     jawaban: 2,
   },
   {
-    gambar: '🍵🥄',
+    gambar: '🍵❓',
     pertanyaan: 'Sebelum menjelaskan langkah membuat teh manis, kita sebaiknya menyebutkan ....',
     pilihan: ['nama teman kita', 'harga gelasnya', 'warna dinding dapur', 'bahan dan alat yang diperlukan'],
     jawaban: 3,
@@ -157,7 +157,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 0,
   },
   {
-    gambar: '🍞📋',
+    gambar: '📋🔎',
     bacaan: RESEP_ROTI,
     pertanyaan: 'Bahan yang diperlukan untuk membuat roti selai adalah ....',
     pilihan: ['gula dan teh', 'roti tawar dan selai stroberi', 'nasi dan telur', 'susu dan kopi'],
@@ -175,7 +175,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 2,
   },
   {
-    gambar: '✋👨',
+    gambar: '📜🔎',
     bacaan: PUISI_TANGAN,
     pertanyaan: 'Judul puisi itu adalah ....',
     pilihan: ['Ayah Bekerja', 'Peluh Ayah', 'Setiap Hari', 'Tangan Ayah'],
@@ -191,7 +191,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Sekali, hari, henti, dan kasihi sama-sama berakhir dengan bunyi i.',
   },
   {
-    gambar: '👨‍🔧💦',
+    gambar: '📜🤔',
     bacaan: PUISI_TANGAN,
     pertanyaan: 'Puisi itu menceritakan tentang ....',
     pilihan: ['Ayah yang sedang bermain', 'Ayah yang bekerja keras untuk anaknya', 'Ayah yang sedang tidur', 'Ayah yang pergi berlibur'],
@@ -213,7 +213,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 3,
   },
   {
-    gambar: '💗👩',
+    gambar: '📜👩',
     gerak: 'denyut',
     bacaan: PUISI_DOA,
     pertanyaan: 'Perasaan penulis puisi itu kepada ibunya adalah ....',
@@ -229,20 +229,20 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: '"Segar" berakhir dengan bunyi -ar, sama dengan "pasar".',
   },
   {
-    gambar: '🌧️🍵',
+    gambar: '📜🔢',
     bacaan: 'Hujan turun rintik-rintik\nAyah pulang basah sedikit\nIbu menyiapkan teh hangat\nkami berkumpul sangat dekat',
     pertanyaan: 'Baris ketiga puisi itu adalah ....',
     pilihan: ['Hujan turun rintik-rintik', 'Ayah pulang basah sedikit', 'Ibu menyiapkan teh hangat', 'kami berkumpul sangat dekat'],
     jawaban: 2,
   },
   {
-    gambar: '✍️🌸',
+    gambar: '✍️👨',
     pertanyaan: 'Puisi untuk Ayah sebaiknya ditulis dengan bahasa yang ....',
     pilihan: ['kasar', 'penuh kemarahan', 'asal-asalan', 'indah'],
     jawaban: 3,
   },
   {
-    gambar: '📰🏡',
+    gambar: '✏️🔎',
     pertanyaan: 'Kalimat yang penulisan "di"-nya benar adalah ....',
     pilihan: ['Ayah membaca koran di teras.', 'Ibu memasak didapur.', 'Adik bermain dikamar.', 'Kakak belajar diruang tamu.'],
     jawaban: 0,
@@ -256,7 +256,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: '"Dimakan" adalah kata kerja berawalan di-, jadi ditulis serangkai. Yang lain menunjukkan tempat.',
   },
   {
-    gambar: '📅🙂',
+    gambar: '✏️🤔',
     pertanyaan: 'Kalimat yang memakai "pada" dengan tepat adalah ....',
     pilihan: ['Ibu memasak pada dapur.', 'Adik bermain pada halaman.', 'Kami libur pada hari Minggu.', 'Buku itu ada pada meja.'],
     jawaban: 2,
@@ -269,7 +269,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 3,
   },
   {
-    gambar: '📍📚',
+    gambar: '🔎❓',
     pertanyaan: 'Manakah yang menunjukkan tempat?',
     pilihan: ['di perpustakaan', 'pada pukul tujuh', 'pada malam hari', 'pada bulan Juli'],
     jawaban: 0,
@@ -292,28 +292,28 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 2,
   },
   {
-    gambar: '🐈🪑',
+    gambar: '🔎✏️',
     pertanyaan: 'Kalimat yang penulisannya SALAH adalah ....',
     pilihan: ['Bola itu ditendang Rudi.', 'Kakak belajar di kamar.', 'Surat itu dibaca Ayah.', 'Kucing tidur dibawah meja.'],
     jawaban: 3,
     pembahasan: '"Di bawah" menunjukkan tempat, jadi harus ditulis terpisah.',
   },
   {
-    gambar: '🐢🐥',
+    gambar: '📖🌊',
     bacaan: FABEL_KURA,
     pertanyaan: 'Tokoh yang menolong dalam fabel itu adalah ....',
     pilihan: ['Kura-kura', 'Anak Ayam', 'Induk Ayam', 'Ikan'],
     jawaban: 0,
   },
   {
-    gambar: '🐢💚',
+    gambar: '🐢🤔',
     bacaan: FABEL_KURA,
     pertanyaan: 'Watak Kura-kura dalam fabel itu adalah ....',
     pilihan: ['sombong', 'suka menolong', 'pemalas', 'licik'],
     jawaban: 1,
   },
   {
-    gambar: '🐥🙏',
+    gambar: '🐥💬',
     bacaan: FABEL_KURA,
     pertanyaan: 'Ucapan "Terima kasih, Kura-kura" menunjukkan bahwa Anak Ayam ....',
     pilihan: ['pemarah', 'penakut', 'tahu berterima kasih', 'suka berbohong'],
@@ -327,7 +327,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 3,
   },
   {
-    gambar: '🐘🤝🐒',
+    gambar: '🐘📖🐒',
     bacaan: FABEL_MONYET,
     pertanyaan: 'Pesan moral fabel itu adalah ....',
     pilihan: [
@@ -340,7 +340,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Gajah tetap menolong walaupun diejek. Monyet akhirnya menyesal dan meminta maaf.',
   },
   {
-    gambar: '📖🦊',
+    gambar: '📖❓',
     pertanyaan: 'Ciri fabel adalah ....',
     pilihan: [
       'tokohnya selalu raja dan ratu',
@@ -358,7 +358,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 2,
   },
   {
-    gambar: '🐦💗',
+    gambar: '🐦📖',
     bacaan: FABEL_PIPIT,
     pertanyaan: 'Pelajaran yang dapat kita ambil dari fabel itu adalah ....',
     pilihan: [
@@ -370,14 +370,14 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 3,
   },
   {
-    gambar: '🪺🐦',
+    gambar: '🐦🔎',
     bacaan: FABEL_PIPIT,
     pertanyaan: 'Di mana Ibu Pipit berada saat sakit?',
     pilihan: ['di sarang', 'di sungai', 'di sawah', 'di kebun'],
     jawaban: 0,
   },
   {
-    gambar: '📞🍈',
+    gambar: '📞❓',
     bacaan: PESAN_PAMAN,
     pertanyaan: 'Apa yang akan dibawa Paman besok?',
     pilihan: ['rambutan', 'durian', 'mangga', 'salak'],
@@ -397,13 +397,13 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Pesan yang tepat menyebutkan siapa pemberinya dan isinya dengan lengkap.',
   },
   {
-    gambar: '📩⏳',
+    gambar: '📩🏠',
     pertanyaan: 'Kakak mendapat pesan dari Bu RT untuk Ibu. Ibu sedang tidak di rumah. Sebaiknya Kakak ....',
     pilihan: ['membuang pesan itu', 'melupakan pesan itu', 'menceritakannya kepada tetangga', 'menyampaikannya saat Ibu pulang'],
     jawaban: 3,
   },
   {
-    gambar: '🍛😊',
+    gambar: '🍛💬',
     pertanyaan: 'Yang termasuk ucapan sopan kepada orang tua adalah ....',
     pilihan: ['"Terima kasih, Bu, makanannya enak."', '"Masakannya kok begini, sih?"', '"Aku tidak mau makan ini!"', '"Cepat ambilkan aku minum!"'],
     jawaban: 0,
@@ -522,7 +522,7 @@ export const TAMBAHAN: Soal[] = [
   // ───────────── Benar atau salah (30) ─────────────
   {
     jenis: 'benarSalah',
-    gambar: '🤲👨‍👩‍👧',
+    gambar: '🤲🔎',
     pertanyaan: 'Mendoakan orang tua termasuk perbuatan berbakti.',
     jawaban: true,
   },
@@ -541,14 +541,14 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '😠🚫',
+    gambar: '😠💬',
     pertanyaan: 'Berkata "ah" atau membentak orang tua termasuk sikap sopan.',
     jawaban: false,
     pembahasan: 'Al-Qur’an melarang kita berkata "ah" dan membentak orang tua. Berbicaralah dengan lembut.',
   },
   {
     jenis: 'benarSalah',
-    gambar: '🏠📍',
+    gambar: '🏠✏️',
     pertanyaan: 'Kata "di" pada "di rumah" ditulis terpisah karena menunjukkan tempat.',
     jawaban: true,
   },
@@ -574,7 +574,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🦊💬',
+    gambar: '🦊❓',
     pertanyaan: 'Dalam fabel, hewan dapat berbicara dan berpikir seperti manusia.',
     jawaban: true,
   },
@@ -587,7 +587,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '📜⬆️',
+    gambar: '📜🔎',
     pertanyaan: 'Judul puisi biasanya ditulis di bagian paling atas.',
     jawaban: true,
   },
@@ -600,7 +600,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🏁📋',
+    gambar: '🔢📋',
     pertanyaan: 'Kata "terakhir" dapat dipakai untuk menunjukkan langkah paling akhir.',
     jawaban: true,
   },
@@ -613,7 +613,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🎵👨‍👩‍👧',
+    gambar: '🎵📝',
     bacaan: 'Ayah dan bunda\ntempatku bertanya\nkasih mereka\ntak ada habisnya',
     pertanyaan: 'Semua baris puisi itu berakhir dengan bunyi "a".',
     jawaban: true,
@@ -627,7 +627,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '📚👍',
+    gambar: '📚🧠',
     pertanyaan: 'Menaati nasihat orang tua agar rajin belajar termasuk berbakti.',
     jawaban: true,
   },
@@ -648,7 +648,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '👩📩',
+    gambar: '📩❓',
     bacaan: PESAN_HANA,
     pertanyaan: 'Dalam bacaan itu, yang memberi pesan adalah Hana.',
     jawaban: false,
@@ -670,7 +670,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🐰🙇',
+    gambar: '🐰🤔',
     bacaan: FABEL_SIPUT,
     pertanyaan: 'Kelinci akhirnya menyadari kesalahannya.',
     jawaban: true,
@@ -703,7 +703,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🌈📜',
+    gambar: '📜🔎',
     bacaan: 'Pelangi\n\nWarna-warni di langit biru\nmerah, kuning, hijau, dan ungu',
     pertanyaan: 'Judul puisi itu adalah "Langit Biru".',
     jawaban: false,
@@ -772,7 +772,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '🚲🏷️',
+    gambar: '📜🏷️',
     bacaan: PUISI_SEPEDA,
     pertanyaan: 'Judul puisi itu adalah ....',
     jawaban: ['Sepeda Baru'],
@@ -816,7 +816,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '👦➡️👨',
+    gambar: '👦📘',
     bacaan: PESAN_YUSUF,
     pertanyaan: 'Buku itu harus diberikan Yusuf kepada ....',
     jawaban: ['ayahnya', 'ayah', 'ayah Yusuf', 'ayahmu'],
@@ -831,7 +831,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '1️⃣🔚',
+    gambar: '1️⃣📋',
     pertanyaan: 'Langkah pertama diawali kata "pertama", sedangkan langkah penutup diawali kata ....',
     jawaban: ['terakhir', 'akhirnya'],
     petunjuk: 'Ketik satu kata',
@@ -852,7 +852,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '🐑👵',
+    gambar: '🐑📖',
     pertanyaan: 'Uwais Al-Qarni terkenal karena baktinya kepada ....',
     jawaban: ['ibunya', 'ibu'],
     petunjuk: 'Ketik satu kata',
@@ -1052,7 +1052,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '🏠👋',
+    gambar: '🏠🎒',
     pertanyaan: 'Urutkan kegiatan Rudi saat pulang sekolah!',
     langkah: ['Ucapkan salam saat masuk rumah.', 'Cium tangan Ibu.', 'Ganti seragam sekolah.', 'Gantung seragam di lemari.'],
   },
@@ -1097,7 +1097,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '🐦🪺',
+    gambar: '🐦🔢',
     pertanyaan: 'Urutkan peristiwa dalam fabel Anak Pipit!',
     langkah: [
       'Ibu Pipit sakit di sarang.',
@@ -1216,7 +1216,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'pasangkan',
-    gambar: '🧹🧽',
+    gambar: '🏠🤝',
     pertanyaan: 'Pasangkan alat dengan kegiatan membantu orang tua!',
     pasangan: [
       ['Sapu', 'Membersihkan lantai'],
@@ -1270,7 +1270,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'pasangkan',
-    gambar: '🪑👨',
+    gambar: '✏️🔗',
     pertanyaan: 'Pasangkan jenisnya dengan contoh kalimat!',
     pasangan: [
       ['Kata depan untuk tempat', 'Ayah duduk di kursi.'],
@@ -1282,7 +1282,7 @@ export const TAMBAHAN: Soal[] = [
   // ───────────── Temukan kesalahan (20) ─────────────
   {
     jenis: 'ketuk',
-    gambar: '👕🏡',
+    gambar: '👕✏️',
     pertanyaan: 'Ketuk kata yang penulisan "di"-nya SALAH!',
     kalimat: 'Ibu menjemur pakaian dihalaman belakang.',
     salah: 3,
@@ -1299,7 +1299,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🕌👨',
+    gambar: '👨✏️',
     pertanyaan: 'Ketuk kata yang penulisan "di"-nya SALAH!',
     kalimat: 'Kami salat Jumat dimasjid dekat rumah.',
     salah: 3,
@@ -1325,7 +1325,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '👨🏠',
+    gambar: '👨✏️',
     pertanyaan: 'Ketuk kata yang penulisan "di"-nya SALAH!',
     kalimat: 'Paman datang pada hari Minggu dan menginap dirumah kami.',
     salah: 7,
@@ -1333,7 +1333,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🐑🗺️',
+    gambar: '🐑🔎',
     pertanyaan: 'Ketuk kata yang seharusnya diawali huruf kapital!',
     kalimat: 'Uwais tinggal di negeri yaman bersama ibunya.',
     salah: 4,
@@ -1360,7 +1360,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '📖🌳',
+    gambar: '📖🔎',
     pertanyaan: 'Ketuk kata yang membuat pernyataan ini SALAH!',
     kalimat: 'Fabel adalah cerita yang tokohnya tumbuhan dan bersikap seperti manusia.',
     salah: 5,
@@ -1428,7 +1428,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🤲👨‍👩‍👧',
+    gambar: '🤲✏️',
     pertanyaan: 'Ketuk kata yang penulisannya SALAH (seharusnya dipisah)!',
     kalimat: 'Aku berdoa agar orangtua selalu sehat.',
     salah: 3,
@@ -1446,7 +1446,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🏞️👴',
+    gambar: '👴✏️',
     pertanyaan: 'Ketuk kata yang penulisan "di"-nya SALAH!',
     kalimat: 'Kami berlibur ke rumah Kakek pada bulan Desember dan bermain disungai.',
     salah: 10,

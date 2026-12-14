@@ -43,7 +43,7 @@ export const MODUL_INI: Modul = {
         jawaban: 3,
       },
       {
-        gambar: "🔟🏁",
+        gambar: "✍️🔢",
         pertanyaan: "Bilangan sepuluh ribu ditulis ....",
         pilihan: ["10.000", "1.000", "100.000", "10.100"],
         jawaban: 0,
@@ -162,7 +162,7 @@ export const MODUL_INI: Modul = {
         jawaban: 1,
       },
       {
-        gambar: "💯🔟",
+        gambar: "💯❓",
         pertanyaan: "Ada berapa ratusan dalam bilangan 3.000?",
         pilihan: ["300", "3", "30", "3.000"],
         jawaban: 2,
@@ -285,7 +285,7 @@ export const MODUL_INI: Modul = {
         jawaban: 3,
       },
       {
-        gambar: "🔁📉",
+        gambar: "🔎🔁",
         pertanyaan: "Aturan pola bilangan 9.900, 9.800, 9.700, 9.600 adalah ....",
         pilihan: ["dikurangi 100", "dikurangi 10", "ditambah 100", "dikurangi 1.000"],
         jawaban: 0,
@@ -550,7 +550,7 @@ export const MODUL_INI: Modul = {
       },
       {
         jenis: "benarSalah",
-        gambar: "📖❓",
+        gambar: "📖✏️",
         pertanyaan: "Bilangan 2.060 dibaca \"dua ribu enam ratus\".",
         jawaban: false,
         pembahasan: "2.060 dibaca \"dua ribu enam puluh\". Angka 6 ada di tempat puluhan.",
@@ -584,7 +584,7 @@ export const MODUL_INI: Modul = {
       },
       {
         jenis: "benarSalah",
-        gambar: "⚖️📈",
+        gambar: "⚖️🔢",
         pertanyaan: "Bilangan 5.430 lebih besar daripada 5.403.",
         jawaban: true,
         pembahasan: "Ribuan dan ratusan sama. Puluhan: 3 > 0.",
@@ -604,7 +604,7 @@ export const MODUL_INI: Modul = {
       },
       {
         jenis: "benarSalah",
-        gambar: "🏆❓",
+        gambar: "🏆🔢",
         pertanyaan: "Bilangan terbesar di antara 2.741, 2.714, dan 2.471 adalah 2.714.",
         jawaban: false,
         pembahasan: "Yang terbesar adalah 2.741 karena puluhannya 4, lebih besar daripada 1.",
@@ -617,7 +617,7 @@ export const MODUL_INI: Modul = {
       },
       {
         jenis: "benarSalah",
-        gambar: "🔽❓",
+        gambar: "🔽🔢",
         pertanyaan: "Urutan 9.870, 9.807, 9.878 sudah benar dari yang terbesar.",
         jawaban: false,
         pembahasan: "9.878 lebih besar daripada 9.870. Urutan yang benar: 9.878, 9.870, 9.807.",
@@ -644,21 +644,21 @@ export const MODUL_INI: Modul = {
       },
       {
         jenis: "benarSalah",
-        gambar: "🗣️❓",
+        gambar: "🗣️🔢",
         pertanyaan: "Bilangan 1.100 dibaca \"seribu sepuluh\".",
         jawaban: false,
         pembahasan: "1.100 dibaca \"seribu seratus\".",
       },
       {
         jenis: "benarSalah",
-        gambar: "📖🎉",
+        gambar: "📖👥",
         pertanyaan: "Pak Hamid, panitia pameran buku, sudah mencatat 9.999 pengunjung. Jika datang 1 orang lagi, banyak pengunjungnya menjadi sepuluh ribu orang.",
         jawaban: true,
         pembahasan: "9.999 + 1 = 10.000, dibaca sepuluh ribu.",
       },
       {
         jenis: "benarSalah",
-        gambar: "0️⃣❓",
+        gambar: "0️⃣🔎",
         pertanyaan: "Pada bilangan 4.506, angka 0 menempati tempat satuan.",
         jawaban: false,
         pembahasan: "Angka 0 pada 4.506 menempati tempat puluhan. Tempat satuan diisi angka 6.",
@@ -672,7 +672,7 @@ export const MODUL_INI: Modul = {
       },
       {
         jenis: "benarSalah",
-        gambar: "🧱❓",
+        gambar: "🧱🔢",
         pertanyaan: "Bilangan yang terdiri atas 3 ribuan dan 4 puluhan ditulis 3.400.",
         jawaban: false,
         pembahasan: "3 ribuan dan 4 puluhan = 3.000 + 40 = 3.040.",
@@ -698,7 +698,7 @@ export const MODUL_INI: Modul = {
       },
       {
         jenis: "benarSalah",
-        gambar: "🟰❓",
+        gambar: "🤔⚖️",
         pertanyaan: "Bilangan 5.050 dan 5.500 sama besar.",
         jawaban: false,
         pembahasan: "5.050 < 5.500 karena ratusannya 0 < 5.",
@@ -711,7 +711,7 @@ export const MODUL_INI: Modul = {
       },
       {
         jenis: "benarSalah",
-        gambar: "🏃‍♂️❓",
+        gambar: "🏃‍♂️📏",
         pertanyaan: "Ali berlari sejauh 2.400 meter, sedangkan Umar 2.040 meter. Jadi, Umar berlari lebih jauh.",
         jawaban: false,
         pembahasan: "2.400 > 2.040, jadi Ali yang berlari lebih jauh.",
@@ -724,20 +724,20 @@ export const MODUL_INI: Modul = {
       },
       {
         jenis: "benarSalah",
-        gambar: "💡❓",
+        gambar: "💎2️⃣",
         pertanyaan: "Nilai angka 2 pada bilangan 6.312 adalah 20.",
         jawaban: false,
         pembahasan: "Angka 2 pada 6.312 berada di tempat satuan, jadi nilainya 2.",
       },
       {
         jenis: "benarSalah",
-        gambar: "📉",
+        gambar: "🧩🔢",
         pertanyaan: "Pola 6.000, 5.000, 4.000, 3.000 adalah pola berkurang 1.000.",
         jawaban: true,
       },
       {
         jenis: "benarSalah",
-        gambar: "🃏❓",
+        gambar: "🃏🔝",
         pertanyaan: "Bilangan terbesar yang dapat disusun dari kartu angka 4, 1, 6, dan 9 adalah 9.614.",
         jawaban: false,
         pembahasan: "Susun dari angka terbesar ke terkecil: 9, 6, 4, 1. Hasilnya 9.641.",
@@ -946,7 +946,7 @@ export const MODUL_INI: Modul = {
       },
       {
         jenis: "isian",
-        gambar: "⚖️➡️",
+        gambar: "⚖️🔢",
         pertanyaan: "Isi dengan tanda >, <, atau =. 4.320 .... 4.302",
         jawaban: [">"],
         petunjuk: "Ketik tanda >, <, atau =",
@@ -954,7 +954,7 @@ export const MODUL_INI: Modul = {
       },
       {
         jenis: "isian",
-        gambar: "⚖️⬅️",
+        gambar: "⚖️🤔",
         pertanyaan: "Isi dengan tanda >, <, atau =. 2.199 .... 2.910",
         jawaban: ["<"],
         petunjuk: "Ketik tanda >, <, atau =",
@@ -962,7 +962,7 @@ export const MODUL_INI: Modul = {
       },
       {
         jenis: "isian",
-        gambar: "⚖️🟦",
+        gambar: "⚖️🧐",
         pertanyaan: "Isi dengan tanda >, <, atau =. 5.000 + 70 .... 5.070",
         jawaban: ["="],
         petunjuk: "Ketik tanda >, <, atau =",
@@ -1025,7 +1025,7 @@ export const MODUL_INI: Modul = {
       },
       {
         jenis: "isian",
-        gambar: "⏩4️⃣",
+        gambar: "⏩🔢",
         pertanyaan: "Bilangan tepat sesudah 3.999 adalah ....",
         jawaban: ["4.000", "4000"],
         petunjuk: "Ketik angkanya",
@@ -1098,7 +1098,7 @@ export const MODUL_INI: Modul = {
       },
       {
         jenis: "isian",
-        gambar: "👑📍",
+        gambar: "📍🔢",
         pertanyaan: "Pada bilangan empat angka, angka yang paling kiri menempati tempat ....",
         jawaban: ["ribuan"],
         petunjuk: "Ketik satu kata",
@@ -1333,7 +1333,7 @@ export const MODUL_INI: Modul = {
       },
       {
         jenis: "pasangkan",
-        gambar: "🔗⏩",
+        gambar: "🔗🔢",
         pertanyaan: "Pasangkan dengan bilangan yang tepat!",
         pasangan: [["Tepat sesudah 2.999", "3.000"], ["Tepat sebelum 2.999", "2.998"], ["Tepat sesudah 2.909", "2.910"], ["Tepat sebelum 2.900", "2.899"]],
       },

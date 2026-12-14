@@ -39,14 +39,14 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Ada 7 kelompok, setiap kelompok berisi 3, jadi 7 × 3 = 21.',
     },
     {
-      gambar: '0️⃣',
+      gambar: '🔢❓',
       pertanyaan: 'Hasil dari 8 × 0 adalah ….',
       pilihan: ['8', '1', '80', '0'],
       jawaban: 3,
       pembahasan: 'Bilangan apa pun dikali 0 hasilnya 0.',
     },
     {
-      gambar: '1️⃣',
+      gambar: '🧮',
       pertanyaan: 'Hasil dari 1 × 9 adalah ….',
       pilihan: ['9', '1', '10', '0'],
       jawaban: 0,
@@ -60,20 +60,20 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Dikali 10, tambahkan satu angka 0 di belakang: 360.',
     },
     {
-      gambar: '1️⃣✖️',
+      gambar: '🧠',
       pertanyaan: 'Bilangan apa pun jika dikali 1 hasilnya ….',
       pilihan: ['nol', 'satu', 'bilangan itu sendiri', 'sepuluh'],
       jawaban: 2,
     },
     {
-      gambar: '🔄',
+      gambar: '🤔',
       pertanyaan: '7 × 6 = 6 × …. Bilangan yang tepat adalah ….',
       pilihan: ['6', '42', '13', '7'],
       jawaban: 3,
       pembahasan: 'Sifat pertukaran: 7 × 6 = 6 × 7. Hasilnya sama-sama 42.',
     },
     {
-      gambar: '🔄✖️',
+      gambar: '📚🤔',
       pertanyaan: 'Sifat perkalian 5 × 8 = 8 × 5 disebut sifat ….',
       pilihan: ['pertukaran (komutatif)', 'pengelompokan', 'penyebaran', 'pembagian'],
       jawaban: 0,
@@ -178,7 +178,7 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Buku: 2 × Rp4.000 = Rp8.000. Pensil: 3 × Rp2.000 = Rp6.000. Jumlahnya Rp14.000.',
     },
     {
-      gambar: '0️⃣➗',
+      gambar: '🔢',
       pertanyaan: 'Hasil dari 0 : 5 adalah ….',
       pilihan: ['5', '1', '50', '0'],
       jawaban: 3,
@@ -298,7 +298,7 @@ export const MODUL_INI: Modul = {
       pembahasan: '5 × 0 = 0. Yang lain hasilnya 6, 7, dan 6.',
     },
     {
-      gambar: '🔄',
+      gambar: '🔎',
       pertanyaan: 'Manakah yang hasilnya sama dengan 4 × 9?',
       pilihan: ['4 + 9', '9 × 4', '4 × 4', '9 × 9'],
       jawaban: 1,
@@ -375,7 +375,7 @@ export const MODUL_INI: Modul = {
       pembahasan: '20 − 4 − 4 − 4 − 4 − 4 = 0. Ada 5 kali pengurangan.',
     },
     {
-      gambar: '1️⃣➗',
+      gambar: '🧠💭',
       pertanyaan: 'Bilangan apa pun jika dibagi 1 hasilnya ….',
       pilihan: ['bilangan itu sendiri', 'nol', 'satu', 'dua kalinya'],
       jawaban: 0,
@@ -472,7 +472,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '🖼️👀',
-      pertanyaan: 'Ada 5 ekor serangga yang sama dengan jumlah kaki 30. Hewan apakah itu?',
+      pertanyaan: 'Ada 5 ekor hewan yang sama dengan jumlah kaki 30. Hewan apakah itu?',
       pilihan: ['Laba-laba', 'Kepik', 'Ayam', 'Kucing'],
       ikonPilihan: ['🕷️', '🐞', '🐔', '🐈'],
       jawaban: 1,
@@ -536,7 +536,7 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Kuda berkaki 4. 10 × 4 = 40.',
     },
     {
-      gambar: '🌊',
+      gambar: '🔢🤔',
       gerak: 'melayang',
       pertanyaan: 'Ada 3 ekor hewan yang sama dengan jumlah lengan atau kaki 24. Hewan apakah itu?',
       pilihan: ['Kucing', 'Gurita', 'Ayam', 'Ular'],
@@ -576,7 +576,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '🔟',
+      gambar: '🔎',
       pertanyaan: '7 × 10 = 70',
       jawaban: true,
     },
@@ -603,7 +603,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '🔄',
+      gambar: '🤔',
       pertanyaan: '15 × 6 = 6 × 15',
       jawaban: true,
       pembahasan: 'Sifat pertukaran. Keduanya hasilnya 90.',
@@ -658,7 +658,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '🔟',
+      gambar: '📝',
       pertanyaan: '50 × 10 = 500',
       jawaban: true,
     },
@@ -751,7 +751,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '🔟➗',
+      gambar: '🧠➗',
       pertanyaan: '1.000 : 10 = 100',
       jawaban: true,
     },
@@ -796,7 +796,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '0️⃣',
+      gambar: '✏️',
       pertanyaan: '0 × 15 = ....',
       jawaban: ['0'],
       petunjuk: 'Ketik angkanya',
@@ -900,7 +900,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '🔟➗',
+      gambar: '📝',
       pertanyaan: '100 : 10 = ....',
       jawaban: ['10'],
       petunjuk: 'Ketik angkanya',
@@ -955,7 +955,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '0️⃣➗',
+      gambar: '🧮',
       pertanyaan: '0 : 7 = ....',
       jawaban: ['0'],
       petunjuk: 'Ketik angkanya',
@@ -978,7 +978,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '🔄',
+      gambar: '❓',
       pertanyaan: '12 × 5 = 5 × ....',
       jawaban: ['12'],
       petunjuk: 'Ketik angkanya',
@@ -1404,7 +1404,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'ketuk',
-      gambar: '0️⃣🔍',
+      gambar: '🧮🔍',
       pertanyaan: 'Ketuk hasil perkalian yang salah!',
       kalimat: 'Hasil 9 × 0 adalah 1 dan hasil 7 × 1 adalah 7.',
       salah: 5,

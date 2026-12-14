@@ -26,7 +26,7 @@ export const MODUL_INI: Modul = {
   kuis: [
     // ───────── Tujuan penciptaan manusia ─────────
     {
-      gambar: '👨‍👩‍👧🤲',
+      gambar: '👨‍👩‍👧❓',
       pertanyaan: 'Untuk apa Allah menciptakan manusia?',
       pilihan: ['Untuk bermain sepanjang hari', 'Untuk beribadah kepada-Nya', 'Untuk mengumpulkan harta', 'Untuk tidur sepanjang waktu'],
       jawaban: 1,
@@ -39,7 +39,7 @@ export const MODUL_INI: Modul = {
       jawaban: 2,
     },
     {
-      gambar: '👑✨',
+      gambar: '🤔💭',
       pertanyaan: 'Mengapa Allah tidak membutuhkan ibadah kita?',
       pilihan: ['Karena Allah Mahakaya', 'Karena ibadah itu mudah', 'Karena manusia sedikit', 'Karena ibadah tidak penting'],
       jawaban: 0,
@@ -54,13 +54,13 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '🌍🤲',
+      gambar: '🌍🔎',
       pertanyaan: 'Allah menciptakan manusia agar beribadah kepada-Nya.',
       jawaban: true,
     },
     {
       jenis: 'benarSalah',
-      gambar: '🍚❓',
+      gambar: '🍚📝',
       pertanyaan: 'Allah membutuhkan makanan dan rezeki dari manusia.',
       jawaban: false,
       pembahasan: 'Allah Maha Pemberi rezeki. Allah tidak membutuhkan makanan atau rezeki dari siapa pun.',
@@ -74,14 +74,14 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '🌍🤲',
+      gambar: '🌍✏️',
       pertanyaan: 'Allah menciptakan manusia supaya mereka .... kepada-Nya.',
       jawaban: ['beribadah', 'ibadah', 'menyembah'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '👑',
+      gambar: '✏️🤔',
       pertanyaan: 'Allah Maha.... sehingga tidak membutuhkan apa pun dari makhluk-Nya.',
       jawaban: ['kaya', 'Mahakaya', 'Maha Kaya'],
       petunjuk: 'Ketik satu kata',
@@ -115,13 +115,13 @@ export const MODUL_INI: Modul = {
 
     // ───────── Pengertian ibadah ─────────
     {
-      gambar: '💡🤲',
+      gambar: '💡❓',
       pertanyaan: 'Ibadah adalah semua ucapan dan perbuatan yang ....',
       pilihan: ['disukai teman-teman', 'dicintai dan diridai Allah', 'membuat kita terkenal', 'hanya dikerjakan di sekolah'],
       jawaban: 1,
     },
     {
-      gambar: '🍽️👩',
+      gambar: '🤔✨',
       pertanyaan: 'Manakah yang termasuk ibadah jika dikerjakan karena Allah?',
       pilihan: ['Mengejek teman', 'Membuang sampah ke sungai', 'Menolong ibu mencuci piring', 'Berbohong kepada guru'],
       jawaban: 2,
@@ -197,14 +197,14 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '🕌🏠',
+      gambar: '🕌🧠',
       pertanyaan: 'Ibadah hanya bisa dikerjakan di dalam masjid.',
       jawaban: false,
       pembahasan: 'Ibadah bisa dikerjakan di mana saja, misalnya berbakti kepada orang tua di rumah atau menolong teman di sekolah.',
     },
     {
       jenis: 'isian',
-      gambar: '🙏😢',
+      gambar: '📝🤔',
       pertanyaan: 'Kembali kepada Allah dan memohon ampun atas kesalahan disebut ....',
       jawaban: ['tobat', 'taubat', 'bertobat', 'bertaubat'],
       petunjuk: 'Ketik satu kata',
@@ -291,7 +291,7 @@ export const MODUL_INI: Modul = {
 
     // ───────── Tidak boleh beribadah kepada selain Allah ─────────
     {
-      gambar: '🤲☝️',
+      gambar: '🤔❓',
       pertanyaan: 'Kepada siapa kita boleh beribadah?',
       pilihan: ['Kepada pohon besar', 'Kepada matahari', 'Kepada orang yang sakti', 'Hanya kepada Allah'],
       jawaban: 3,
@@ -318,20 +318,20 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Kita paling takut kepada Allah dan hanya meminta perlindungan kepada-Nya.',
     },
     {
-      gambar: '🆘🤲',
+      gambar: '🆘🤔',
       pertanyaan: 'Saat mengalami kesulitan, kita meminta pertolongan kepada ....',
       pilihan: ['batu akik', 'dukun', 'jimat', 'Allah'],
       jawaban: 3,
     },
     {
-      gambar: '🚫🙇',
+      gambar: '📝❓',
       pertanyaan: 'Orang yang menyekutukan Allah dalam ibadah disebut ....',
       pilihan: ['mukmin', 'musyrik', 'muslim', 'mukhlis'],
       jawaban: 1,
       pembahasan: 'Musyrik adalah orang yang berbuat syirik, yaitu menyekutukan Allah.',
     },
     {
-      gambar: '🤲❤️',
+      gambar: '💭❓',
       pertanyaan: 'Harapan kita yang paling besar kita tujukan kepada ....',
       pilihan: ['Allah', 'teman yang kaya', 'tetangga', 'penjual mainan'],
       jawaban: 0,
@@ -339,14 +339,14 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '🪦🚫',
+      gambar: '🪦💬',
       pertanyaan: 'Kita boleh berdoa kepada kuburan orang saleh agar keinginan kita terkabul.',
       jawaban: false,
       pembahasan: 'Doa hanya ditujukan kepada Allah. Berdoa kepada kuburan termasuk syirik.',
     },
     {
       jenis: 'benarSalah',
-      gambar: '🧿🚫',
+      gambar: '🧿✏️',
       pertanyaan: 'Memakai jimat agar terhindar dari bahaya diperbolehkan.',
       jawaban: false,
       pembahasan: 'Perlindungan hanya dari Allah. Kita berdoa dan berzikir, bukan memakai jimat.',
@@ -360,7 +360,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '🤲✨',
+      gambar: '📚✨',
       pertanyaan: 'Kita berharap kepada Allah lebih besar daripada berharap kepada siapa pun.',
       jawaban: true,
     },
@@ -420,13 +420,13 @@ export const MODUL_INI: Modul = {
 
     // ───────── Jenis-jenis ibadah ─────────
     {
-      gambar: '❤️',
+      gambar: '🤔❓',
       pertanyaan: 'Rasa takut kepada Allah termasuk ibadah ....',
       pilihan: ['lisan', 'anggota badan', 'hati'],
       jawaban: 2,
     },
     {
-      gambar: '📿👄',
+      gambar: '📿❓',
       pertanyaan: 'Mengucapkan zikir "Subhanallah" termasuk ibadah ....',
       pilihan: ['lisan', 'hati saja', 'kaki'],
       jawaban: 0,
@@ -444,19 +444,19 @@ export const MODUL_INI: Modul = {
       jawaban: 3,
     },
     {
-      gambar: '❤️🌈',
+      gambar: '❤️❓',
       pertanyaan: 'Manakah contoh ibadah hati?',
       pilihan: ['Membaca doa makan', 'Berharap masuk surga', 'Bersedekah ke masjid', 'Membasuh muka saat wudu'],
       jawaban: 1,
     },
     {
-      gambar: '👄💬',
+      gambar: '👄❓',
       pertanyaan: 'Manakah contoh ibadah lisan?',
       pilihan: ['Bersabar saat sakit', 'Rukuk dalam salat', 'Mengucapkan salam', 'Mencintai Rasulullah'],
       jawaban: 2,
     },
     {
-      gambar: '💪📦',
+      gambar: '💪❓',
       pertanyaan: 'Manakah contoh ibadah anggota badan?',
       pilihan: ['Merasa takut berbuat dosa', 'Berharap rahmat Allah', 'Mencintai Allah', 'Membantu ayah mengangkat barang'],
       jawaban: 3,
@@ -475,7 +475,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '❤️😟',
+      gambar: '🎯😟',
       pertanyaan: 'Rasa takut kepada Allah termasuk ibadah hati.',
       jawaban: true,
     },
@@ -494,27 +494,27 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '💝🤲',
+      gambar: '💝🧩',
       pertanyaan: 'Bersedekah dengan tangan termasuk ibadah anggota badan.',
       jawaban: true,
     },
     {
       jenis: 'isian',
-      gambar: '❤️',
+      gambar: '🤔✏️',
       pertanyaan: 'Takut dan berharap kepada Allah termasuk ibadah ....',
       jawaban: ['hati', 'batin'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '👄📿',
+      gambar: '📿✏️',
       pertanyaan: 'Berzikir dan berdoa dengan mengucapkannya termasuk ibadah ....',
       jawaban: ['lisan', 'mulut', 'ucapan'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '💪🕌',
+      gambar: '🕌✏️',
       pertanyaan: 'Ibadah yang membuat tubuh bergerak, seperti salat dan bersedekah, disebut ibadah anggota ....',
       jawaban: ['badan', 'tubuh'],
       petunjuk: 'Ketik satu kata',
@@ -546,7 +546,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'ketuk',
-      gambar: '👆❤️',
+      gambar: '👆🔎',
       pertanyaan: 'Ketuk kata yang salah tentang jenis ibadah!',
       kalimat: 'Takut kepada Allah termasuk ibadah lisan.',
       salah: 5,
@@ -644,7 +644,7 @@ export const MODUL_INI: Modul = {
 
     // ───────── Syarat diterimanya ibadah ─────────
     {
-      gambar: '✅✌️',
+      gambar: '✅❓',
       pertanyaan: 'Ada berapa syarat diterimanya ibadah?',
       pilihan: ['Satu', 'Tiga', 'Empat', 'Dua'],
       jawaban: 3,
@@ -656,7 +656,7 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '❤️☝️',
+      gambar: '💭❓',
       pertanyaan: 'Ikhlas artinya ....',
       pilihan: ['beribadah supaya dipuji', 'beribadah hanya karena Allah', 'beribadah kalau sedang senang', 'beribadah kalau diberi hadiah'],
       jawaban: 1,
@@ -682,19 +682,19 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '❌📜',
+      gambar: '📜❓',
       pertanyaan: 'Ibadah yang tidak sesuai dengan tuntunan Rasulullah akan ....',
       pilihan: ['mendapat pahala dua kali', 'tertolak', 'diterima asal ramai', 'menjadi ibadah utama'],
       jawaban: 1,
     },
     {
-      gambar: '💭❤️',
+      gambar: '🎯🤔',
       pertanyaan: 'Niat untuk beribadah tempatnya di ....',
       pilihan: ['buku tulis', 'kaki', 'hati', 'tas sekolah'],
       jawaban: 2,
     },
     {
-      gambar: '📜💭',
+      gambar: '📜❓',
       pertanyaan: 'Rasulullah mengajarkan bahwa setiap amalan tergantung pada ....',
       pilihan: ['niatnya', 'pakaiannya', 'tempatnya', 'harganya'],
       jawaban: 0,
@@ -706,7 +706,7 @@ export const MODUL_INI: Modul = {
       jawaban: 3,
     },
     {
-      gambar: '💝🤫',
+      gambar: '💝🤔',
       pertanyaan: 'Ziyad bersedekah lalu menceritakannya kepada semua teman supaya dipuji. Sebaiknya Ziyad ....',
       pilihan: ['bersedekah lebih banyak agar lebih dipuji', 'berhenti bersedekah', 'bersedekah karena Allah tanpa mencari pujian', 'meminta teman memuji lebih keras'],
       jawaban: 2,
@@ -718,7 +718,7 @@ export const MODUL_INI: Modul = {
       jawaban: 3,
     },
     {
-      gambar: '🌇3️⃣',
+      gambar: '🌇❓',
       pertanyaan: 'Salat Magrib sesuai tuntunan Rasulullah dikerjakan sebanyak ....',
       pilihan: ['dua rakaat', 'tiga rakaat', 'empat rakaat', 'lima rakaat'],
       jawaban: 1,
@@ -740,14 +740,14 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '👏🚫',
+      gambar: '👏🔎',
       pertanyaan: 'Ibadah tetap diterima walaupun dikerjakan supaya dipuji orang.',
       jawaban: false,
       pembahasan: 'Ibadah supaya dipuji disebut riya. Ibadah harus ikhlas karena Allah.',
     },
     {
       jenis: 'benarSalah',
-      gambar: '❤️☝️',
+      gambar: '📝☝️',
       pertanyaan: 'Ikhlas artinya beribadah hanya karena mengharap rida Allah.',
       jawaban: true,
     },
@@ -766,27 +766,27 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '👥❓',
+      gambar: '👥🧠',
       pertanyaan: 'Amalan yang tidak dicontohkan Rasulullah pasti diterima asalkan banyak orang mengerjakannya.',
       jawaban: false,
       pembahasan: 'Banyaknya orang tidak menjadi ukuran. Ibadah diterima jika ikhlas dan sesuai tuntunan Rasulullah.',
     },
     {
       jenis: 'benarSalah',
-      gambar: '💭❤️',
+      gambar: '💭💬',
       pertanyaan: 'Niat ibadah tempatnya di dalam hati.',
       jawaban: true,
     },
     {
       jenis: 'benarSalah',
-      gambar: '📣🙅',
+      gambar: '📣✏️',
       pertanyaan: 'Riya adalah beribadah dengan ikhlas karena Allah.',
       jawaban: false,
       pembahasan: 'Riya adalah beribadah supaya dilihat dan dipuji orang. Lawannya adalah ikhlas.',
     },
     {
       jenis: 'isian',
-      gambar: '✅✌️',
+      gambar: '✅❓',
       pertanyaan: 'Syarat diterimanya ibadah ada .... perkara.',
       jawaban: ['dua', '2'],
       petunjuk: 'Ketik angka atau katanya',
@@ -853,7 +853,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'ketuk',
-      gambar: '👆✌️',
+      gambar: '👆🔢',
       pertanyaan: 'Ketuk kata bilangan yang salah dalam kalimat ini!',
       kalimat: 'Syarat diterimanya ibadah ada tiga, yaitu ikhlas dan sesuai tuntunan Rasulullah.',
       salah: 4,
@@ -920,7 +920,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'urutkan',
-      gambar: '💧🦶',
+      gambar: '💧🧩',
       pertanyaan: 'Urutkan bagian akhir gerakan wudu!',
       langkah: ['Membasuh kedua tangan sampai siku', 'Mengusap kepala', 'Mengusap kedua telinga', 'Membasuh kedua kaki sampai mata kaki'],
     },
@@ -932,7 +932,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'urutkan',
-      gambar: '🧎👋',
+      gambar: '🧎🧩',
       pertanyaan: 'Urutkan gerakan di bagian akhir salat!',
       langkah: ['Sujud yang terakhir', 'Duduk tasyahud akhir', 'Mengucapkan salam'],
     },
@@ -956,7 +956,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'urutkan',
-      gambar: '🌙🎉',
+      gambar: '🌙🧩',
       pertanyaan: 'Urutkan ibadah pada akhir Ramadan sampai hari raya!',
       langkah: ['Berpuasa Ramadan sebulan penuh', 'Membayar zakat fitrah', 'Salat Idulfitri'],
     },
@@ -998,7 +998,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'ketuk',
-      gambar: '👆🌇',
+      gambar: '👆🔎',
       pertanyaan: 'Ketuk kata yang salah tentang waktu salat!',
       kalimat: 'Salat Magrib dikerjakan saat matahari terbit.',
       salah: 5,
@@ -1027,7 +1027,7 @@ export const MODUL_INI: Modul = {
       jawaban: 2,
     },
     {
-      gambar: '👁️✨',
+      gambar: '🤔📖',
       pertanyaan: 'Ihsan artinya ....',
       pilihan: ['beribadah seakan-akan melihat Allah; jika tidak, yakin Allah melihat kita', 'beribadah hanya pada bulan Ramadan saja, lalu berhenti pada bulan lain', 'beribadah supaya dilihat guru dan teman-teman lalu dipuji', 'beribadah dengan suara paling keras agar didengar semua orang'],
       jawaban: 0,
@@ -1039,25 +1039,25 @@ export const MODUL_INI: Modul = {
       jawaban: 1,
     },
     {
-      gambar: '🌸🏞️',
+      gambar: '🌟❓',
       pertanyaan: 'Kelak orang beriman akan diberi nikmat melihat Allah di ....',
       pilihan: ['atas gunung', 'dalam mimpi', 'balik awan', 'surga'],
       jawaban: 3,
     },
     {
-      gambar: '🧎2️⃣',
+      gambar: '🕌2️⃣',
       pertanyaan: 'Rukun Islam yang kedua adalah ....',
       pilihan: ['syahadat', 'zakat', 'haji', 'salat'],
       jawaban: 3,
     },
     {
-      gambar: '🌙4️⃣',
+      gambar: '🌙❓',
       pertanyaan: 'Puasa Ramadan termasuk rukun Islam yang ke ....',
       pilihan: ['empat', 'dua', 'tiga', 'lima'],
       jawaban: 0,
     },
     {
-      gambar: '☝️💬',
+      gambar: '🕌❓',
       pertanyaan: 'Rukun Islam yang pertama adalah ....',
       pilihan: ['salat', 'mengucapkan dua kalimat syahadat', 'berpuasa', 'berhaji'],
       jawaban: 1,
@@ -1069,19 +1069,19 @@ export const MODUL_INI: Modul = {
       jawaban: 2,
     },
     {
-      gambar: '☝️❤️',
+      gambar: '❤️1️⃣',
       pertanyaan: 'Rukun iman yang pertama adalah iman kepada ....',
       pilihan: ['malaikat', 'kitab-kitab', 'hari akhir', 'Allah'],
       jawaban: 3,
     },
     {
-      gambar: '🌅5️⃣',
+      gambar: '❤️❓',
       pertanyaan: 'Iman kepada hari akhir adalah rukun iman yang ke ....',
       pilihan: ['lima', 'dua', 'enam', 'tiga'],
       jawaban: 0,
     },
     {
-      gambar: '📜6️⃣',
+      gambar: '❤️6️⃣',
       pertanyaan: 'Rukun iman yang keenam adalah iman kepada ....',
       pilihan: ['rasul-rasul', 'takdir', 'malaikat', 'kitab-kitab'],
       jawaban: 1,
@@ -1099,7 +1099,7 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '🕐🧎',
+      gambar: '🕐❓',
       pertanyaan: 'Rukun Islam yang dikerjakan setiap hari adalah ....',
       pilihan: ['haji', 'salat lima waktu', 'puasa Ramadan', 'zakat fitrah'],
       jawaban: 1,
@@ -1125,14 +1125,14 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '👼❓',
+      gambar: '👼📚',
       pertanyaan: 'Iman kepada malaikat termasuk rukun Islam.',
       jawaban: false,
       pembahasan: 'Iman kepada malaikat termasuk rukun iman, bukan rukun Islam.',
     },
     {
       jenis: 'benarSalah',
-      gambar: '6️⃣❤️',
+      gambar: '6️⃣🎯',
       pertanyaan: 'Rukun iman ada enam.',
       jawaban: true,
     },
@@ -1157,14 +1157,14 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '🕌5️⃣',
+      gambar: '🕌❓',
       pertanyaan: 'Rukun Islam ada .... perkara.',
       jawaban: ['lima', '5'],
       petunjuk: 'Ketik angka atau katanya',
     },
     {
       jenis: 'isian',
-      gambar: '❤️6️⃣',
+      gambar: '❤️❓',
       pertanyaan: 'Rukun iman ada .... perkara.',
       jawaban: ['enam', '6'],
       petunjuk: 'Ketik angka atau katanya',
@@ -1185,7 +1185,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '🕋',
+      gambar: '🗺️❓',
       pertanyaan: 'Ibadah haji dikerjakan di kota ....',
       jawaban: ['Mekah', 'Makkah', 'Mekkah', 'Makah'],
       petunjuk: 'Ketik nama kotanya',
@@ -1224,7 +1224,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'ketuk',
-      gambar: '👆☝️',
+      gambar: '👆🕌',
       pertanyaan: 'Ketuk nama rukun Islam yang salah dalam kalimat ini!',
       kalimat: 'Rukun Islam yang pertama adalah zakat.',
       salah: 5,
@@ -1232,7 +1232,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'ketuk',
-      gambar: '👆6️⃣',
+      gambar: '👆🔢',
       pertanyaan: 'Ketuk kata bilangan yang salah dalam kalimat ini!',
       kalimat: 'Rukun iman ada lima perkara.',
       salah: 3,
@@ -1248,7 +1248,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'ketuk',
-      gambar: '👆🕋',
+      gambar: '👆🗺️',
       pertanyaan: 'Ketuk nama kota yang salah dalam kalimat ini!',
       kalimat: 'Ibadah haji dikerjakan di kota Madinah.',
       salah: 5,
@@ -1426,8 +1426,8 @@ export const MODUL_INI: Modul = {
     {
       gambar: '📚❓',
       pertanyaan: 'Kitab yang menjadi pedoman ibadah umat Islam adalah ....',
-      pilihan: ['Komik', 'Koran', "Al-Qur'an", 'Majalah'],
-      ikonPilihan: ['📒', '📰', '📖', '📔'],
+      pilihan: ['Taurat', 'Zabur', "Al-Qur'an", 'Injil'],
+      ikonPilihan: ['📜', '📗', '📖', '📘'],
       jawaban: 2,
     },
   ],

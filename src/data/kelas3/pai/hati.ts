@@ -25,7 +25,7 @@ export const MODUL_INI: Modul = {
   ],
   kuis: [
     {
-      gambar: '💖🤲',
+      gambar: '💖❓',
       pertanyaan: 'Siapa yang berkuasa membolak-balikkan hati manusia?',
       pembahasan: 'Hati manusia berada dalam kuasa Allah. Allah Maha Membolak-balikkan hati.',
       pilihan: ['Allah Ta\'ala', 'Diri kita sendiri', 'Teman kita', 'Guru kita'],
@@ -57,7 +57,7 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '⚫💔',
+      gambar: '💖❓',
       pertanyaan: 'Apa yang terjadi pada hati jika seseorang berbuat dosa?',
       pembahasan: 'Dosa meninggalkan noda pada hati. Karena itu, kita segera bertobat.',
       pilihan: ['Hati menjadi makin bersih', 'Hati menjadi kotor seperti ada noda', 'Hati tidak terpengaruh apa-apa', 'Hati menjadi makin tenang'],
@@ -70,14 +70,14 @@ export const MODUL_INI: Modul = {
       jawaban: 2,
     },
     {
-      gambar: '🙏',
+      gambar: '💬❓',
       pertanyaan: 'Bacaan istigfar adalah ....',
       pembahasan: 'Astagfirullah artinya "Aku memohon ampun kepada Allah".',
       pilihan: ['Alhamdulillah', 'Subhanallah', 'Masyaallah', 'Astagfirullah'],
       jawaban: 3,
     },
     {
-      gambar: '📿😌',
+      gambar: '😌❓',
       pertanyaan: 'Hati akan menjadi tenteram dengan ....',
       pilihan: ['mengingat Allah', 'bermain gim seharian', 'tidur sepanjang hari', 'membeli mainan baru'],
       jawaban: 0,
@@ -109,7 +109,7 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '👫🕌',
+      gambar: '👫❓',
       pertanyaan: 'Teman seperti apa yang membantu hati kita taat kepada Allah?',
       pilihan: ['Teman yang mengajak bolos mengaji', 'Teman saleh yang mengajak salat', 'Teman yang suka mengejek orang', 'Teman yang mengajak berbohong'],
       jawaban: 1,
@@ -159,7 +159,7 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '😢🤲',
+      gambar: '😢❓',
       pertanyaan: 'Saat merasa sedih, sebaiknya kita ....',
       pilihan: ['membanting barang', 'berdoa dan berzikir kepada Allah', 'berteriak kepada adik', 'mengurung diri dan tidak makan'],
       jawaban: 1,
@@ -179,7 +179,7 @@ export const MODUL_INI: Modul = {
       jawaban: 3,
     },
     {
-      gambar: '🧑‍🏫📚',
+      gambar: '🤔💭',
       pertanyaan: 'Cara terbaik menjauhi syubhat adalah ....',
       pilihan: ['belajar ilmu agama kepada guru yang benar', 'percaya pada semua kata orang', 'tidak mau belajar agama', 'bertanya kepada orang yang tidak paham'],
       jawaban: 0,
@@ -198,7 +198,7 @@ export const MODUL_INI: Modul = {
       jawaban: 2,
     },
     {
-      gambar: '💖',
+      gambar: '🧍❓',
       pertanyaan: 'Segumpal daging yang menentukan baik buruknya seluruh tubuh adalah ....',
       pilihan: ['tangan', 'lidah', 'perut', 'hati'],
       jawaban: 3,
@@ -217,7 +217,7 @@ export const MODUL_INI: Modul = {
       jawaban: 1,
     },
     {
-      gambar: '📿😌',
+      gambar: '📿❓',
       pertanyaan: 'Hati yang sering diisi zikir akan terasa ....',
       pilihan: ['gelisah', 'sombong', 'tenang', 'iri'],
       jawaban: 2,
@@ -241,13 +241,13 @@ export const MODUL_INI: Modul = {
       jawaban: 1,
     },
     {
-      gambar: '⚖️',
+      gambar: '✨❓',
       pertanyaan: 'Hati yang bersih membuat kita mudah ....',
       pilihan: ['membenci teman', 'lupa kepada Allah', 'membedakan yang baik dan yang buruk', 'malas belajar'],
       jawaban: 2,
     },
     {
-      gambar: '⚫',
+      gambar: '🤔💭',
       pertanyaan: 'Rasulullah menggambarkan dosa pada hati seperti ....',
       pilihan: ['bunga yang harum', 'cahaya yang terang', 'air yang jernih', 'titik noda hitam'],
       jawaban: 3,
@@ -296,13 +296,13 @@ export const MODUL_INI: Modul = {
       jawaban: 2,
     },
     {
-      gambar: '📢🕌',
+      gambar: '📢❓',
       pertanyaan: 'Saat mendengar azan, sikap yang menjaga hati tetap taat adalah ....',
       pilihan: ['terus bermain gim', 'menutup telinga', 'menyalakan musik keras', 'berhenti bermain dan bersiap salat'],
       jawaban: 3,
     },
     {
-      gambar: '⚫⚫⚫',
+      gambar: '🤔❓',
       pertanyaan: 'Jika seseorang terus berbuat dosa tanpa bertobat, noda di hatinya ....',
       pembahasan: 'Noda dosa bisa bertambah. Karena itu, segeralah bertobat setiap kali berbuat salah.',
       pilihan: ['makin banyak dan menutupi hati', 'hilang dengan sendirinya', 'berubah menjadi cahaya', 'tidak pernah bertambah'],
@@ -333,14 +333,14 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '⚖️✨',
+      gambar: '📖✨',
       pertanyaan: 'Allah memberi orang yang bertakwa furqan. Furqan artinya ....',
       pembahasan: 'Hal ini disebutkan dalam Surah Al-Anfal ayat 29.',
       pilihan: ['harta yang sangat banyak', 'pembeda antara yang baik dan yang buruk', 'rumah yang sangat megah', 'mainan yang baru'],
       jawaban: 1,
     },
     {
-      gambar: '👁️💖',
+      gambar: '💖❓',
       pertanyaan: 'Siapa yang mengetahui isi hati kita, walaupun tidak ada orang lain yang tahu?',
       pembahasan: 'Allah Maha Mengetahui, termasuk isi hati kita.',
       pilihan: ['Tidak ada seorang pun', 'Hanya teman dekat', 'Allah', 'Hanya tetangga'],
@@ -359,7 +359,7 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '🤝',
+      gambar: '🤔',
       pertanyaan: 'Setelah berbuat salah kepada teman, sebaiknya kita ....',
       pilihan: ['menunggu teman meminta maaf duluan', 'meminta maaf dan memohon ampun kepada Allah', 'menjauhi teman itu selamanya', 'menceritakan kesalahan teman'],
       jawaban: 1,
@@ -383,7 +383,7 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '🕌📚',
+      gambar: '💖❓',
       pertanyaan: 'Kegiatan manakah yang membantu hati taat kepada Allah?',
       pilihan: ['Bermain sampai lupa salat', 'Mengikuti pengajian di masjid', 'Begadang menonton film', 'Mengejek teman di kelas'],
       jawaban: 1,
@@ -395,7 +395,7 @@ export const MODUL_INI: Modul = {
       jawaban: 2,
     },
     {
-      gambar: '💔🤲',
+      gambar: '💔❓',
       pertanyaan: 'Jika hati terasa malas beribadah, apa yang sebaiknya kita lakukan?',
       pembahasan: 'Hati ada dalam kuasa Allah, jadi kita memohon kepada-Nya agar hati kembali semangat.',
       pilihan: ['Berhenti beribadah selamanya', 'Menunggu sampai dewasa', 'Menyalahkan orang lain', 'Berdoa agar Allah menguatkan hati'],
@@ -418,8 +418,8 @@ export const MODUL_INI: Modul = {
     {
       gambar: '🖼️🤔',
       pertanyaan: 'Benda apa yang sering dipakai untuk menghitung zikir?',
-      pilihan: ['Bola', 'Gitar', 'Tasbih', 'Dadu'],
-      ikonPilihan: ['⚽', '🎸', '📿', '🎲'],
+      pilihan: ['Peci', 'Sajadah', 'Tasbih', 'Bedug'],
+      ikonPilihan: ['🧢', '🧎', '📿', '🥁'],
       jawaban: 2,
     },
     {
@@ -494,7 +494,7 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '🙂',
+      gambar: '📿❓',
       pertanyaan: 'Wajah manakah yang cocok untuk hati yang tenang setelah berzikir?',
       pilihan: ['Marah', 'Tersenyum tenang', 'Menangis keras', 'Cemberut'],
       ikonPilihan: ['😡', '😌', '😭', '😒'],
@@ -534,7 +534,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '🧼',
+      gambar: '💖🔎',
       pertanyaan: 'Hati yang kotor tidak dapat dibersihkan lagi.',
       pembahasan: 'Hati bisa bersih kembali dengan bertobat, beristigfar, dan berbuat baik.',
       jawaban: false,
@@ -625,7 +625,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '🤲👦',
+      gambar: '🤲📝',
       pertanyaan: 'Doa agar hati teguh hanya boleh dibaca oleh orang dewasa.',
       pembahasan: 'Anak-anak juga boleh dan dianjurkan membaca doa ini.',
       jawaban: false,
@@ -720,14 +720,14 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'benarSalah',
-      gambar: '🚫🕌',
+      gambar: '🧒🧠',
       pertanyaan: 'Teman yang mengajak meninggalkan salat adalah teman yang baik untuk hati.',
       pembahasan: 'Teman yang baik mengajak kita taat, bukan meninggalkan salat.',
       jawaban: false,
     },
     {
       jenis: 'isian',
-      gambar: '💖🔄',
+      gambar: '🔄✏️',
       pertanyaan: 'Allah Maha Membolak-balikkan .... manusia.',
       jawaban: ['hati'],
       petunjuk: 'Ketik satu kata',
@@ -784,7 +784,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '💖',
+      gambar: '🔤❓',
       pertanyaan: 'Kata "kalbu" sama artinya dengan ....',
       jawaban: ['hati'],
       petunjuk: 'Ketik satu kata',
@@ -842,14 +842,14 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '💖',
+      gambar: '🧍❓',
       pertanyaan: 'Dalam tubuh ada segumpal daging. Jika baik, baiklah seluruh tubuh. Segumpal daging itu adalah ....',
       jawaban: ['hati', 'kalbu', 'qalbu', 'qolbu'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '😌',
+      gambar: '🤔✏️',
       pertanyaan: 'Hanya dengan mengingat Allah, hati menjadi ....',
       pembahasan: 'Pesan ini ada dalam Surah Ar-Ra\'d ayat 28.',
       jawaban: ['tenteram', 'tentram', 'tenang'],
@@ -878,7 +878,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '✨',
+      gambar: '💖✏️',
       pertanyaan: 'Hati yang tidak bernoda disebut hati yang ....',
       jawaban: ['bersih', 'suci'],
       petunjuk: 'Ketik satu kata',

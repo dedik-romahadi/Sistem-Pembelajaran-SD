@@ -12,7 +12,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Kalimat artinya lengkap: ada yang melakukan (Adik) dan apa yang dilakukan (menangis).',
   },
   {
-    gambar: '🏃❓',
+    gambar: '🏃🔎',
     pertanyaan: 'Kalimat tanya yang ditulis dengan benar adalah ...',
     pilihan: ['Kapan lomba lari dimulai.', 'Di mana lomba lari diadakan?', 'siapa juara lomba lari?', 'Berapa peserta lomba lari!'],
     jawaban: 1,
@@ -26,14 +26,14 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Kalimat itu meminta orang lain melakukan sesuatu, jadi diakhiri tanda seru.',
   },
   {
-    gambar: '🍽️🧽',
+    gambar: '💬🔎',
     pertanyaan: 'Kalimat berikut yang termasuk kalimat berita adalah ...',
     pilihan: ['Apakah kamu lapar?', 'Ambilkan piring itu!', 'Berapa harga jeruk ini?', 'Kakak sedang mencuci piring.'],
     jawaban: 3,
     pembahasan: 'Kalimat berita memberi kabar dan diakhiri tanda titik.',
   },
   {
-    gambar: '🪑🤫',
+    gambar: '🗣️🧩',
     pertanyaan: 'Kalimat perintah ditunjukkan oleh ...',
     pilihan: ['Duduklah dengan tenang!', 'Rudi suka bermain catur.', 'Siapa yang datang tadi?', 'Wah, indah sekali kembang api itu!'],
     jawaban: 0,
@@ -47,14 +47,14 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Nama hari (Sabtu) diawali huruf kapital, sedangkan kata "hari" ditulis kecil.',
   },
   {
-    gambar: '💍🗓️',
+    gambar: '🗓️✏️',
     pertanyaan: 'Kalimat yang menulis nama bulan dengan benar adalah ...',
     pilihan: ['Paman menikah pada bulan april.', 'Bibi pindah rumah pada Bulan april.', 'Kakek pulang kampung pada bulan April.', 'nenek berulang tahun pada bulan April.'],
     jawaban: 2,
     pembahasan: 'Nama bulan (April) diawali huruf kapital, dan awal kalimat juga diawali huruf kapital.',
   },
   {
-    gambar: '🤲✨',
+    gambar: '🔤✨',
     pertanyaan: 'Kalimat yang penulisannya benar adalah ...',
     pilihan: [
       'Kita berdoa kepada tuhan yang maha esa.',
@@ -78,21 +78,21 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Nama kitab suci (Weda) dan nama agama (Hindu) diawali huruf kapital.',
   },
   {
-    gambar: '🏝️🌺',
+    gambar: '🗺️🔤',
     pertanyaan: 'Penulisan julukan yang benar terdapat pada kalimat ...',
     pilihan: ['Bogor dijuluki Kota hujan.', 'Bali dijuluki Pulau Dewata.', 'Surabaya dijuluki kota pahlawan.', 'Bandung dijuluki kota Kembang.'],
     jawaban: 1,
     pembahasan: 'Julukan ditulis dengan huruf kapital pada setiap katanya: Pulau Dewata.',
   },
   {
-    gambar: '🍞🥛🥚',
+    gambar: '🛒✏️',
     pertanyaan: 'Kalimat yang perlu diberi tanda koma adalah ...',
     pilihan: ['Dodi membeli roti.', 'Dodi membeli roti dan susu.', 'Dodi membeli roti susu dan telur.', 'Dodi pergi ke warung.'],
     jawaban: 2,
     pembahasan: 'Roti, susu, dan telur adalah rincian tiga benda, jadi perlu tanda koma: Dodi membeli roti, susu, dan telur.',
   },
   {
-    gambar: '🛶🍌',
+    gambar: '📖🧠',
     bacaan:
       'Pasar terapung ada di Banjarmasin. Para pedagang berjualan di atas perahu. Mereka menjual sayur, buah, dan kue. Pembeli juga datang dengan perahu.',
     pertanyaan: 'Pikiran pokok paragraf di atas adalah ...',
@@ -115,7 +115,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Kalimat pertama berisi pikiran pokok: Pak Harun petani yang rajin. Kalimat lain menjelaskan kerajinannya.',
   },
   {
-    gambar: '🦷🪥',
+    gambar: '📖🔎',
     bacaan:
       'Gigi harus dirawat setiap hari. Kita menggosok gigi pagi dan malam. Adikku suka bermain layang-layang. Kita juga perlu memeriksakan gigi ke dokter gigi.',
     pertanyaan: 'Kalimat yang TIDAK sesuai dengan pikiran pokok paragraf di atas adalah ...',
@@ -129,7 +129,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Paragraf itu membahas cara merawat gigi. Bermain layang-layang tidak berhubungan dengan gigi.',
   },
   {
-    gambar: '🏆🎉',
+    gambar: '🏆✏️',
     gerak: 'lompat',
     pertanyaan: 'Tanda baca yang tepat di akhir kalimat "Hore, kita juara" adalah ...',
     pilihan: ['tanda titik (.)', 'tanda tanya (?)', 'tanda seru (!)'],
@@ -137,14 +137,14 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Kalimat itu menunjukkan rasa gembira (seruan), jadi diakhiri tanda seru.',
   },
   {
-    gambar: '🏛️🗺️',
+    gambar: '🏛️🔠',
     pertanyaan: 'Pada kalimat "Kami berkunjung ke Museum Fatahillah di Jakarta.", kata "Jakarta" diawali huruf kapital karena ...',
     pilihan: ['kata itu ada di awal kalimat', 'kata itu nama hari', 'kata itu nama orang', 'kata itu nama tempat'],
     jawaban: 3,
     pembahasan: 'Jakarta adalah nama kota, yaitu nama tempat.',
   },
   {
-    gambar: '🏊📅',
+    gambar: '🏊🔠',
     pertanyaan: 'Pada kalimat "Kami berenang setiap hari Kamis.", kata "Kamis" diawali huruf kapital karena ...',
     pilihan: ['nama hari', 'nama bulan', 'nama tempat', 'awal kalimat'],
     jawaban: 0,
@@ -158,7 +158,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Nama geografi ditulis dengan huruf kapital pada setiap unsurnya: Selat Bali.',
   },
   {
-    gambar: '👩‍🍳🥬',
+    gambar: '👩🧩',
     pertanyaan: 'Kata yang tepat untuk melengkapi kalimat "Ibu .... sayur di dapur." adalah ...',
     pilihan: ['terbang', 'tidur', 'memasak', 'berlari'],
     jawaban: 2,
@@ -184,7 +184,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Kata "Ayo" menunjukkan ajakan, dan kalimatnya diakhiri tanda seru.',
   },
   {
-    gambar: '🛒⏰',
+    gambar: '🛒💬',
     bacaan: 'Dina: ".... kamu pergi ke pasar?"\nRio: "Aku pergi ke pasar tadi pagi."',
     pertanyaan: 'Kata tanya yang tepat untuk melengkapi pertanyaan Dina adalah ...',
     pilihan: ['Siapa', 'Kapan', 'Di mana', 'Berapa'],
@@ -200,20 +200,20 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Yang ditanyakan adalah nama orang, jadi kata tanyanya "Siapa".',
   },
   {
-    gambar: '🦌🧩',
+    gambar: '🧩🔎',
     pertanyaan: 'Rangkaian kata berikut yang BUKAN kalimat adalah ...',
     pilihan: ['Pohon kelapa itu tinggi.', 'Bunga mawar berbau harum.', 'Matahari bersinar terang.', 'Kancil yang cerdik dan'],
     jawaban: 3,
     pembahasan: '"Kancil yang cerdik dan" belum lengkap artinya, jadi belum menjadi kalimat.',
   },
   {
-    gambar: '📄🎯',
+    gambar: '📄🤔',
     pertanyaan: 'Paragraf yang baik memiliki ...',
     pilihan: ['satu pikiran pokok', 'banyak pikiran pokok yang berbeda', 'kalimat yang diacak', 'kalimat tanpa tanda baca'],
     jawaban: 0,
   },
   {
-    gambar: '🌽⏺️',
+    gambar: '✏️⏺️',
     pertanyaan: 'Kalimat yang diakhiri tanda titik dengan tepat adalah ...',
     pilihan: ['Siapa namamu.', 'Pak Yusuf menanam jagung.', 'Kapan kamu datang.', 'Di mana rumahmu.'],
     jawaban: 1,
@@ -243,7 +243,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Kalimat terakhir menyebutkan bahwa anak-anak memungut sampah di jalan.',
   },
   {
-    gambar: '🍛❓',
+    gambar: '🍛🔤',
     pertanyaan: 'Kalimat tanya yang dibuat dari kalimat "Rina sudah makan." adalah ...',
     pilihan: ['Rina sudah makan siang!', 'Apakah Rina sudah makan?', 'Rina akan makan apa.', 'Rina, ayo makan.'],
     jawaban: 1,
@@ -256,14 +256,14 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Kalimat perintah menyuruh seseorang melakukan sesuatu dan diakhiri tanda seru.',
   },
   {
-    gambar: '🚲🔍',
+    gambar: '🔠🔍',
     pertanyaan: 'Kalimat yang SALAH memakai huruf kapital adalah ...',
     pilihan: ['Kami tinggal di Medan.', 'Toni lahir pada bulan Juni.', 'Lusi berlibur ke Bali.', 'Kemarin Rudi membeli Sepeda.'],
     jawaban: 3,
     pembahasan: 'Kata "sepeda" bukan nama orang, tempat, hari, atau bulan, jadi tidak diawali huruf kapital.',
   },
   {
-    gambar: '🌶️🍅🍆',
+    gambar: '📖🎯',
     bacaan:
       'Di halaman sekolahku ada kebun kecil. Kami menanam cabai, tomat, dan terung di sana. Setiap pagi, kami menyiramnya bergantian. Kebun itu membuat sekolah kami tampak hijau.',
     pertanyaan: 'Pikiran pokok paragraf di atas adalah ...',
@@ -272,7 +272,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Semua kalimat membahas kebun kecil di halaman sekolah.',
   },
   {
-    gambar: '💃🎨🎤',
+    gambar: '📖👀',
     bacaan: 'Teman-teman sekelasku mempunyai hobi yang berbeda. Ketut suka menari. Andreas suka melukis. Siti suka bernyanyi.',
     pertanyaan: 'Kalimat utama paragraf di atas adalah ...',
     pilihan: ['Ketut suka menari.', 'Teman-teman sekelasku mempunyai hobi yang berbeda.', 'Andreas suka melukis.', 'Siti suka bernyanyi.'],
@@ -287,7 +287,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Contohnya: Ibu membeli gula, garam, dan teh.',
   },
   {
-    gambar: '🚢😮',
+    gambar: '🚢💬',
     pertanyaan: 'Kalimat seruan yang menunjukkan rasa kagum adalah ...',
     pilihan: ['Kapal itu berlayar ke Makassar.', 'Kapan kapal itu berangkat?', 'Kapal itu milik Pak Lukas.', 'Wah, besar sekali kapal itu!'],
     jawaban: 3,
@@ -300,7 +300,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 0,
   },
   {
-    gambar: '🌸🌳',
+    gambar: '🌳🔎',
     bacaan:
       'Hari Sabtu lalu, Yusuf pergi ke Kebun Raya Bogor. Ia melihat pohon-pohon besar. Ia juga melihat bunga bangkai yang tinggi. yusuf senang sekali berada di sana.',
     pertanyaan: 'Kata yang penulisannya salah pada paragraf di atas adalah ...',
@@ -309,13 +309,13 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: '"yusuf" adalah nama orang sekaligus awal kalimat, jadi harus ditulis Yusuf.',
   },
   {
-    gambar: '🔗📄',
+    gambar: '📄🤔',
     pertanyaan: 'Kalimat-kalimat dalam sebuah paragraf sebaiknya disusun ...',
     pilihan: ['secara acak agar menarik', 'dengan pikiran pokok yang berbeda-beda', 'berurutan dan saling berhubungan', 'tanpa tanda titik di akhir'],
     jawaban: 2,
   },
   {
-    gambar: '🦉🌙',
+    gambar: '📖📝',
     bacaan:
       'Burung hantu tidur pada siang hari. Pada malam hari, ia terbang mencari makan. Matanya besar sehingga dapat melihat dalam gelap. Burung hantu memakan tikus dan serangga.',
     pertanyaan: 'Judul yang tepat untuk paragraf di atas adalah ...',
@@ -338,7 +338,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Kalimat lengkap menyebutkan siapa yang melakukan, misalnya "Kakak sedang menggoreng ikan."',
   },
   {
-    gambar: '☁️👕',
+    gambar: '📖🔍',
     bacaan:
       'Sore itu, Galih duduk di teras. Ia melihat awan hitam di langit. "Apakah hujan akan turun?" tanya Galih. Ia segera mengangkat jemuran.',
     pertanyaan: 'Kalimat tanya pada bacaan di atas adalah ...',
@@ -354,7 +354,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Kalimat itu memberi kabar (kalimat berita), jadi diakhiri tanda titik.',
   },
   {
-    gambar: '🧑‍🌾🔤',
+    gambar: '🔤🧐',
     pertanyaan: 'Kata yang seharusnya diawali huruf kapital pada kalimat "Kemarin dimas pergi ke kebun." adalah ...',
     pilihan: ['dimas', 'pergi', 'kebun', 'ke'],
     jawaban: 0,
@@ -371,7 +371,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Kalimat itu menceritakan ayam yang bertelur di kandang.',
   },
   {
-    gambar: '🌅🏰',
+    gambar: '📖🧠',
     bacaan:
       'Liburan lalu, Rafael dan keluarganya pergi ke pantai. Mereka membangun istana pasir. Mereka juga bermain air di tepi laut. Sore harinya, mereka melihat matahari terbenam.',
     pertanyaan: 'Gambar yang sesuai dengan pikiran pokok paragraf di atas adalah ...',
@@ -421,7 +421,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Jumat adalah nama hari, jadi ditulis Jumat.',
   },
   {
-    gambar: '🥕🥬',
+    gambar: '📖🐾',
     bacaan:
       'Dinda memelihara seekor kelinci. Namanya Kapas karena bulunya putih. Kapas suka makan wortel dan sawi. Setiap sore, Dinda mengajaknya bermain di halaman.',
     pertanyaan: 'Hewan yang dibicarakan dalam paragraf di atas adalah ...',
@@ -446,7 +446,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 2,
   },
   {
-    gambar: '🌴🧺',
+    gambar: '🧺👀',
     pertanyaan: 'Kalimat "Pak Made memetik kelapa di kebun." paling cocok dengan gambar ...',
     pilihan: ['Pisang', 'Mangga', 'Nanas', 'Kelapa'],
     ikonPilihan: ['🍌', '🥭', '🍍', '🥥'],
@@ -454,7 +454,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Pak Made memetik kelapa, jadi gambarnya kelapa.',
   },
   {
-    gambar: '🏫🤫',
+    gambar: '🏫👀',
     bacaan:
       'Perpustakaan sekolahku sangat nyaman. Rak-raknya penuh dengan buku cerita. Saat istirahat, banyak siswa datang untuk membaca. Penjaga perpustakaan meminta kami membaca dengan tenang.',
     pertanyaan: 'Gambar yang cocok dengan paragraf di atas adalah ...',
@@ -467,20 +467,20 @@ export const TAMBAHAN: Soal[] = [
   // ───────────── Benar atau salah ─────────────
   {
     jenis: 'benarSalah',
-    gambar: '❓',
+    gambar: '🤔',
     pertanyaan: 'Kalimat tanya diakhiri dengan tanda tanya (?).',
     jawaban: true,
   },
   {
     jenis: 'benarSalah',
-    gambar: '🪟❗',
+    gambar: '🪟💬',
     pertanyaan: 'Kalimat "Tolong tutup jendela itu!" adalah kalimat perintah.',
     jawaban: true,
     pembahasan: 'Kalimat itu meminta orang lain melakukan sesuatu, yaitu menutup jendela.',
   },
   {
     jenis: 'benarSalah',
-    gambar: '📅🔠',
+    gambar: '📅✏️',
     pertanyaan: 'Nama hari, seperti Senin dan Selasa, diawali huruf kapital.',
     jawaban: true,
   },
@@ -531,7 +531,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🐄🥛',
+    gambar: '📖🤔',
     bacaan:
       'Pak Rahmat memelihara tiga ekor sapi. Setiap pagi, ia memerah susu sapi-sapinya. Susu itu dijual ke warung di desa. Siang hari, ia mencari rumput untuk makanan sapi.',
     pertanyaan: 'Pikiran pokok paragraf di atas adalah sapi-sapi peliharaan Pak Rahmat.',
@@ -552,27 +552,27 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🪑🧩',
+    gambar: '🪑🔎',
     pertanyaan: 'Rangkaian kata "Di bawah meja itu" belum menjadi kalimat yang lengkap.',
     jawaban: true,
     pembahasan: 'Rangkaian kata itu belum menyebutkan apa yang ada atau terjadi di bawah meja.',
   },
   {
     jenis: 'benarSalah',
-    gambar: '↩️📄',
+    gambar: '📄✏️',
     pertanyaan: 'Paragraf baru ditulis mulai dari baris baru.',
     jawaban: true,
   },
   {
     jenis: 'benarSalah',
-    gambar: '👩‍🏫❓',
+    gambar: '👩‍🏫🔎',
     pertanyaan: 'Kalimat "Siapa nama gurumu." sudah benar tanda bacanya.',
     jawaban: false,
     pembahasan: 'Kalimat itu menanyakan sesuatu, jadi harus diakhiri tanda tanya: Siapa nama gurumu?',
   },
   {
     jenis: 'benarSalah',
-    gambar: '👦🔡',
+    gambar: '👦✏️',
     pertanyaan: 'Nama orang boleh ditulis dengan huruf kecil, misalnya "budi".',
     jawaban: false,
     pembahasan: 'Nama orang selalu diawali huruf kapital: Budi.',
@@ -586,7 +586,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '❗❓',
+    gambar: '🗣️🤔',
     pertanyaan: 'Kalimat perintah diakhiri dengan tanda tanya.',
     jawaban: false,
     pembahasan: 'Kalimat perintah diakhiri tanda seru (!). Tanda tanya untuk kalimat tanya.',
@@ -600,7 +600,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '📰☕',
+    gambar: '☕🤔',
     pertanyaan: 'Kalimat "Ayah membaca koran di teras." adalah kalimat tanya.',
     jawaban: false,
     pembahasan: 'Kalimat itu memberi kabar dan diakhiri titik, jadi termasuk kalimat berita.',
@@ -614,7 +614,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '👜🧩',
+    gambar: '👜🔎',
     pertanyaan: 'Rangkaian kata "tas merah milik" sudah menjadi kalimat yang lengkap.',
     jawaban: false,
     pembahasan: 'Artinya belum lengkap, tidak diawali huruf kapital, dan tidak diakhiri tanda titik.',
@@ -649,7 +649,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🌻🪴',
+    gambar: '📖🧐',
     bacaan:
       'Sinta senang berkebun. Ia menanam bunga matahari di pot. Setiap sore, ia menyiram bunganya. Sekarang, bunga itu sudah mekar.',
     pertanyaan: 'Pikiran pokok paragraf di atas adalah permainan bola.',
@@ -665,7 +665,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🌋🔠',
+    gambar: '🌋✏️',
     pertanyaan: 'Penulisan "Gunung Rinjani" salah karena kata "Gunung" harus ditulis dengan huruf kecil.',
     jawaban: false,
     pembahasan: '"Gunung Rinjani" sudah benar. Kata "Gunung" adalah bagian dari nama geografi.',
@@ -674,7 +674,7 @@ export const TAMBAHAN: Soal[] = [
   // ───────────── Isian ─────────────
   {
     jenis: 'isian',
-    gambar: '📢❗',
+    gambar: '📢✏️',
     pertanyaan: 'Kalimat yang berisi perintah diakhiri dengan tanda ....',
     jawaban: ['seru', 'tanda seru'],
     petunjuk: 'Ketik nama tandanya',
@@ -688,7 +688,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '↩️📝',
+    gambar: '📝🤔',
     pertanyaan: 'Paragraf ditulis mulai dari baris yang ....',
     jawaban: ['baru'],
     petunjuk: 'Ketik satu kata',
@@ -702,7 +702,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '👧🔠',
+    gambar: '👧✏️',
     pertanyaan: 'Huruf pertama pada nama orang ditulis dengan huruf ....',
     jawaban: ['kapital', 'besar', 'huruf kapital', 'huruf besar'],
     petunjuk: 'Ketik satu kata',
@@ -727,7 +727,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '🥛🌅',
+    gambar: '👧🌅',
     pertanyaan: 'Lengkapi kalimat ini: "Dina .... air putih setiap bangun tidur."',
     jawaban: ['minum', 'meminum'],
     petunjuk: 'Ketik satu kata',
@@ -763,14 +763,14 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '📰📣',
+    gambar: '💬✏️',
     pertanyaan: 'Kalimat yang memberi kabar atau informasi disebut kalimat ....',
     jawaban: ['berita', 'pernyataan'],
     petunjuk: 'Ketik satu kata',
   },
   {
     jenis: 'isian',
-    gambar: '👉🧹',
+    gambar: '🧹💬',
     pertanyaan: 'Kalimat yang menyuruh orang lain melakukan sesuatu disebut kalimat ....',
     jawaban: ['perintah', 'suruhan'],
     petunjuk: 'Ketik satu kata',
@@ -816,7 +816,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '🚲💪',
+    gambar: '📖🧠',
     bacaan:
       'Sepeda adalah kendaraan yang menyehatkan. Sepeda tidak mengeluarkan asap. Orang yang bersepeda menggerakkan kakinya sehingga tubuhnya bugar. Karena itu, banyak orang senang bersepeda.',
     pertanyaan: 'Paragraf di atas membahas tentang ....',
@@ -825,7 +825,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '📅🔠',
+    gambar: '🔠🤔',
     pertanyaan: 'Kata "Senin" diawali huruf kapital karena kata itu adalah nama ....',
     jawaban: ['hari'],
     petunjuk: 'Ketik satu kata',
@@ -996,7 +996,7 @@ export const TAMBAHAN: Soal[] = [
   // ───────────── Urutkan ─────────────
   {
     jenis: 'urutkan',
-    gambar: '⏰🏫',
+    gambar: '👧📝',
     pertanyaan: 'Urutkan kalimat-kalimat ini menjadi paragraf yang runtut!',
     langkah: [
       'Rani bangun pukul lima pagi.',
@@ -1007,7 +1007,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '🌱🪴',
+    gambar: '🫘🔢',
     gerak: 'geser',
     pertanyaan: 'Urutkan langkah menanam biji kacang ini dengan benar!',
     langkah: [
@@ -1041,7 +1041,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '🌧️🌈',
+    gambar: '🔢🧩',
     pertanyaan: 'Urutkan kalimat-kalimat ini menjadi paragraf yang runtut!',
     langkah: [
       'Langit tiba-tiba menjadi gelap.',
@@ -1051,7 +1051,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '🇮🇩🏫',
+    gambar: '🇮🇩🔢',
     pertanyaan: 'Urutkan kalimat-kalimat ini menjadi paragraf yang runtut!',
     langkah: [
       'Senin pagi, semua siswa berbaris di lapangan.',
@@ -1084,7 +1084,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '🐛🦋',
+    gambar: '🔢🌿',
     gerak: 'melayang',
     pertanyaan: 'Urutkan kalimat-kalimat ini menjadi paragraf yang runtut!',
     langkah: [
@@ -1107,7 +1107,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '⛺🔥',
+    gambar: '🎒🔢',
     pertanyaan: 'Urutkan kalimat-kalimat ini menjadi paragraf yang runtut!',
     langkah: [
       'Sabtu pagi, regu Pramuka tiba di bumi perkemahan.',
@@ -1118,7 +1118,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '🔔🧹',
+    gambar: '🏫🔢',
     pertanyaan: 'Urutkan kalimat-kalimat ini menjadi paragraf yang runtut!',
     langkah: [
       'Bel pulang sekolah berbunyi.',
@@ -1129,7 +1129,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '🍉🍧',
+    gambar: '🥣🔢',
     pertanyaan: 'Urutkan langkah membuat es buah ini dengan benar!',
     langkah: [
       'Potong buah-buahan kecil-kecil.',
@@ -1140,7 +1140,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '🌾🍚',
+    gambar: '👨‍🌾🔢',
     pertanyaan: 'Urutkan kalimat-kalimat ini menjadi paragraf yang runtut!',
     langkah: [
       'Padi di sawah sudah menguning.',
@@ -1151,7 +1151,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '🐷🚲',
+    gambar: '👧🔢',
     pertanyaan: 'Urutkan kalimat-kalimat ini menjadi paragraf yang runtut!',
     langkah: [
       'Andini ingin membeli sepeda baru.',
@@ -1296,7 +1296,7 @@ export const TAMBAHAN: Soal[] = [
   // ───────────── Temukan kesalahan ─────────────
   {
     jenis: 'ketuk',
-    gambar: '🏖️📅',
+    gambar: '🏖️🔎',
     pertanyaan: 'Ketuk kata yang seharusnya diawali huruf kapital!',
     kalimat: 'Pada hari minggu, kami pergi ke pantai.',
     salah: 2,
@@ -1305,7 +1305,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🎂🗓️',
+    gambar: '🎂🔎',
     pertanyaan: 'Ketuk kata yang seharusnya diawali huruf kapital!',
     kalimat: 'Raka lahir pada bulan agustus.',
     salah: 4,
@@ -1313,7 +1313,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🌋🥾',
+    gambar: '🥾🔎',
     pertanyaan: 'Ketuk kata yang seharusnya diawali huruf kapital!',
     kalimat: 'Kami mendaki Gunung bromo saat liburan.',
     salah: 3,
@@ -1322,7 +1322,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🏞️🚤',
+    gambar: '🚤👀',
     pertanyaan: 'Ketuk kata yang seharusnya diawali huruf kapital!',
     kalimat: 'Sungai musi mengalir melewati Palembang.',
     salah: 1,
@@ -1330,7 +1330,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🎖️🏙️',
+    gambar: '🔎✏️',
     pertanyaan: 'Ketuk kata yang seharusnya diawali huruf kapital!',
     kalimat: 'Surabaya dijuluki kota Pahlawan.',
     salah: 2,
@@ -1339,7 +1339,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🏝️🌺',
+    gambar: '🌺🔎',
     pertanyaan: 'Ketuk kata yang seharusnya diawali huruf kapital!',
     kalimat: 'Bali sering disebut Pulau dewata.',
     salah: 4,
@@ -1347,7 +1347,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '📖⛪',
+    gambar: '⛪🔎',
     pertanyaan: 'Ketuk nama kitab suci yang seharusnya diawali huruf kapital!',
     kalimat: 'Setiap hari Minggu, Maria membaca alkitab di gereja.',
     salah: 5,
@@ -1400,7 +1400,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🏞️⛵',
+    gambar: '⛵🔎',
     pertanyaan: 'Ketuk kata yang seharusnya diawali huruf kapital!',
     kalimat: 'Kami berlibur ke Danau toba bersama Ayah.',
     salah: 4,
@@ -1417,7 +1417,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🏝️📏',
+    gambar: '📏🔎',
     pertanyaan: 'Ketuk kata yang ejaannya tidak baku!',
     kalimat: 'Paman pernah tinggal di Pulau Sumatera.',
     salah: 5,
@@ -1461,7 +1461,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🛕📸',
+    gambar: '📸👀',
     pertanyaan: 'Ketuk kata yang seharusnya diawali huruf kapital!',
     kalimat: 'Kami mengunjungi Candi borobudur di Magelang.',
     salah: 3,

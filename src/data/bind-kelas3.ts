@@ -31,13 +31,13 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'benarSalah',
-        gambar: '🚿🏠',
+        gambar: '🕌📝',
         pertanyaan: 'Sebelum berangkat ke masjid, sebaiknya kita berwudu di rumah.',
         jawaban: true,
         pembahasan: 'Rasulullah mencontohkan berwudu dari rumah, lalu berjalan ke masjid.',
       },
       {
-        gambar: '🚶‍♂️🕌',
+        gambar: '🕌👂',
         gerak: 'geser',
         pertanyaan: 'Zaid mendengar iqamah saat masih di jalan menuju masjid. Apa yang sebaiknya Zaid lakukan?',
         pilihan: ['Berlari secepat-cepatnya', 'Tetap berjalan dengan tenang', 'Pulang lagi ke rumah', 'Berteriak memanggil imam'],
@@ -64,13 +64,13 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'isian',
-        gambar: '🤲🕌',
+        gambar: '🤲✨',
         pertanyaan: 'Salat sunah dua rakaat saat baru masuk masjid disebut salat tahiyatul ....',
         jawaban: ['masjid'],
         petunjuk: 'Ketik satu kata',
       },
       {
-        gambar: '🤫📿',
+        gambar: '🕌🤔',
         pertanyaan: 'Selama berada di dalam masjid, sikap yang BAIK adalah ...',
         pilihan: ['berlari-lari di saf', 'berzikir dan tidak membuat gaduh', 'bermain kejar-kejaran', 'berteriak memanggil teman'],
         jawaban: 1,
@@ -89,7 +89,7 @@ export const MODUL_BIND_3: Modul[] = [
         jawaban: 1,
       },
       {
-        gambar: '🚌🙇',
+        gambar: '🚌🤔',
         pertanyaan: 'Saat salat di atas kendaraan, gerakan sujud dibuat ...',
         pilihan: ['lebih tinggi daripada rukuk', 'sama dengan rukuk', 'lebih rendah daripada rukuk', 'tidak perlu dilakukan'],
         jawaban: 2,
@@ -130,7 +130,7 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'isian',
-        gambar: '🎵📈',
+        gambar: '🗣️📖',
         pertanyaan: 'Tinggi rendahnya suara saat kita membaca disebut ....',
         jawaban: ['intonasi'],
         petunjuk: 'Ketik satu kata',
@@ -149,7 +149,7 @@ export const MODUL_BIND_3: Modul[] = [
         jawaban: 1,
       },
       {
-        gambar: '📚🤫',
+        gambar: '📚🤔',
         pertanyaan: 'Di perpustakaan, sikap yang tepat adalah ...',
         pilihan: [
           'bercanda dengan suara keras',
@@ -160,7 +160,7 @@ export const MODUL_BIND_3: Modul[] = [
         jawaban: 1,
       },
       {
-        gambar: '🚌👵💺',
+        gambar: '🚌👵',
         pertanyaan: 'Di dalam bus yang penuh, ada seorang nenek berdiri. Apa yang sebaiknya kamu lakukan?',
         pilihan: ['Pura-pura tidur', 'Memberikan tempat dudukmu kepadanya', 'Menyuruhnya turun', 'Tetap bermain gim'],
         jawaban: 1,
@@ -214,7 +214,7 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'ketuk',
-        gambar: '🔤🏙️',
+        gambar: '🔤🔎',
         pertanyaan: 'Ketuk kata yang seharusnya diawali huruf kapital!',
         kalimat: 'Rina tinggal di kota bandung.',
         salah: 4,
@@ -234,7 +234,7 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'ketuk',
-        gambar: '🏝️',
+        gambar: '🔤✏️',
         pertanyaan: 'Ketuk kata yang seharusnya diawali huruf kapital!',
         kalimat: 'Kakek tinggal di Pulau lombok.',
         salah: 4,
@@ -256,13 +256,13 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'benarSalah',
-        gambar: '🚆⏺️',
+        gambar: '✏️📄',
         pertanyaan: 'Kalimat berita diakhiri dengan tanda titik (.).',
         jawaban: true,
       },
       {
         jenis: 'isian',
-        gambar: '❓👵',
+        gambar: '✏️👵',
         pertanyaan: 'Kalimat "Kapan kita berangkat ke rumah Nenek" diakhiri tanda ....',
         jawaban: ['tanya', 'tanda tanya', '?'],
         petunjuk: 'Ketik nama tandanya',
@@ -275,7 +275,7 @@ export const MODUL_BIND_3: Modul[] = [
         jawaban: true,
       },
       {
-        gambar: '🐱💤',
+        gambar: '📖🔎',
         bacaan:
           'Kucingku bernama Moli. Bulunya putih dan lembut. Moli suka tidur di dekat jendela. Setiap pagi, aku memberinya makan.',
         pertanyaan: 'Pikiran pokok paragraf di atas adalah ...',
@@ -285,19 +285,19 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'urutkan',
-        gambar: '🚌🦒🐘',
+        gambar: '📖🔢',
         gerak: 'geser',
         pertanyaan: 'Urutkan kalimat-kalimat ini menjadi paragraf yang runtut!',
         langkah: ['Hari Minggu, kami berangkat naik bus.', 'Kami tiba di kebun binatang pukul delapan.', 'Di sana, kami melihat gajah dan jerapah.', 'Sore harinya, kami pulang dengan gembira.'],
       },
       {
         jenis: 'urutkan',
-        gambar: '🤒🩺💊',
+        gambar: '🧩📝',
         pertanyaan: 'Urutkan kalimat-kalimat ini menjadi paragraf yang runtut!',
         langkah: ['Kakak demam sejak semalam.', 'Ibu mengantar Kakak ke klinik.', 'Dokter memeriksa Kakak.', 'Kakak minum obat lalu beristirahat.'],
       },
       {
-        gambar: '✅🏞️',
+        gambar: '🔤🏞️',
         pertanyaan: 'Kalimat dengan ejaan yang benar adalah ...',
         pilihan: [
           'Kami berlibur ke Yogyakarta, Solo, dan Semarang.',
@@ -325,7 +325,7 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'benarSalah',
-        gambar: '✍️🅰️',
+        gambar: '✍️❓',
         pertanyaan: 'Huruf pertama pada awal kalimat ditulis dengan huruf kecil.',
         jawaban: false,
         pembahasan: 'Awal kalimat selalu ditulis dengan huruf kapital.',
@@ -373,7 +373,7 @@ export const MODUL_BIND_3: Modul[] = [
         ],
       },
       {
-        gambar: '🦸‍♀️',
+        gambar: '👧💭',
         bacaan:
           'Saat ulangan, Bima melirik jawaban teman di sebelahnya. Dina berbisik, "Bima, jangan menyontek. Allah Maha Melihat." Esok harinya, Bima meminta maaf kepada Bu Guru dan berjanji akan belajar sungguh-sungguh.',
         pertanyaan: 'Sifat Dina yang tampak dalam cerita adalah ...',
@@ -383,13 +383,13 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'benarSalah',
-        gambar: '🙏📚',
+        gambar: '📖🤔',
         bacaan: 'Saat ulangan, Bima melirik jawaban teman di sebelahnya. Dina berbisik, "Bima, jangan menyontek. Allah Maha Melihat." Esok harinya, Bima meminta maaf kepada Bu Guru dan berjanji akan belajar sungguh-sungguh.',
         pertanyaan: 'Di akhir cerita, Bima meminta maaf dan berjanji akan belajar sungguh-sungguh.',
         jawaban: true,
       },
       {
-        gambar: '👁️✨',
+        gambar: '📿✨',
         gerak: 'denyut',
         pertanyaan: 'Allah memiliki nama Ar-Raqib. Artinya Allah Maha ...',
         pilihan: ['Pengasih', 'Mengawasi', 'Pemberi Rezeki', 'Pengampun'],
@@ -397,26 +397,26 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'isian',
-        gambar: '👤📖',
+        gambar: '📖❓',
         pertanyaan: 'Pelaku dalam sebuah cerita disebut ....',
         jawaban: ['tokoh'],
         petunjuk: 'Ketik satu kata',
       },
       {
-        gambar: '🤔💭',
+        gambar: '🗨️📝',
         pertanyaan: '"Menurutku, piket kelas membuat kelas bersih dan nyaman." Kalimat itu merupakan ...',
         pilihan: ['saran', 'pendapat', 'pertanyaan', 'salam'],
         jawaban: 1,
         pembahasan: 'Kata "menurutku" menunjukkan pikiran atau pendapat seseorang.',
       },
       {
-        gambar: '💬👉',
+        gambar: '💬🔎',
         pertanyaan: 'Kalimat saran biasanya ditandai dengan kata ...',
         pilihan: ['sebaiknya', 'kemarin', 'mengapa', 'tadi pagi'],
         jawaban: 0,
       },
       {
-        gambar: '📝⚖️',
+        gambar: '📝🤔',
         pertanyaan: 'Pernyataan: "Menyontek boleh asalkan tidak ketahuan." Pendapat yang tepat adalah ...',
         pilihan: [
           'Setuju, karena nilainya jadi bagus',
@@ -441,7 +441,7 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'benarSalah',
-        gambar: '😔🤝',
+        gambar: '😔🤔',
         pertanyaan: 'Jika kita berbuat salah kepada teman, sebaiknya kita diam saja.',
         jawaban: false,
         pembahasan: 'Jika berbuat salah, kita segera meminta maaf.',
@@ -460,7 +460,7 @@ export const MODUL_BIND_3: Modul[] = [
         langkah: ['"Assalamualaikum. Ini Fajar. Bisa bicara dengan Rio?"', '"Waalaikumussalam. Iya, aku Rio."', '"Rio, besok kita kerja kelompok, ya."', '"Baik. Sampai jumpa. Assalamualaikum."'],
       },
       {
-        gambar: '📞👋',
+        gambar: '📞🤔',
         pertanyaan: 'Cara yang sopan untuk MENGAKHIRI percakapan di telepon adalah ...',
         pilihan: [
           'langsung menutup telepon',
@@ -472,7 +472,7 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'benarSalah',
-        gambar: '👧➖👦',
+        gambar: '✏️🔤',
         pertanyaan: 'Tanda hubung (-) dipakai untuk menulis kata ulang, seperti anak-anak.',
         jawaban: true,
       },
@@ -484,7 +484,7 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'ketuk',
-        gambar: '📚🔍',
+        gambar: '✏️🔍',
         pertanyaan: 'Ketuk kata ulang yang penulisannya SALAH!',
         kalimat: 'Adik membaca buku2 cerita.',
         salah: 2,
@@ -507,7 +507,7 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'urutkan',
-        gambar: '🌳🪓🌧️🌊',
+        gambar: '🧩📖',
         gerak: 'goyang',
         pertanyaan: 'Urutkan kalimat cerita gambar seri berikut!',
         langkah: ['Hutan di desa kami lebat dan sungainya jernih.', 'Orang-orang menebang pohon hingga habis.', 'Hutan pun menjadi gundul.', 'Hujan deras turun dan desa kami kebanjiran.'],
@@ -532,7 +532,7 @@ export const MODUL_BIND_3: Modul[] = [
     kuis: [
       {
         jenis: 'isian',
-        gambar: '📩👂',
+        gambar: '👂🗣️',
         pertanyaan: 'Perintah, nasihat, atau permintaan yang disampaikan kepada orang lain disebut ....',
         jawaban: ['pesan'],
         petunjuk: 'Ketik satu kata',
@@ -545,14 +545,14 @@ export const MODUL_BIND_3: Modul[] = [
         jawaban: 1,
       },
       {
-        gambar: '👵❤️',
+        gambar: '🚶‍♂️🤔',
         pertanyaan: 'Uwais segera pulang tanpa menunggu Nabi karena ...',
         pilihan: ['takut tersesat', 'menaati pesan ibunya', 'bekalnya habis', 'tidak suka Madinah'],
         jawaban: 1,
         pembahasan: 'Ibunya berpesan agar Uwais segera pulang. Uwais memilih menaati pesan itu.',
       },
       {
-        gambar: '👕🌧️',
+        gambar: '👩💬',
         bacaan: 'Sebelum berangkat kerja, Ibu berkata, "Nak, nanti siang tolong angkat jemuran kalau hujan, ya."',
         pertanyaan: 'Pesan Ibu dalam bacaan itu adalah ...',
         pilihan: ['membeli makan siang', 'mengangkat jemuran jika hujan', 'menyapu halaman', 'tidur siang'],
@@ -560,7 +560,7 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'urutkan',
-        gambar: '🍉🥣🧊',
+        gambar: '🍧📝',
         pertanyaan: 'Urutkan cara membuat es buah!',
         langkah: ['Cuci buah sampai bersih.', 'Potong-potong buah.', 'Masukkan potongan buah ke mangkuk berisi sirup dan es.', 'Sajikan es buah di gelas.'],
       },
@@ -604,12 +604,12 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'benarSalah',
-        gambar: '📜〰️',
+        gambar: '📜🤔',
         pertanyaan: 'Puisi disusun dalam larik dan bait.',
         jawaban: true,
       },
       {
-        gambar: '🌅👩',
+        gambar: '👩📜',
         gerak: 'denyut',
         bacaan: 'Ibu,\nkasihmu seperti mentari\nhangat menyapa setiap ...\nmembuat hatiku berseri',
         pertanyaan: 'Kata yang paling tepat untuk melengkapi puisi itu adalah ...',
@@ -618,19 +618,19 @@ export const MODUL_BIND_3: Modul[] = [
         pembahasan: 'Mentari menyapa di waktu pagi, dan bunyinya serasi dengan "mentari" dan "berseri".',
       },
       {
-        gambar: '🖼️👀',
+        gambar: '🖼️✏️',
         pertanyaan: 'Langkah pertama menulis puisi berdasarkan gambar adalah ...',
         pilihan: ['mengamati gambar dengan saksama', 'menghapus gambarnya', 'menyalin puisi teman', 'mewarnai gambarnya'],
         jawaban: 0,
       },
       {
         jenis: 'benarSalah',
-        gambar: '📍🏠',
+        gambar: '🔤🤔',
         pertanyaan: 'Kata depan "di" dipakai untuk menunjukkan tempat.',
         jawaban: true,
       },
       {
-        gambar: '⏰📅',
+        gambar: '🔤❓',
         gerak: 'goyang',
         pertanyaan: 'Kata depan "pada" dipakai untuk menunjukkan ...',
         pilihan: ['tempat', 'waktu', 'benda', 'warna'],
@@ -646,7 +646,7 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'isian',
-        gambar: '📖🗓️',
+        gambar: '📖🧕',
         pertanyaan: 'Kami mengaji bersama Ustazah ... hari Sabtu.',
         jawaban: ['pada'],
         petunjuk: 'Ketik kata depan yang tepat',
@@ -654,7 +654,7 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'ketuk',
-        gambar: '🛏️🔍',
+        gambar: '🔤🔍',
         pertanyaan: 'Ketuk kata yang penulisannya SALAH!',
         kalimat: 'Adik tidur dikamar setiap siang.',
         salah: 2,
@@ -662,7 +662,7 @@ export const MODUL_BIND_3: Modul[] = [
         pembahasan: 'Kata depan "di" ditulis terpisah: di kamar.',
       },
       {
-        gambar: '🏃‍♀️🌄',
+        gambar: '🏃‍♀️🤔',
         pertanyaan: 'Kalimat yang menggunakan kata depan dengan tepat adalah ...',
         pilihan: [
           'Kakak berolahraga pada pagi hari.',
@@ -706,7 +706,7 @@ export const MODUL_BIND_3: Modul[] = [
     ],
     kuis: [
       {
-        gambar: '🏹⛰️',
+        gambar: '🏹❓',
         pertanyaan: 'Dalam Perang Uhud, Nabi menempatkan pasukan pemanah di ...',
         pilihan: ['atas Bukit Uhud', 'tepi laut', 'dalam benteng', 'tengah kota Makkah'],
         jawaban: 0,
@@ -731,7 +731,7 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'isian',
-        gambar: '🦁🛡️',
+        gambar: '🛡️⭐',
         pertanyaan: 'Paman Nabi yang gagah berani dan gugur sebagai syuhada dalam Perang Uhud bernama ....',
         jawaban: ['hamzah', 'hamzah bin abdul muthalib', 'hamzah bin abdul mutalib', 'sayyidina hamzah'],
         petunjuk: 'Ketik namanya',
@@ -759,7 +759,7 @@ export const MODUL_BIND_3: Modul[] = [
         ],
       },
       {
-        gambar: '⏰😴🏫',
+        gambar: '😴🏫',
         gerak: 'goyang',
         bacaan: 'Masalah: Fikri sering terlambat masuk sekolah karena bangun kesiangan.',
         pertanyaan: 'Saran yang paling tepat untuk Fikri adalah ...',
@@ -793,7 +793,7 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'ketuk',
-        gambar: '🏡🔍',
+        gambar: '✏️🔎',
         pertanyaan: 'Ketuk kata yang penulisannya SALAH!',
         kalimat: 'Paman pulang kekampung halamannya.',
         salah: 2,
@@ -802,7 +802,7 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'benarSalah',
-        gambar: '👴🔥👧',
+        gambar: '📖🤔',
         pertanyaan: 'Cerita rakyat adalah cerita yang berkembang turun-temurun dan dahulu diceritakan secara lisan.',
         jawaban: true,
       },
@@ -832,7 +832,7 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'isian',
-        gambar: '🎋4️⃣',
+        gambar: '🎋📜',
         pertanyaan: 'Satu bait pantun biasanya terdiri atas ... baris.',
         jawaban: ['4', 'empat'],
         petunjuk: 'Ketik angka atau kata',
@@ -854,7 +854,7 @@ export const MODUL_BIND_3: Modul[] = [
         pembahasan: 'Pantun bersajak a-b-a-b: akhir baris 4 harus berbunyi sama dengan akhir baris 2 (keranjang – senang).',
       },
       {
-        gambar: '🐟🏞️',
+        gambar: '🐟📜',
         bacaan: 'Ikan gabus di dalam kolam,\nkolam jernih di tepi ....\nRajin belajar siang dan malam,\nagar kelak menjadi pandai.',
         pertanyaan: 'Kata yang tepat untuk melengkapi baris kedua adalah ...',
         pilihan: ['sungai', 'sawah', 'desa', 'hutan'],
@@ -869,7 +869,7 @@ export const MODUL_BIND_3: Modul[] = [
       },
       {
         jenis: 'isian',
-        gambar: '🛒🏠',
+        gambar: '👩🧺',
         pertanyaan: 'Ibu baru saja pulang ... pasar membawa sayur.',
         jawaban: ['dari'],
         petunjuk: 'Ketik kata depan yang tepat',

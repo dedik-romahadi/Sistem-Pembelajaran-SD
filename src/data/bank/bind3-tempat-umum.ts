@@ -28,7 +28,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Tiket dibeli di loket. Peron adalah tempat menunggu kereta.',
   },
   {
-    gambar: '📖🧼',
+    gambar: '📖🤔',
     pertanyaan: 'Dodi ingin membaca buku di perpustakaan, tetapi tangannya kotor. Sebaiknya Dodi ...',
     pilihan: ['langsung membuka buku', 'mengelap tangan ke sampul buku', 'membaca sambil makan', 'mencuci tangan lebih dulu'],
     jawaban: 3,
@@ -50,20 +50,20 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 1,
   },
   {
-    gambar: '🏥🤫',
+    gambar: '🏥🤔',
     pertanyaan: 'Di rumah sakit, kita sebaiknya berbicara dengan suara ...',
     pilihan: ['keras sekali', 'lantang', 'pelan', 'nyaring'],
     jawaban: 2,
     pembahasan: 'Suara pelan membuat pasien dapat beristirahat dengan tenang.',
   },
   {
-    gambar: '🛫💺',
+    gambar: '🛫❓',
     pertanyaan: 'Di bandara, tempat penumpang menunggu sebelum naik pesawat disebut ...',
     pilihan: ['peron', 'halte', 'dermaga', 'ruang tunggu'],
     jawaban: 3,
   },
   {
-    gambar: '🧺🤲',
+    gambar: '🧺👩',
     bacaan:
       'Dinda dan ibu tiba di pasar. Sebelum masuk, ibu berhenti sebentar dan membaca doa. Lalu mereka membeli tomat dan cabai di lapak Pak Udin.',
     pertanyaan: 'Apa yang dilakukan ibu sebelum masuk pasar?',
@@ -71,14 +71,14 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 0,
   },
   {
-    gambar: '📖⏸️',
+    gambar: '📖🔤',
     pertanyaan: 'Saat membaca nyaring, bila bertemu tanda koma (,) kita ...',
     pilihan: ['berhenti membaca lama sekali', 'berhenti sebentar, lalu lanjut', 'menaikkan suara seperti bertanya', 'membaca lebih cepat lagi'],
     jawaban: 1,
     pembahasan: 'Tanda koma menandakan jeda pendek. Kita berhenti sebentar, lalu melanjutkan bacaan.',
   },
   {
-    gambar: '❗🗣️',
+    gambar: '🗣️✏️',
     pertanyaan: 'Kalimat yang dibaca dengan nada tegas, seperti perintah atau seruan, diakhiri tanda ...',
     pilihan: ['titik (.)', 'koma (,)', 'seru (!)', 'tanya (?)'],
     jawaban: 2,
@@ -135,7 +135,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 1,
   },
   {
-    gambar: '🚸🦓',
+    gambar: '🪧🤔',
     pertanyaan: 'Rambu bergambar orang berjalan di atas garis-garis putih menunjukkan tempat ...',
     pilihan: ['parkir mobil', 'berhenti bus', 'menyeberang jalan', 'beribadah'],
     jawaban: 2,
@@ -147,7 +147,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 3,
   },
   {
-    gambar: '🏊🚿',
+    gambar: '🏊🤔',
     pertanyaan: 'Di kolam renang umum, sebelum masuk ke kolam kita sebaiknya ...',
     pilihan: ['mandi bilas lebih dulu', 'langsung melompat', 'makan di tepi kolam', 'berlari di tepi kolam'],
     jawaban: 0,
@@ -161,7 +161,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 1,
   },
   {
-    gambar: '💺👴🤰',
+    gambar: '💺🚆',
     pertanyaan: 'Kursi prioritas di kereta diutamakan untuk ...',
     pilihan: ['anak yang ingin bermain gim', 'penumpang yang paling cepat', 'kakek, nenek, dan ibu hamil', 'pedagang yang membawa barang'],
     jawaban: 2,
@@ -199,7 +199,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 3,
   },
   {
-    gambar: '📣🧹',
+    gambar: '📣🏫',
     bacaan:
       'Pengumuman\nBesok, hari Jumat, seluruh siswa kelas 3 bekerja bakti membersihkan musala sekolah. Bawalah sapu atau lap dari rumah.',
     pertanyaan: 'Apa yang harus dibawa siswa?',
@@ -207,7 +207,7 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 0,
   },
   {
-    gambar: '📣👧👦',
+    gambar: '📣📝',
     bacaan:
       'Pengumuman\nBesok, hari Jumat, seluruh siswa kelas 3 bekerja bakti membersihkan musala sekolah. Bawalah sapu atau lap dari rumah.',
     pertanyaan: 'Siapa yang harus ikut kerja bakti?',
@@ -228,7 +228,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Dengan keluar ruangan, Ayah tidak mengganggu orang yang sedang membaca.',
   },
   {
-    gambar: '🐟🧍‍♀️',
+    gambar: '🐟🏪',
     pertanyaan: 'Di pasar, Bu Sari ingin membeli ikan, tetapi banyak pembeli yang datang lebih dulu. Bu Sari sebaiknya ...',
     pilihan: ['menunggu giliran dengan sabar', 'menyerobot ke depan', 'marah kepada penjual', 'mengambil ikan sendiri'],
     jawaban: 0,
@@ -241,7 +241,7 @@ export const TAMBAHAN: Soal[] = [
     pembahasan: 'Menutup mulut saat bersin menjaga orang lain agar tidak tertular penyakit.',
   },
   {
-    gambar: '🚻🚿',
+    gambar: '🚻🤔',
     pertanyaan: 'Setelah memakai toilet umum di terminal, toilet itu sebaiknya ...',
     pilihan: ['dibiarkan kotor', 'dipakai untuk bermain air', 'disiram sampai bersih', 'dicoret-coret dindingnya'],
     jawaban: 2,
@@ -253,14 +253,14 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 3,
   },
   {
-    gambar: '👄🔤',
+    gambar: '📖🔤',
     pertanyaan: 'Dalam membaca nyaring, kata "lafal" berarti ...',
     pilihan: ['cara mengucapkan kata', 'tinggi rendah suara', 'keras lemah suara', 'cepat lambat membaca'],
     jawaban: 0,
     pembahasan: 'Lafal adalah cara kita mengucapkan bunyi kata. Tinggi rendah suara disebut intonasi.',
   },
   {
-    gambar: '🚰🧍‍♂️',
+    gambar: '🚰🕌',
     pertanyaan: 'Saat menunggu giliran berwudu di masjid, sikap yang benar adalah ...',
     pilihan: ['mendorong orang yang berwudu', 'antre dengan tertib', 'bermain air di keran', 'berwudu sambil bercanda'],
     jawaban: 1,
@@ -399,14 +399,14 @@ export const TAMBAHAN: Soal[] = [
     jawaban: 0,
   },
   {
-    gambar: '🕌🔊',
+    gambar: '🕌👂',
     pertanyaan: 'Benda apa yang dipakai muazin agar suara azan terdengar sampai jauh?',
     pilihan: ['Gitar', 'Pengeras suara', 'Terompet', 'Piano'],
     ikonPilihan: ['🎸', '📢', '🎺', '🎹'],
     jawaban: 1,
   },
   {
-    gambar: '🧺🥬',
+    gambar: '🥬🤔',
     pertanyaan: 'Benda apa yang sebaiknya dibawa ke pasar agar tidak memakai banyak kantong plastik?',
     pilihan: ['Payung', 'Koper', 'Tas belanja', 'Kotak pensil'],
     ikonPilihan: ['☂️', '🧳', '🛍️', '✏️'],
@@ -452,7 +452,7 @@ export const TAMBAHAN: Soal[] = [
   // ───────────── Benar atau salah ─────────────
   {
     jenis: 'benarSalah',
-    gambar: '🏫👥',
+    gambar: '🏫🤔',
     pertanyaan: 'Sekolah termasuk tempat umum karena dipakai oleh banyak orang.',
     jawaban: true,
   },
@@ -465,20 +465,20 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '📢👂',
+    gambar: '📢🚆',
     pertanyaan: 'Pengumuman di stasiun perlu didengarkan dengan saksama agar kita tidak salah naik kereta.',
     jawaban: true,
   },
   {
     jenis: 'benarSalah',
-    gambar: '🏁1️⃣',
+    gambar: '🔤🤔',
     pertanyaan: 'Kata "akhirnya" tepat dipakai untuk langkah pertama sebuah petunjuk.',
     jawaban: false,
     pembahasan: 'Langkah pertama memakai kata "pertama" atau "mula-mula". Kata "akhirnya" untuk langkah terakhir.',
   },
   {
     jenis: 'benarSalah',
-    gambar: '📖⏹️',
+    gambar: '📖🗣️',
     pertanyaan: 'Saat membaca nyaring, kita berhenti sejenak ketika bertemu tanda titik.',
     jawaban: true,
   },
@@ -504,7 +504,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🩴✨',
+    gambar: '🩴🕌',
     pertanyaan: 'Sebelum masuk ke ruang salat di masjid, kita melepas alas kaki dan menyusunnya dengan rapi.',
     jawaban: true,
   },
@@ -543,7 +543,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '❗📣',
+    gambar: '❗📖',
     pertanyaan: 'Kalimat yang diakhiri tanda seru (!) dibaca dengan nada tegas.',
     jawaban: true,
   },
@@ -556,7 +556,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🥬😊',
+    gambar: '🥬🏪',
     pertanyaan: 'Menyapa penjual dengan ramah saat berbelanja di pasar termasuk sikap yang baik.',
     jawaban: true,
   },
@@ -582,7 +582,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '➡️🔢',
+    gambar: '📝🔢',
     pertanyaan: 'Kata "kemudian" dan "lalu" dipakai untuk menunjukkan langkah berikutnya.',
     jawaban: true,
   },
@@ -602,7 +602,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '📣🧹',
+    gambar: '📣🤔',
     bacaan: 'Pengumuman\nPerpustakaan sekolah tutup pada hari Rabu karena ada pembersihan rak buku.',
     pertanyaan: 'Perpustakaan sekolah tutup pada hari Rabu karena petugasnya sakit.',
     jawaban: false,
@@ -623,14 +623,14 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '💺🙂',
+    gambar: '💺💬',
     bacaan: 'Salsa: Permisi, Bu. Apakah kursi ini kosong?\nIbu: Ya, silakan duduk, Nak.\nSalsa: Terima kasih, Bu.',
     pertanyaan: 'Salsa bertanya dengan sopan sebelum duduk.',
     jawaban: true,
   },
   {
     jenis: 'benarSalah',
-    gambar: '💺❓',
+    gambar: '💺👧',
     bacaan: 'Salsa: Permisi, Bu. Apakah kursi ini kosong?\nIbu: Ya, silakan duduk, Nak.\nSalsa: Terima kasih, Bu.',
     pertanyaan: 'Salsa langsung duduk tanpa bertanya lebih dulu.',
     jawaban: false,
@@ -638,7 +638,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'benarSalah',
-    gambar: '🚆⚠️',
+    gambar: '🚆🚉',
     pertanyaan: 'Saat kereta akan datang, kita boleh berdiri di depan garis kuning peron.',
     jawaban: false,
     pembahasan: 'Kita berdiri di belakang garis kuning agar aman dari kereta yang datang.',
@@ -667,7 +667,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '🧍🧍🧍',
+    gambar: '🎫🤔',
     pertanyaan: 'Berdiri berbaris untuk menunggu giliran disebut ....',
     jawaban: ['antre', 'mengantre'],
     petunjuk: 'Ketik satu kata baku',
@@ -675,21 +675,21 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '🚪🔁',
+    gambar: '🚪🪧',
     pertanyaan: 'Di gedung ada papan "Pintu Masuk". Pintu untuk ke luar gedung diberi papan "Pintu ...."',
     jawaban: ['keluar'],
     petunjuk: 'Ketik satu kata',
   },
   {
     jenis: 'isian',
-    gambar: '🧎🟩',
+    gambar: '🧎🕌',
     pertanyaan: 'Kain yang dibentangkan sebagai alas untuk salat disebut ....',
     jawaban: ['sajadah'],
     petunjuk: 'Ketik satu kata',
   },
   {
     jenis: 'isian',
-    gambar: '💧🙏',
+    gambar: '🕌🤔',
     pertanyaan: 'Membasuh muka dan tangan, mengusap kepala, lalu membasuh kaki sebelum salat disebut ....',
     jawaban: ['wudu', 'berwudu'],
     petunjuk: 'Ketik satu kata',
@@ -703,7 +703,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '🚏🚌',
+    gambar: '🚌⏳',
     pertanyaan: 'Tempat menunggu bus kota di pinggir jalan disebut ....',
     jawaban: ['halte'],
     petunjuk: 'Ketik satu kata',
@@ -720,7 +720,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '🕌👋',
+    gambar: '🕌🧒',
     pertanyaan: 'Saat bertemu teman di depan masjid, kita mengucapkan ....',
     jawaban: ['salam', 'assalamualaikum', 'asalamualaikum', 'assalamu alaikum', "assalamu'alaikum"],
     petunjuk: 'Ketik satu kata',
@@ -734,14 +734,14 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '❓✏️',
+    gambar: '🚆✏️',
     pertanyaan: 'Kalimat "Kapan kereta itu tiba" harus diakhiri tanda ....',
     jawaban: ['tanya', 'tanda tanya', '?'],
     petunjuk: 'Ketik satu kata',
   },
   {
     jenis: 'isian',
-    gambar: '1️⃣🔢',
+    gambar: '🔤🔢',
     pertanyaan: 'Kata penanda urutan "mula-mula" sama artinya dengan kata ....',
     jawaban: ['pertama', 'pertama-tama', 'awalnya'],
     petunjuk: 'Ketik satu kata',
@@ -755,7 +755,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '📖🗣️',
+    gambar: '📖🧒',
     pertanyaan: 'Membaca dengan suara jelas agar didengar orang lain disebut membaca ....',
     jawaban: ['nyaring'],
     petunjuk: 'Ketik satu kata',
@@ -776,7 +776,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '🚌🧑‍✈️',
+    gambar: '🚌❓',
     pertanyaan: 'Orang yang mengemudikan bus disebut ....',
     jawaban: ['sopir', 'pengemudi'],
     petunjuk: 'Ketik satu kata',
@@ -784,14 +784,14 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'isian',
-    gambar: '🅿️🚗',
+    gambar: '🅿️🪧',
     pertanyaan: 'Rambu berhuruf P besar menunjukkan tempat ....',
     jawaban: ['parkir'],
     petunjuk: 'Ketik satu kata',
   },
   {
     jenis: 'isian',
-    gambar: '📣🕓',
+    gambar: '📣🕌',
     bacaan:
       'Pengumuman\nKepada seluruh jemaah, pengajian anak dimulai pukul 16.00 di serambi masjid. Harap datang tepat waktu.',
     pertanyaan: 'Pengajian anak dimulai pukul ....',
@@ -960,7 +960,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '🚏🚌',
+    gambar: '🚌🔢',
     pertanyaan: 'Urutkan kejadian naik bus kota berikut!',
     langkah: [
       'Menunggu bus di halte.',
@@ -1043,7 +1043,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '🚸👀',
+    gambar: '🚸🔢',
     pertanyaan: 'Urutkan langkah menyeberang jalan di depan sekolah!',
     langkah: [
       'Berdiri di tepi tempat penyeberangan.',
@@ -1065,7 +1065,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'urutkan',
-    gambar: '🚇💳',
+    gambar: '🚇🔢',
     pertanyaan: 'Urutkan langkah naik kereta di stasiun!',
     langkah: [
       'Menempelkan kartu di gerbang masuk.',
@@ -1100,7 +1100,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'pasangkan',
-    gambar: '👩‍⚕️🔗',
+    gambar: '🏢🔗',
     pertanyaan: 'Pasangkan orang dengan tempat kerjanya!',
     pasangan: [
       ['Pustakawan', 'Perpustakaan'],
@@ -1242,7 +1242,7 @@ export const TAMBAHAN: Soal[] = [
   // ───────────── Temukan kesalahan ─────────────
   {
     jenis: 'ketuk',
-    gambar: '🚆🏙️',
+    gambar: '🚆🔤',
     pertanyaan: 'Ketuk kata yang seharusnya diawali huruf kapital!',
     kalimat: 'Kami naik kereta menuju bogor.',
     salah: 4,
@@ -1278,7 +1278,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🧍🎫',
+    gambar: '🎫🔤',
     pertanyaan: 'Ketuk kata yang penulisannya tidak baku!',
     kalimat: 'Kami antri membeli tiket di loket.',
     salah: 1,
@@ -1286,7 +1286,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🕌🧎',
+    gambar: '🕌🔤',
     pertanyaan: 'Ketuk kata yang penulisannya tidak baku!',
     kalimat: 'Ayo kita sholat bersama di masjid!',
     salah: 2,
@@ -1294,7 +1294,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '💊🏥',
+    gambar: '🏥🔤',
     pertanyaan: 'Ketuk kata yang penulisannya tidak baku!',
     kalimat: 'Ibu membeli obat di apotik dekat rumah sakit.',
     salah: 4,
@@ -1310,7 +1310,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '📚🔊',
+    gambar: '📚🔎',
     pertanyaan: 'Ketuk kata yang membuat kalimat ini tidak tepat!',
     kalimat: 'Di perpustakaan, kita membaca buku dengan berisik.',
     salah: 6,
@@ -1319,7 +1319,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '🚸⚠️',
+    gambar: '🚸🔎',
     pertanyaan: 'Ketuk kata yang membuat kalimat ini tidak tepat!',
     kalimat: 'Kita menyeberang jalan di tempat penyeberangan dengan ceroboh.',
     salah: 7,
@@ -1335,7 +1335,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '❓🚆',
+    gambar: '🚆🔎',
     pertanyaan: 'Ketuk kata yang tanda bacanya salah!',
     kalimat: 'Kapan kereta ke Malang berangkat.',
     salah: 4,
@@ -1344,7 +1344,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '⚠️💧',
+    gambar: '🕌💧',
     pertanyaan: 'Ketuk kata yang tanda bacanya salah!',
     kalimat: 'Awas, lantai masjid licin?',
     salah: 3,
@@ -1353,7 +1353,7 @@ export const TAMBAHAN: Soal[] = [
   },
   {
     jenis: 'ketuk',
-    gambar: '✈️🏝️',
+    gambar: '✈️🔤',
     pertanyaan: 'Ketuk kata yang seharusnya diawali huruf kapital!',
     kalimat: 'Pesawat itu mendarat di makassar.',
     salah: 4,

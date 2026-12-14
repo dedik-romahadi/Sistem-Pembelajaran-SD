@@ -19,7 +19,7 @@ export const MODUL_INI: Modul = {
   kuis: [
     // ───────── Pilihan ganda ─────────
     {
-      gambar: '💧✨',
+      gambar: '📖❓',
       pertanyaan: 'Taharah artinya ....',
       pilihan: ['Bersuci', 'Berdoa', 'Berpuasa', 'Bersedekah'],
       jawaban: 0,
@@ -39,13 +39,13 @@ export const MODUL_INI: Modul = {
       jawaban: 2,
     },
     {
-      gambar: '🚿🙂',
+      gambar: '🕌❓',
       pertanyaan: 'Bersuci dengan air yang dilakukan sebelum salat untuk menghilangkan hadas kecil disebut ....',
       pilihan: ['Tayamum', 'Istinja', 'Mandi', 'Wudu'],
       jawaban: 3,
     },
     {
-      gambar: '🪣💧',
+      gambar: '🤔💧',
       pertanyaan: 'Air manakah yang boleh dipakai untuk berwudu?',
       pilihan: ['Air sumur', 'Air teh', 'Air kopi', 'Air sirup'],
       jawaban: 0,
@@ -65,7 +65,7 @@ export const MODUL_INI: Modul = {
       jawaban: 2,
     },
     {
-      gambar: '💧🟤',
+      gambar: '💧❓',
       pertanyaan: 'Air menjadi najis jika terkena najis lalu berubah ....',
       pilihan: ['tempat wadahnya', 'jumlah airnya', 'suhu airnya', 'warna, bau, atau rasanya'],
       jawaban: 3,
@@ -97,7 +97,7 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Lumpur, keringat, dan pasir memang bisa kotor, tetapi bukan najis.',
     },
     {
-      gambar: '🐟🦗',
+      gambar: '🔎❓',
       pertanyaan: 'Bangkai hewan manakah yang tidak najis?',
       pilihan: ['Bangkai ikan', 'Bangkai tikus', 'Bangkai ayam', 'Bangkai kambing'],
       jawaban: 0,
@@ -115,19 +115,19 @@ export const MODUL_INI: Modul = {
       jawaban: 2,
     },
     {
-      gambar: '🟫💦',
+      gambar: '🟫🤔',
       pertanyaan: 'Tanah di halaman terkena air kencing. Cara menyucikannya adalah ....',
       pilihan: ['Ditutup dengan daun', 'Dibiarkan saja', 'Diberi parfum', 'Disiram dengan air'],
       jawaban: 3,
     },
     {
-      gambar: '🥛🏺',
+      gambar: '📖❓',
       pertanyaan: 'Bejana adalah ....',
       pilihan: ['wadah untuk menyimpan air atau makanan', 'tempat untuk salat', 'pakaian untuk salat', 'nama doa'],
       jawaban: 0,
     },
     {
-      gambar: '🥇🍵',
+      gambar: '🍵❓',
       pertanyaan: 'Bejana yang tidak boleh dipakai untuk makan dan minum adalah bejana dari ....',
       pilihan: ['kayu', 'emas dan perak', 'kaca', 'tanah liat'],
       jawaban: 1,
@@ -176,14 +176,14 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '🪨🧻',
+      gambar: '🚽❓',
       pertanyaan: 'Jika tidak ada air, kita boleh beristinja dengan ....',
       pilihan: ['tulang', 'batu atau tisu', 'kotoran hewan yang kering', 'kertas bertuliskan ayat'],
       jawaban: 1,
       pembahasan: 'Beristinja tidak boleh dengan tulang dan kotoran hewan.',
     },
     {
-      gambar: '🏞️🕋',
+      gambar: '🏞️❓',
       pertanyaan: 'Saat buang hajat di tempat terbuka, kita tidak boleh ....',
       pilihan: ['menutup aurat', 'membawa air', 'menghadap atau membelakangi kiblat', 'beristinja'],
       jawaban: 2,
@@ -196,19 +196,19 @@ export const MODUL_INI: Modul = {
       pembahasan: 'Di dalam kamar kecil kita tidak berbicara, termasuk tidak menjawab salam.',
     },
     {
-      gambar: '🌳🚫',
+      gambar: '🔎🤔',
       pertanyaan: 'Tempat manakah yang boleh dipakai untuk buang hajat?',
       pilihan: ['Kamar kecil', 'Jalan yang dilewati orang', 'Bawah pohon yang berbuah', 'Tempat orang berteduh'],
       jawaban: 0,
     },
     {
-      gambar: '🚽⏰',
+      gambar: '🚽🤔',
       pertanyaan: 'Di kamar kecil sebaiknya kita ....',
       pilihan: ['bermain gawai', 'tidak berlama-lama', 'membaca buku cerita', 'bernyanyi'],
       jawaban: 1,
     },
     {
-      gambar: '💭💧',
+      gambar: '❓💧',
       pertanyaan: 'Wudu dimulai dengan niat. Niat dilakukan di dalam ....',
       pilihan: ['buku', 'tas', 'hati', 'kamar'],
       jawaban: 2,
@@ -220,7 +220,7 @@ export const MODUL_INI: Modul = {
       jawaban: 3,
     },
     {
-      gambar: '💪💧',
+      gambar: '🤔💧',
       pertanyaan: 'Saat berwudu, tangan dibasuh sampai ....',
       pilihan: ['siku', 'pergelangan', 'jari saja', 'bahu'],
       jawaban: 0,
@@ -232,19 +232,19 @@ export const MODUL_INI: Modul = {
       jawaban: 1,
     },
     {
-      gambar: '👦💧',
+      gambar: '🧠💧',
       pertanyaan: 'Bagian yang cukup diusap (tidak dibasuh) saat berwudu adalah ....',
       pilihan: ['muka', 'kaki', 'kepala', 'tangan'],
       jawaban: 2,
     },
     {
-      gambar: '🙂💧',
+      gambar: '🔢💧',
       pertanyaan: 'Dalam urutan wudu, setelah berkumur dan menghirup air ke hidung, kita membasuh ....',
       pilihan: ['kaki', 'kepala', 'telinga', 'muka'],
       jawaban: 3,
     },
     {
-      gambar: '💪➡️👦',
+      gambar: '💪➡️❓',
       pertanyaan: 'Dalam urutan wudu, setelah membasuh kedua tangan sampai siku, kita ....',
       pilihan: ['mengusap kepala', 'membasuh kaki', 'berkumur', 'membasuh muka'],
       jawaban: 0,
@@ -268,7 +268,7 @@ export const MODUL_INI: Modul = {
       jawaban: 3,
     },
     {
-      gambar: '🔁💧',
+      gambar: '📖💧',
       pertanyaan: 'Tertib dalam wudu artinya ....',
       pilihan: ['berurutan sesuai tuntunan', 'cepat-cepat', 'boleh dibolak-balik', 'memakai banyak air'],
       jawaban: 0,
@@ -307,7 +307,7 @@ export const MODUL_INI: Modul = {
       jawaban: 1,
     },
     {
-      gambar: '🥾❓',
+      gambar: '📖❓',
       pertanyaan: 'Khuf adalah ....',
       pilihan: ['sejenis sarung', 'peci untuk salat', 'sepatu yang menutupi mata kaki', 'wadah air'],
       jawaban: 2,
@@ -331,25 +331,25 @@ export const MODUL_INI: Modul = {
       jawaban: 1,
     },
     {
-      gambar: '🥾✅',
+      gambar: '🥾🤔',
       pertanyaan: 'Syarat boleh mengusap khuf adalah khuf dipakai saat kita ....',
       pilihan: ['sedang lapar', 'baru bangun tidur', 'sudah dalam keadaan suci', 'akan bermain'],
       jawaban: 2,
     },
     {
-      gambar: '🥾👋',
+      gambar: '🥾❓',
       pertanyaan: 'Hal yang membuat seseorang tidak boleh lagi mengusap khufnya adalah ....',
       pilihan: ['berjalan', 'duduk', 'makan', 'melepas khufnya'],
       jawaban: 3,
     },
     {
-      gambar: '🏜️🙌',
+      gambar: '🙌❓',
       pertanyaan: 'Tayamum dilakukan dengan menggunakan ....',
       pilihan: ['debu atau tanah yang suci', 'air sabun', 'minyak wangi', 'tisu basah'],
       jawaban: 0,
     },
     {
-      gambar: '🙂🤲',
+      gambar: '🧠❓',
       pertanyaan: 'Anggota tubuh yang diusap saat bertayamum adalah ....',
       pilihan: ['kepala dan kaki', 'wajah dan kedua telapak tangan', 'telinga dan leher', 'kaki dan lutut'],
       jawaban: 1,
@@ -374,7 +374,7 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '🏜️💨',
+      gambar: '💨❓',
       pertanyaan: 'Hal yang membatalkan wudu juga membatalkan ....',
       pilihan: ['puasa', 'tayamum', 'zakat', 'sedekah'],
       jawaban: 1,
@@ -386,7 +386,7 @@ export const MODUL_INI: Modul = {
       jawaban: 2,
     },
     {
-      gambar: '🐁💩',
+      gambar: '🔎❓',
       pertanyaan: 'Kotoran hewan manakah yang najis?',
       pilihan: ['Lumpur sawah', 'Daun kering', 'Pasir pantai', 'Kotoran tikus'],
       jawaban: 3,
@@ -450,7 +450,7 @@ export const MODUL_INI: Modul = {
       jawaban: 3,
     },
     {
-      gambar: '🚿💤',
+      gambar: '🚿❓',
       pertanyaan: 'Pilih keadaan yang membatalkan wudu!',
       pilihan: ['Tidur lelap', 'Minum air', 'Membaca buku', 'Berjalan kaki'],
       ikonPilihan: ['😴', '🥤', '📖', '🚶'],
@@ -485,7 +485,7 @@ export const MODUL_INI: Modul = {
       jawaban: 0,
     },
     {
-      gambar: '🚽📿',
+      gambar: '🚽❓',
       pertanyaan: 'Pilih benda yang sebaiknya TIDAK dibawa masuk ke kamar kecil!',
       pilihan: ['Gayung', 'Kertas bertuliskan nama Allah', 'Sabun', 'Handuk'],
       ikonPilihan: ['🪣', '📜', '🧼', '🧺'],
@@ -575,7 +575,7 @@ export const MODUL_INI: Modul = {
     { jenis: 'benarSalah', gambar: '👦💧', pertanyaan: 'Kepala diusap dengan tangan yang basah saat berwudu.', jawaban: true },
     {
       jenis: 'benarSalah',
-      gambar: '🚰💸',
+      gambar: '🚰🤔',
       pertanyaan: 'Berwudu dengan air sebanyak-banyaknya itu lebih baik.',
       jawaban: false,
       pembahasan: 'Kita berwudu dengan air secukupnya dan tidak boros.',
@@ -591,7 +591,7 @@ export const MODUL_INI: Modul = {
     { jenis: 'benarSalah', gambar: '😵💧', pertanyaan: 'Orang yang pingsan, wudunya batal.', jawaban: true },
     {
       jenis: 'benarSalah',
-      gambar: '🔀💧',
+      gambar: '📖💧',
       pertanyaan: 'Wudu yang dicontohkan Rasulullah dimulai dengan membasuh kaki, baru membasuh muka.',
       jawaban: false,
       pembahasan: 'Rasulullah berwudu dengan tertib: membasuh muka dulu, lalu tangan, mengusap kepala, baru membasuh kaki.',
@@ -631,7 +631,7 @@ export const MODUL_INI: Modul = {
     // ───────── Isian ─────────
     {
       jenis: 'isian',
-      gambar: '💧✨',
+      gambar: '📖✏️',
       pertanyaan: 'Taharah dalam bahasa Indonesia artinya ....',
       jawaban: ['bersuci'],
       petunjuk: 'Ketik satu kata',
@@ -659,14 +659,14 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '🐕🟫',
+      gambar: '🐕🍽️',
       pertanyaan: 'Salah satu cucian bekas jilatan anjing memakai air yang dicampur ....',
       jawaban: ['tanah', 'debu'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '🥇🥈',
+      gambar: '🥇❓',
       pertanyaan: 'Bejana dari emas dan .... tidak boleh dipakai untuk makan dan minum.',
       jawaban: ['perak'],
       petunjuk: 'Ketik satu kata',
@@ -694,21 +694,21 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '🕋🚫',
+      gambar: '🏞️❓',
       pertanyaan: 'Saat buang hajat di tempat terbuka, kita tidak menghadap atau membelakangi ....',
       jawaban: ['kiblat', 'kabah', "ka'bah", 'kakbah'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '💭💧',
+      gambar: '✏️💧',
       pertanyaan: 'Wudu diawali dengan .... di dalam hati.',
       jawaban: ['niat', 'berniat'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '💪💧',
+      gambar: '✏️💧',
       pertanyaan: 'Saat berwudu, kedua tangan dibasuh sampai ....',
       jawaban: ['siku'],
       petunjuk: 'Ketik satu kata',
@@ -729,7 +729,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '🔁💧',
+      gambar: '📝💧',
       pertanyaan: 'Mengerjakan wudu secara berurutan disebut ....',
       jawaban: ['tertib'],
       petunjuk: 'Ketik satu kata',
@@ -771,14 +771,14 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'isian',
-      gambar: '🏜️🙂',
+      gambar: '🏜️🔢',
       pertanyaan: 'Saat bertayamum, yang diusap pertama kali adalah ....',
       jawaban: ['wajah', 'muka'],
       petunjuk: 'Ketik satu kata',
     },
     {
       jenis: 'isian',
-      gambar: '🐟❓',
+      gambar: '🌊❓',
       pertanyaan: 'Bangkai hewan yang hidup di air dan tidak najis, misalnya bangkai ....',
       jawaban: ['ikan'],
       petunjuk: 'Ketik satu kata',
@@ -903,7 +903,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'urutkan',
-      gambar: '🙂💪',
+      gambar: '💧🔢',
       pertanyaan: 'Urutkan basuhan wudu berikut!',
       langkah: ['Membasuh muka', 'Membasuh tangan sampai siku', 'Mengusap kepala', 'Membasuh kaki sampai mata kaki'],
     },
@@ -915,19 +915,19 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'urutkan',
-      gambar: '👦👂',
+      gambar: '🧩🔢',
       pertanyaan: 'Urutkan bagian tengah sampai akhir wudu!',
       langkah: ['Membasuh tangan sampai siku', 'Mengusap kepala', 'Mengusap telinga', 'Membasuh kaki'],
     },
     {
       jenis: 'urutkan',
-      gambar: '🦶🤲',
+      gambar: '📝🔢',
       pertanyaan: 'Urutkan akhir wudu!',
       langkah: ['Mengusap kepala dan telinga', 'Membasuh kaki kanan', 'Membasuh kaki kiri', 'Membaca doa setelah wudu'],
     },
     {
       jenis: 'urutkan',
-      gambar: '👄👃',
+      gambar: '💧🧩',
       pertanyaan: 'Urutkan langkah wudu ini!',
       langkah: ['Mencuci kedua telapak tangan', 'Berkumur dan menghirup air ke hidung', 'Membasuh muka', 'Membasuh tangan sampai siku'],
     },
@@ -951,7 +951,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'urutkan',
-      gambar: '🚪🤲',
+      gambar: '🚽🔢',
       pertanyaan: 'Urutkan kegiatan Salma setelah selesai buang air kecil!',
       langkah: ['Beristinja dengan air', 'Keluar dengan kaki kanan', 'Membaca doa keluar kamar kecil'],
     },
@@ -981,7 +981,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'urutkan',
-      gambar: '💧🧎',
+      gambar: '🕌🔢',
       pertanyaan: 'Urutkan persiapan salat!',
       langkah: ['Buang hajat dan beristinja', 'Berwudu', 'Membaca doa setelah wudu', 'Mengerjakan salat'],
     },
@@ -999,7 +999,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'urutkan',
-      gambar: '🟫💦',
+      gambar: '🟫🔢',
       pertanyaan: 'Adik kecil buang air kecil di tanah halaman. Urutkan yang dilakukan Kakak!',
       langkah: ['Melihat tanah bekas kencing', 'Mengambil seember air', 'Menyiram tanah itu dengan air', 'Tanah menjadi suci kembali'],
     },
@@ -1106,7 +1106,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🏜️🔗',
+      gambar: '🧩🔗',
       pertanyaan: 'Pasangkan keadaan dengan cara bersucinya!',
       pasangan: [
         ['Ada air dan badan sehat', 'Berwudu dengan air'],
@@ -1137,7 +1137,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🌊🔗',
+      gambar: '💧🔗',
       pertanyaan: 'Pasangkan sumber air dengan tempatnya!',
       pasangan: [
         ['Air laut', 'Pantai'],
@@ -1169,7 +1169,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '👄🔗',
+      gambar: '🧩🔗',
       pertanyaan: 'Pasangkan bagian tubuh dengan cara menyucikannya saat berwudu!',
       pasangan: [
         ['Mulut', 'Berkumur-kumur'],
@@ -1180,7 +1180,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'pasangkan',
-      gambar: '🚽🔗',
+      gambar: '🎯🔗',
       pertanyaan: 'Pasangkan tempat dengan keterangannya tentang buang hajat!',
       pasangan: [
         ['Kamar kecil', 'Tempat yang tepat untuk buang hajat'],
@@ -1231,7 +1231,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'ketuk',
-      gambar: '🏜️💧',
+      gambar: '🤲❓',
       pertanyaan: 'Ketuk kata yang SALAH tentang alat bertayamum!',
       kalimat: 'Tayamum adalah bersuci dengan memakai sabun.',
       salah: 5,
@@ -1239,7 +1239,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'ketuk',
-      gambar: '☕💧',
+      gambar: '💧❓',
       pertanyaan: 'Ketuk jenis air yang SALAH untuk berwudu!',
       kalimat: 'Kita berwudu dengan air sumur, sungai, atau kopi.',
       salah: 7,
@@ -1280,7 +1280,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'ketuk',
-      gambar: '💭💧',
+      gambar: '🔎💧',
       pertanyaan: 'Ketuk kata yang SALAH tentang tempat niat!',
       kalimat: 'Niat wudu dilakukan di dalam kepala.',
       salah: 5,
@@ -1288,7 +1288,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'ketuk',
-      gambar: '🟤👕',
+      gambar: '🔎👕',
       pertanyaan: 'Ketuk benda yang SALAH disebut najis!',
       kalimat: 'Air kencing dan lumpur termasuk najis.',
       salah: 3,
@@ -1297,7 +1297,7 @@ export const MODUL_INI: Modul = {
     },
     {
       jenis: 'ketuk',
-      gambar: '🐟🦗',
+      gambar: '🔎❓',
       pertanyaan: 'Ketuk nama hewan yang SALAH!',
       kalimat: 'Bangkai ikan dan tikus tidak najis.',
       salah: 3,
