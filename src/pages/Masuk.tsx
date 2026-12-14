@@ -1,12 +1,12 @@
 import { useState, type FormEvent } from 'react'
-import { useLocation, useNavigate } from 'react-router-dom'
+import { Navigate, useLocation, useNavigate } from 'react-router-dom'
 import { DAFTAR_KELAS } from '../data/kurikulum'
 import { useAuth, type Peran } from '../lib/auth'
 import { pesanGalat } from '../lib/pesanGalat'
 import { firebaseAktif } from '../lib/firebase'
 
 export default function Masuk() {
-  const { masuk, daftar, masukDemo } = useAuth()
+  const { profil, masuk, daftar, masukDemo } = useAuth()
   const navigasi = useNavigate()
   // Halaman yang tadi ingin dibuka sebelum diminta masuk.
   const dari = (useLocation().state as { dari?: string } | null)?.dari
@@ -41,6 +41,9 @@ export default function Masuk() {
       setMemproses(false)
     }
   }
+
+  // Pengguna yang sudah masuk tidak perlu melihat formulir ini lagi.
+  if (profil && !memproses) return <Navigate to={dari ?? '/'} replace />
 
   const isianProfil = mode === 'daftar'
   // Di mode demo, guru boleh dipilih agar fitur rapor guru bisa dicoba.

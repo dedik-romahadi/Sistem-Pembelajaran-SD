@@ -39,7 +39,7 @@ function TombolSuara() {
 }
 
 function Kepala() {
-  const { profil, keluar } = useAuth()
+  const { profil, memuat, keluar } = useAuth()
   const { totalBintang, streak } = useProgres()
   const navigasi = useNavigate()
 
@@ -77,7 +77,7 @@ function Kepala() {
               Keluar
             </button>
           </>
-        ) : (
+        ) : memuat ? null : (
           <Link to="/masuk" className="tombol kecil">
             Masuk
           </Link>

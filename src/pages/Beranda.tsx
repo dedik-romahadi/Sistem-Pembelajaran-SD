@@ -17,7 +17,7 @@ function salam() {
 }
 
 export default function Beranda() {
-  const { profil } = useAuth()
+  const { profil, memuat } = useAuth()
   const { bintangModul } = useProgres()
   const siswa = profil?.peran === 'siswa' ? profil : null
   const lihatBintang = !!siswa || profil?.peran === 'ortu'
@@ -44,7 +44,7 @@ export default function Beranda() {
                 ? 'Aku Owi. Pilih kelas, baca materinya, lalu jawab latihan untuk dapat bintang!'
                 : 'Aku Owi. Masuk dulu, ya, lalu pilih kelasmu, baca materinya, dan jawab latihan untuk dapat bintang!'}
           </p>
-          {!profil && (
+          {!profil && !memuat && (
             <Link to="/masuk" className="tombol">
               Masuk Sekarang&nbsp;➜
             </Link>
@@ -77,7 +77,7 @@ export default function Beranda() {
                   ⭐ {b.dapat}/{b.maks}
                 </small>
               )}
-              {!profil && <small className="kunci-kelas">🔒 Masuk dulu</small>}
+              {!profil && !memuat && <small className="kunci-kelas">🔒 Masuk dulu</small>}
               {siswa?.kelas === k.nomor && <span className="pita-kelasku">Kelasku</span>}
             </Link>
           )

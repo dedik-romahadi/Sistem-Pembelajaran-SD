@@ -72,6 +72,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         if (!pengguna) {
           setProfil(null)
         } else {
+          // Selama profil dibaca, anggap masih memuat agar halaman tidak sempat menganggap pengguna tamu.
+          setMemuat(true)
           const ref = fb.doc(fb.db, 'users', pengguna.uid)
           // Offline: pakai salinan profil di cache perangkat.
           const snap = await fb.getDoc(ref).catch(() => fb.getDocFromCache(ref)).catch(() => null)
@@ -121,7 +123,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     memuat,
     async masuk(email, sandi) {
       const fb = await muatFirebase()
-      await fb.signInWithEmailAndPassword(fb.auth, email, sandi)
+      const kred = await fb.signInWithEmailAndPassword(fb.auth, email, sandi)
+      // Baca profil sebelum selesai, supaya halaman berikutnya langsung tahu pengguna sudah masuk.
+      const ref = fb.doc(fb.db, 'users', kred.user.uid)
+      const snap = await fb.getDoc(ref).catch(() => fb.getDocFromCache(ref)).catch(() => null)
+      if (snap?.exists()) setProfil(normalkan(snap.data(), kred.user.uid))
     },
     async daftar(email, sandi, data) {
       // Akun guru tidak bisa dibuat sendiri; peran guru diberikan admin di Firestore.
