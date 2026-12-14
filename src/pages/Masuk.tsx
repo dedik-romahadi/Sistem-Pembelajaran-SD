@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useLocation, useNavigate } from 'react-router-dom'
 import { DAFTAR_KELAS } from '../data/kurikulum'
 import { useAuth, type Peran } from '../lib/auth'
 import { pesanGalat } from '../lib/pesanGalat'
@@ -8,6 +8,8 @@ import { firebaseAktif } from '../lib/firebase'
 export default function Masuk() {
   const { masuk, daftar, masukDemo } = useAuth()
   const navigasi = useNavigate()
+  // Halaman yang tadi ingin dibuka sebelum diminta masuk.
+  const dari = (useLocation().state as { dari?: string } | null)?.dari
   const [mode, setMode] = useState<'masuk' | 'daftar'>(firebaseAktif ? 'masuk' : 'daftar')
   const [email, setEmail] = useState('')
   const [sandi, setSandi] = useState('')
@@ -33,7 +35,7 @@ export default function Masuk() {
       if (!firebaseAktif) masukDemo(data)
       else if (mode === 'masuk') await masuk(email, sandi)
       else await daftar(email, sandi, data)
-      navigasi('/')
+      navigasi(dari ?? '/', { replace: true })
     } catch (err) {
       setGalat(pesanGalat(err))
       setMemproses(false)
@@ -47,6 +49,11 @@ export default function Masuk() {
   return (
     <form className="formulir" onSubmit={(e) => void kirim(e)} aria-busy={memproses}>
       <h1>{mode === 'masuk' ? 'Masuk' : firebaseAktif ? 'Daftar Akun' : 'Masuk (Mode Demo)'}</h1>
+      {dari && (
+        <p className="ajak-masuk">
+          🔒 Masuk dulu, ya, sebelum belajar. Setelah masuk, kamu langsung kembali ke halaman tadi.
+        </p>
+      )}
 
       {firebaseAktif && (
         <>

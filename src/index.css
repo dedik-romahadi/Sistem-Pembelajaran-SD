@@ -2328,3 +2328,18 @@ a.kartu-3d:active {
 .pita-anak.pita-teks {
   display: block;
 }
+
+/* Tamu diminta masuk sebelum belajar. */
+.ajak-masuk {
+  margin: 0;
+  padding: 0.6rem 0.9rem;
+  background: #fffbeb;
+  border: 3px dashed #fcd34d;
+  border-radius: var(--radius);
+  font-weight: 700;
+}
+
+.kunci-kelas {
+  font-weight: 700;
+  opacity: 0.85;
+}

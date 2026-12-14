@@ -15,12 +15,14 @@ Dibangun dengan Vite + React + TypeScript, data akun dan nilai di Firebase, disa
   ditulis sendiri mengikuti cakupan materi kelas 3, bukan disalin dari buku.
 - **Ulangi soal yang salah**: soal yang dijawab salah dicatat dan bisa diulang dari hasil latihan, halaman
   modul, atau halaman mata pelajaran. Dengan akun, daftarnya tersimpan di akun sehingga ikut di semua
-  perangkat (mode tamu/demo: hanya di perangkat itu). Soal yang sudah benar keluar dari daftar;
+  perangkat (mode demo: hanya di perangkat itu). Soal yang sudah benar keluar dari daftar;
   latihan ulang tidak mengubah nilai rapor.
 - **Bacakan teks**: materi dan soal bisa dibacakan dalam bahasa Indonesia (Web Speech API bawaan peramban).
 - **Gamifikasi**: 1–3 bintang per modul (nilai terbaik disimpan), lencana, dan streak hari belajar.
 - **Maskot Owi** (SVG buatan sendiri), tema ceria dengan animasi; menghormati pengaturan *kurangi gerakan*.
 - **Akun tiga peran**: siswa, guru, orang tua (orang tua bisa menghubungkan beberapa anak).
+- **Wajib masuk sebelum belajar**: tamu hanya melihat beranda; halaman kelas, materi, latihan, dan rapor
+  mengarahkan ke halaman Masuk, lalu kembali ke halaman tujuan setelah berhasil masuk.
 - **Rapor & progres**: siswa melihat nilai, bintang, dan lencananya; orang tua melihat nilai anaknya
   di Rapor, dan saat membuka halaman kelas/mapel/modul ikut melihat tanda ✔ dan bintang anak yang dipilih;
   guru melihat rekap semua siswa.

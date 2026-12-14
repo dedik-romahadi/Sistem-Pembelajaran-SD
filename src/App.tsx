@@ -96,11 +96,16 @@ function Memuat() {
   )
 }
 
+// Halaman yang hanya bisa dibuka setelah masuk. Tamu diarahkan ke halaman Masuk,
+// lalu dikembalikan ke halaman tujuannya setelah berhasil masuk.
 function Terlindungi({ children }: { children: ReactNode }) {
   const { profil, memuat } = useAuth()
+  const lokasi = useLocation()
   if (memuat) return <Memuat />
-  return profil ? children : <Navigate to="/masuk" replace />
+  return profil ? children : <Navigate to="/masuk" replace state={{ dari: lokasi.pathname }} />
 }
+
+const lindungi = (halaman: ReactNode) => <Terlindungi>{halaman}</Terlindungi>
 
 function Isi() {
   const lokasi = useLocation()
@@ -114,19 +119,12 @@ function Isi() {
       <Suspense fallback={<Memuat />}>
         <Routes location={lokasi}>
           <Route path="/" element={<Beranda />} />
-          <Route path="/kelas/:kelas" element={<HalamanKelas />} />
-          <Route path="/kelas/:kelas/:mapel" element={<HalamanMapel />} />
-          <Route path="/kelas/:kelas/:mapel/ulang" element={<HalamanUlang />} />
-          <Route path="/modul/:id" element={<HalamanModul />} />
+          <Route path="/kelas/:kelas" element={lindungi(<HalamanKelas />)} />
+          <Route path="/kelas/:kelas/:mapel" element={lindungi(<HalamanMapel />)} />
+          <Route path="/kelas/:kelas/:mapel/ulang" element={lindungi(<HalamanUlang />)} />
+          <Route path="/modul/:id" element={lindungi(<HalamanModul />)} />
           <Route path="/masuk" element={<Masuk />} />
-          <Route
-            path="/rapor"
-            element={
-              <Terlindungi>
-                <Rapor />
-              </Terlindungi>
-            }
-          />
+          <Route path="/rapor" element={lindungi(<Rapor />)} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </Suspense>
