@@ -25,7 +25,7 @@ export const MODUL_INI: Modul = {
     "Buah-buahan (فَاكِهَةٌ) di pasar: تُفَّاحَةٌ (apel), بُرْتُقَالٌ (jeruk), بِطِّيخٌ (semangka), شَمَّامٌ (melon), فَرَاوِلَةٌ (stroberi), dan جَوَافَةٌ (jambu). Untuk membayar kita memakai نُقُودٌ (uang).",
     "Untuk bertanya \"Apakah kamu punya sesuatu?\" kita berkata هَلْ عِنْدَكَ شَيْءٌ؟ kepada laki-laki, dan هَلْ عِنْدَكِ شَيْءٌ؟ kepada perempuan. Kata شَيْءٌ (sesuatu) boleh diganti dengan nama barang, misalnya هَلْ عِنْدَكَ تُفَّاحَةٌ؟",
     "Jika punya, jawablah نَعَمْ، عِنْدِي ... (Ya, aku punya ...). Jika tidak punya, jawablah لَا، لَيْسَ عِنْدِي ... (Tidak, aku tidak punya ...). Boleh ditambah وَلٰكِنْ عِنْدِي ... (tetapi aku punya ...).",
-    "Ungkapan jual beli lainnya: يَا بَائِعُ (wahai penjual), كَمْ ... عِنْدَكَ؟ (berapa ... yang kamu punya?), بِكَمْ هٰذَا؟ (berapa harga ini?), أُرِيْدُ ... (aku ingin ...), طَيِّبٌ (baiklah), تَفَضَّلْ atau تَفَضَّلِي (silakan), شُكْرًا (terima kasih), dan عَفْوًا (sama-sama).",
+    "Ungkapan jual beli lainnya: يَا بَائِعُ (wahai penjual), كَمْ ... عِنْدَكَ؟ (berapa ... yang kamu punya?), كَمْ ثَمَنُ هٰذَا؟ (berapa harga ini?), أُرِيْدُ ... (aku ingin ...), طَيِّبٌ (baiklah), تَفَضَّلْ atau تَفَضَّلِي (silakan), شُكْرًا (terima kasih), dan عَفْوًا (sama-sama).",
     "Bilangan baru: عِشْرُونَ (20), وَاحِدٌ وَعِشْرُونَ (21), اِثْنَانِ وَعِشْرُونَ (22), dan ثَلَاثَةٌ وَعِشْرُونَ (23). Saat berbelanja, ucapkan salam, berbicaralah dengan sopan, dan jangan lupa berterima kasih.",
   ],
   kuis: [
@@ -364,10 +364,10 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: "❓",
-      pertanyaan: "Pertanyaan بِكَمْ هٰذَا؟ artinya ....",
+      pertanyaan: "Pertanyaan كَمْ ثَمَنُ هٰذَا؟ artinya ....",
       pilihan: ["Berapa harga ini?", "Apa ini?", "Apakah kamu punya ini?", "Siapa yang menjual ini?"],
       jawaban: 0,
-      pembahasan: "بِكَمْ dipakai untuk menanyakan harga.",
+      pembahasan: "كَمْ ثَمَنُ ...؟ dipakai untuk menanyakan harga; ثَمَنٌ artinya harga.",
     },
     {
       gambar: "🔤",
@@ -426,7 +426,7 @@ export const MODUL_INI: Modul = {
     {
       gambar: "🍎❓",
       pertanyaan: "Kamu ingin tahu berapa banyak apel yang dimiliki penjual. Kamu bertanya ....",
-      pilihan: ["هَلْ عِنْدَكَ تُفَّاحَةٌ؟", "بِكَمْ هٰذَا؟", "أُرِيْدُ تُفَّاحَةً.", "كَمْ تُفَّاحَةً عِنْدَكَ؟"],
+      pilihan: ["هَلْ عِنْدَكَ تُفَّاحَةٌ؟", "كَمْ ثَمَنُ هٰذَا؟", "أُرِيْدُ تُفَّاحَةً.", "كَمْ تُفَّاحَةً عِنْدَكَ؟"],
       jawaban: 3,
     },
     {
@@ -440,12 +440,12 @@ export const MODUL_INI: Modul = {
       pertanyaan: "Umar ingin menanyakan harga sebuah mainan. Ia bertanya ....",
       pilihan: [
         "هَلْ عِنْدَكَ لُعْبَةٌ؟",
-        "بِكَمْ هٰذِهِ اللُّعْبَةُ؟",
+        "كَمْ ثَمَنُ هٰذِهِ اللُّعْبَةِ؟",
         "أُرِيْدُ لُعْبَةً.",
         "كَمْ لُعْبَةً عِنْدَكَ؟",
       ],
       jawaban: 1,
-      pembahasan: "بِكَمْ menanyakan harga, كَمْ menanyakan jumlah.",
+      pembahasan: "كَمْ ثَمَنُ ...؟ menanyakan harga (ثَمَنٌ artinya harga), sedangkan كَمْ ... عِنْدَكَ؟ menanyakan jumlah.",
     },
     {
       gambar: "🥬👩",
@@ -722,7 +722,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: "💰❓",
-      pertanyaan: "Pembeli bertanya: بِكَمْ هٰذِهِ الْمِظَلَّةُ؟ Benda apa yang ditanyakan harganya?",
+      pertanyaan: "Pembeli bertanya: كَمْ ثَمَنُ هٰذِهِ الْمِظَلَّةِ؟ Benda apa yang ditanyakan harganya?",
       pilihan: ["Mainan", "Keranjang", "Apel", "Payung"],
       ikonPilihan: ["🧸", "🧺", "🍎", "☂️"],
       jawaban: 3,
@@ -914,9 +914,9 @@ export const MODUL_INI: Modul = {
     {
       jenis: "benarSalah",
       gambar: "🎯",
-      pertanyaan: "Pertanyaan بِكَمْ هٰذَا؟ dipakai untuk menanyakan nama barang.",
+      pertanyaan: "Pertanyaan كَمْ ثَمَنُ هٰذَا؟ dipakai untuk menanyakan nama barang.",
       jawaban: false,
-      pembahasan: "بِكَمْ هٰذَا؟ dipakai untuk menanyakan harga barang.",
+      pembahasan: "كَمْ ثَمَنُ هٰذَا؟ dipakai untuk menanyakan harga barang.",
     },
     { jenis: "benarSalah", gambar: "🧩", pertanyaan: "Kata فَرَاوِلَةٌ artinya stroberi.", jawaban: true },
     {
@@ -1408,10 +1408,10 @@ export const MODUL_INI: Modul = {
       pasangan: [
         ["أُرِيْدُ مِظَلَّةً.", "Aku ingin payung."],
         ["كَمْ مِظَلَّةً عِنْدَكَ؟", "Berapa payung yang kamu punya?"],
-        ["بِكَمْ هٰذِهِ الْمِظَلَّةُ؟", "Berapa harga payung ini?"],
+        ["كَمْ ثَمَنُ هٰذِهِ الْمِظَلَّةِ؟", "Berapa harga payung ini?"],
         ["هَلْ عِنْدَكِ مِظَلَّةٌ؟", "Apakah kamu (perempuan) punya payung?"],
       ],
-      pembahasan: "كَمْ menanyakan jumlah, بِكَمْ menanyakan harga.",
+      pembahasan: "كَمْ ... عِنْدَكَ؟ menanyakan jumlah, sedangkan كَمْ ثَمَنُ ...؟ menanyakan harga (ثَمَنٌ artinya harga).",
     },
     {
       jenis: "pasangkan",
@@ -1477,7 +1477,7 @@ export const MODUL_INI: Modul = {
       pertanyaan: "Pasangkan ungkapan dengan artinya!",
       pasangan: [
         ["يَا بَائِعُ", "wahai penjual"],
-        ["بِكَمْ هٰذَا؟", "berapa harga ini?"],
+        ["كَمْ ثَمَنُ هٰذَا؟", "berapa harga ini?"],
         ["وَلٰكِنْ", "tetapi"],
         ["طَيِّبٌ", "baiklah"],
       ],
@@ -1517,7 +1517,7 @@ export const MODUL_INI: Modul = {
       pasangan: [
         ["Apakah kamu punya keranjang?", "هَلْ عِنْدَكَ سَلَّةٌ؟"],
         ["Berapa keranjang yang kamu punya?", "كَمْ سَلَّةً عِنْدَكَ؟"],
-        ["Berapa harga keranjang ini?", "بِكَمْ هٰذِهِ السَّلَّةُ؟"],
+        ["Berapa harga keranjang ini?", "كَمْ ثَمَنُ هٰذِهِ السَّلَّةِ؟"],
         ["Aku ingin keranjang.", "أُرِيْدُ سَلَّةً."],
       ],
     },
