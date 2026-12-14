@@ -796,12 +796,6 @@ a.kartu-3d:active {
   animation: goyang 0.5s ease;
 }
 
-.kosong-mapel {
-  border-style: dashed;
-  box-shadow: 0 7px 0 #cbd5e1;
-  border-color: #cbd5e1;
-}
-
 .bilah-mini {
   height: 8px;
   background: #f1f5f9;

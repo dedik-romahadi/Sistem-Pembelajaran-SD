@@ -8,6 +8,8 @@ import { useProgres } from '../lib/progres'
 export default function HalamanKelas() {
   const { kelas } = useParams()
   const { bintangModul, nilaiModul } = useProgres()
+  // Hanya mapel yang sudah punya modul di kelas ini; mapel tanpa buku tidak ditampilkan.
+  const mapelAda = DAFTAR_MAPEL.filter((m) => (MODUL[`${kelas}-${m.id}`] ?? []).length > 0)
   return (
     <>
       <p className="remah">
@@ -18,8 +20,9 @@ export default function HalamanKelas() {
         <h1>Kelas {kelas}</h1>
         <p>Mau belajar apa hari ini?</p>
       </OwiBicara>
+      {mapelAda.length === 0 && <p className="kosong">Materi untuk kelas ini sedang disiapkan. Coba lagi nanti, ya!</p>}
       <div className="kisi kisi-mapel">
-        {DAFTAR_MAPEL.map((m, i) => {
+        {mapelAda.map((m, i) => {
           const daftar = MODUL[`${kelas}-${m.id}`] ?? []
           const dapat = daftar.reduce((s, d) => s + bintangModul(d.id), 0)
           const selesai = daftar.filter((d) => nilaiModul(d.id)).length
@@ -27,23 +30,19 @@ export default function HalamanKelas() {
             <Link
               key={m.id}
               to={`/kelas/${kelas}/${m.id}`}
-              className={`kartu kartu-3d kartu-mapel ${daftar.length ? '' : 'kosong-mapel'}`}
+              className="kartu kartu-3d kartu-mapel"
               style={{ '--warna': m.warna, animationDelay: `${i * 60}ms` } as CSSProperties}
             >
               <span className="ikon-mapel">{m.ikon}</span>
               <strong>{m.nama}</strong>
               <small>
-                {daftar.length === 0
-                  ? 'Segera hadir'
-                  : selesai
+                {selesai
                     ? `${selesai} dari ${daftar.length} modul selesai`
                     : `${daftar.length} modul`}
               </small>
-              {daftar.length > 0 && (
-                <div className="bilah-mini" aria-label={`${dapat} dari ${daftar.length * 3} bintang`}>
-                  <div style={{ width: `${(dapat / (daftar.length * 3)) * 100}%` }} />
-                </div>
-              )}
+              <div className="bilah-mini" aria-label={`${dapat} dari ${daftar.length * 3} bintang`}>
+                <div style={{ width: `${(dapat / (daftar.length * 3)) * 100}%` }} />
+              </div>
             </Link>
           )
         })}
