@@ -1,4 +1,5 @@
 import type { CSSProperties } from 'react'
+import type { Soal } from '../data/kurikulum'
 import { useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { Bintang } from '../components/Bintang'
@@ -8,6 +9,7 @@ import { PilihAnak } from '../components/PilihAnak'
 import { TombolBaca } from '../components/TombolBaca'
 import { cariModul } from '../data/kurikulum'
 import { catatJawaban, useSoalSalah } from '../lib/ulang'
+import { catatPaket, modulBerpaket, pilihPaket, SOAL_PER_LATIHAN } from '../lib/paket'
 import { useAuth } from '../lib/auth'
 import { useProgres } from '../lib/progres'
 import { bunyi } from '../lib/suara'
@@ -19,6 +21,7 @@ export default function HalamanModul() {
   const ortu = profil?.peran === 'ortu'
   const navigasi = useNavigate()
   const [mulai, setMulai] = useState<'penuh' | 'ulang' | null>(null)
+  const [paket, setPaket] = useState<Soal[]>([])
   const idSalah = useSoalSalah()
   const data = id ? cariModul(id) : null
 
@@ -27,6 +30,15 @@ export default function HalamanModul() {
   const terbaik = bintangModul(modul.id)
   const nilai = nilaiModul(modul.id)
   const soalSalah = modul.kuis.filter((s) => s.id && idSalah.includes(s.id))
+  const berpaket = modulBerpaket(modul)
+  const jumlahSoal = Math.min(modul.kuis.length, SOAL_PER_LATIHAN)
+
+  // Ambil paket soal baru (berbeda dari latihan sebelumnya) dan catat agar tidak terulang berikutnya.
+  function paketBaru() {
+    const p = pilihPaket(modul, profil?.uid, profil?.soalTerakhir?.[modul.id])
+    catatPaket(modul.id, p, profil?.uid, profil?.peran === 'siswa')
+    return p
+  }
 
   async function simpan(skor: number): Promise<string> {
     if (profil?.peran !== 'siswa') {
@@ -38,7 +50,7 @@ export default function HalamanModul() {
       kelas,
       modulId: modul.id,
       skor,
-      total: modul.kuis.length,
+      total: jumlahSoal,
       waktu: Date.now(),
     })
     if (!r.terbaikBaru) return 'Nilai terbaikmu sebelumnya tetap disimpan. Ayo coba lagi!'
@@ -74,7 +86,8 @@ export default function HalamanModul() {
         {mulai ? (
           <Kuis
             key={mulai}
-            soal={mulai === 'ulang' ? soalSalah : modul.kuis}
+            soal={mulai === 'ulang' ? soalSalah : paket}
+            ambilSoalBaru={mulai === 'penuh' && berpaket ? paketBaru : undefined}
             onSelesai={mulai === 'penuh' ? simpan : undefined}
             onJawab={(s, benar) => s.id && catatJawaban(profil?.uid, s.id, benar)}
             onKembali={() => navigasi(`/kelas/${kelas}/${mapel.id}`)}
@@ -84,7 +97,9 @@ export default function HalamanModul() {
             <OwiBicara suasana="semangat" ukuran={90}>
               <h2>✏️ Latihan</h2>
               <p>
-                Ada {modul.kuis.length} soal. Jawab satu per satu, ya!
+                {berpaket
+                  ? `Setiap latihan berisi ${jumlahSoal} soal yang dipilih acak dari ${modul.kuis.length} soal. Kalau mengulang, soalnya berganti!`
+                  : `Ada ${modul.kuis.length} soal. Jawab satu per satu, ya!`}
               </p>
               {nilai && (
                 <p className="lencana-selesai">
@@ -100,6 +115,7 @@ export default function HalamanModul() {
                 className="tombol tombol-besar"
                 onClick={() => {
                   bunyi('klik')
+                  setPaket(paketBaru())
                   setMulai('penuh')
                 }}
               >

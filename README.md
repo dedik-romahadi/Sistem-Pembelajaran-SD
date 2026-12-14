@@ -10,9 +10,15 @@ Dibangun dengan Vite + React + TypeScript, data akun dan nilai di Firebase, disa
   efek bunyi, dan konfeti saat nilai sempurna.
 - **Delapan jenis soal**: pilihan ganda, pilih gambar, benar atau salah, isian singkat, susun kata,
   urutkan kalimat/langkah, pasangkan, dan temukan kesalahan; setiap soal punya ilustrasi beranimasi.
-- **Bank soal Bahasa Indonesia Kelas 3**: 100 soal dalam 5 modul (adab di tempat umum, kalimat dan ejaan,
-  tokoh cerita dan pendapat, berbakti dan fabel, peristiwa dan pantun). Soal, cerita, puisi, dan pantun
-  ditulis sendiri mengikuti cakupan materi kelas 3, bukan disalin dari buku.
+- **Bank soal Bahasa Indonesia Kelas 3**: 1.000 soal dalam 5 modul, 200 soal per modul (adab di tempat
+  umum, kalimat dan ejaan, tokoh cerita dan pendapat, berbakti dan fabel, peristiwa dan pantun). Soal,
+  cerita, puisi, dan pantun ditulis sendiri mengikuti cakupan materi kelas 3, bukan disalin dari buku.
+  20 soal pertama ada di `src/data/bind-kelas3.ts`, 180 soal tambahan per modul di `src/data/bank/`.
+  Periksa format, sebaran jenis, dan soal kembar dengan `node scripts/cek-soal.ts [nama-bab]`.
+- **Latihan selalu berganti soal**: modul yang punya lebih dari 20 soal menampilkan 20 soal acak setiap
+  latihan. Soal dari latihan sebelumnya tidak dipakai lagi dan soal yang paling jarang muncul didahulukan,
+  sehingga 10 latihan berturut-turut menampilkan seluruh 200 soal. Paket terakhir disimpan di perangkat
+  dan, untuk siswa, di akun (`soalTerakhir`), jadi tetap berganti walau pindah perangkat.
 - **Ulangi soal yang salah**: soal yang dijawab salah dicatat dan bisa diulang dari hasil latihan, halaman
   modul, atau halaman mata pelajaran. Dengan akun, daftarnya tersimpan di akun sehingga ikut di semua
   perangkat (mode demo: hanya di perangkat itu). Soal yang sudah benar keluar dari daftar;
@@ -74,7 +80,7 @@ Semua materi ada di [`src/data/kurikulum.ts`](src/data/kurikulum.ts). Tambahkan 
 
 | Koleksi | Dokumen | Isi |
 |---|---|---|
-| `users` | `{uid}` | `nama`, `peran` (`siswa`/`guru`/`ortu`), `kelas`, `anakUids` (kode siswa anak, maks. 10), `streakHari`, `streakTerakhir`, `soalSalah` (id soal yang terakhir dijawab salah) |
+| `users` | `{uid}` | `nama`, `peran` (`siswa`/`guru`/`ortu`), `kelas`, `anakUids` (kode siswa anak, maks. 10), `streakHari`, `streakTerakhir`, `soalSalah` (id soal yang terakhir dijawab salah), `soalTerakhir` (per modul: id soal paket latihan terakhir) |
 | `hasil` | `{uid}_{modulId}` | nilai **terbaik** per modul: `uid`, `nama`, `kelas`, `modulId`, `skor`, `total`, `waktu` |
 
 Jangan menyimpan data pribadi siswa di repositori ini; repo bersifat publik.

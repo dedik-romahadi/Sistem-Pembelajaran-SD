@@ -130,9 +130,11 @@ type Props = {
   onJawab?: (soal: Soal, benar: boolean) => void
   onKembali: () => void
   labelKembali?: string
+  // Bila ada, "Latihan Lagi" mengambil paket soal baru (bank soal besar) alih-alih mengulang soal yang sama.
+  ambilSoalBaru?: () => Soal[]
 }
 
-export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚 Pilih Modul Lain' }: Props) {
+export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚 Pilih Modul Lain', ambilSoalBaru }: Props) {
   const [daftar, setDaftar] = useState(soal)
   const [modeUlang, setModeUlang] = useState(!onSelesai)
   const [indeks, setIndeks] = useState(0)
@@ -251,8 +253,11 @@ export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚
               🔁 Ulangi {salahRun.length} Soal yang Salah
             </button>
           )}
-          <button className="tombol tombol-kedua" onClick={() => mulaiDari(soal, !onSelesai)}>
-            🔄 Ulangi Semua
+          <button
+            className="tombol tombol-kedua"
+            onClick={() => mulaiDari(ambilSoalBaru ? ambilSoalBaru() : soal, !onSelesai)}
+          >
+            {ambilSoalBaru ? '🔄 Latihan Lagi (Soal Baru)' : '🔄 Ulangi Semua'}
           </button>
           <button className="tombol tombol-kedua" onClick={onKembali}>
             {labelKembali}

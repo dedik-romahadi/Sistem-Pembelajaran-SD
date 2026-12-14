@@ -2,6 +2,21 @@
 // Isi di bawah adalah CONTOH awal; tambahkan modul baru dengan pola yang sama.
 
 import { MODUL_BIND_3 } from './bind-kelas3'
+import { TAMBAHAN as BIND3_BERBAKTI } from './bank/bind3-berbakti'
+import { TAMBAHAN as BIND3_KALIMAT } from './bank/bind3-kalimat-ejaan'
+import { TAMBAHAN as BIND3_PERISTIWA } from './bank/bind3-peristiwa'
+import { TAMBAHAN as BIND3_TEMPAT } from './bank/bind3-tempat-umum'
+import { TAMBAHAN as BIND3_TOKOH } from './bank/bind3-tokoh-pendapat'
+
+// Bank soal tambahan Bahasa Indonesia kelas 3 (180 soal per bab) disambung SETELAH 20 soal awal,
+// sehingga id soal lama (`${modulId}-1` … `-20`) tidak berubah.
+const BANK_BIND_3: Record<string, Soal[]> = {
+  'k3-bind-tempat-umum': BIND3_TEMPAT,
+  'k3-bind-kalimat-ejaan': BIND3_KALIMAT,
+  'k3-bind-tokoh-pendapat': BIND3_TOKOH,
+  'k3-bind-berbakti': BIND3_BERBAKTI,
+  'k3-bind-peristiwa': BIND3_PERISTIWA,
+}
 
 export type Gerak = 'melayang' | 'goyang' | 'lompat' | 'denyut' | 'geser'
 
@@ -82,7 +97,7 @@ export const DAFTAR_MAPEL: Mapel[] = [
 
 // Kunci: `${kelas}-${mapelId}`
 export const MODUL: Record<string, Modul[]> = {
-  '3-bind': MODUL_BIND_3,
+  '3-bind': MODUL_BIND_3.map((m) => ({ ...m, kuis: [...m.kuis, ...(BANK_BIND_3[m.id] ?? [])] })),
   '1-mat': [
     {
       id: 'k1-mat-bilangan',
@@ -158,6 +173,7 @@ export const MODUL: Record<string, Modul[]> = {
     },
   ],
 }
+
 
 // Beri id tetap pada setiap soal dan buat indeks id → soal.
 const INDEKS_SOAL = new Map<string, { soal: Soal; modulId: string }>()

@@ -13,6 +13,7 @@ export type Profil = {
   streakHari?: number // untuk siswa: jumlah hari belajar berturut-turut
   streakTerakhir?: string // tanggal terakhir belajar, YYYY-MM-DD (waktu lokal)
   soalSalah?: string[] // id soal yang terakhir dijawab salah (disinkronkan oleh ./ulang)
+  soalTerakhir?: Record<string, string[]> // per modul: id soal di paket latihan terakhir (lihat ./paket)
 }
 
 type DataDaftar = { nama: string; peran: Peran; kelas?: number; kodeAnak?: string }

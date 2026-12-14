@@ -5,6 +5,7 @@ import { OwiBicara } from '../components/Maskot'
 import { PilihAnak } from '../components/PilihAnak'
 import { DAFTAR_MAPEL, MODUL } from '../data/kurikulum'
 import { useAuth } from '../lib/auth'
+import { modulBerpaket, SOAL_PER_LATIHAN } from '../lib/paket'
 import { useProgres } from '../lib/progres'
 import { useSoalSalah } from '../lib/ulang'
 
@@ -59,7 +60,9 @@ export default function HalamanMapel() {
                     <strong>{m.judul}</strong>
                     <span>{m.ringkasan}</span>
                     <small>
-                      ✏️ {m.kuis.length} soal latihan
+                      {modulBerpaket(m)
+                        ? `✏️ ${SOAL_PER_LATIHAN} soal acak tiap latihan · ${m.kuis.length} soal`
+                        : `✏️ ${m.kuis.length} soal latihan`}
                       {nilai && (
                         <b className="lencana-selesai">
                           ✔ Sudah dikerjakan · nilai terbaik {nilai.skor}/{nilai.total}
