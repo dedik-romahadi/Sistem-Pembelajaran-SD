@@ -7,7 +7,7 @@ const PERCAKAPAN = [
   "الْبَائِعُ: لَا، لَيْسَ عِنْدِي بُرْتُقَالٌ، وَلٰكِنْ عِنْدِي تُفَّاحَةٌ.",
   "سَلْمَى: كَمْ تُفَّاحَةً عِنْدَكَ؟",
   "الْبَائِعُ: عِنْدِي ٨.",
-  "سَلْمَى: طَيِّبٌ، أُرِيدُ ٣.",
+  "سَلْمَى: طَيِّبٌ، أُرِيْدُ ٣.",
   "الْبَائِعُ: تَفَضَّلِي.",
   "سَلْمَى: شُكْرًا.",
   "الْبَائِعُ: عَفْوًا.",
@@ -25,7 +25,7 @@ export const MODUL_INI: Modul = {
     "Buah-buahan (فَاكِهَةٌ) di pasar: تُفَّاحَةٌ (apel), بُرْتُقَالٌ (jeruk), بِطِّيخٌ (semangka), شَمَّامٌ (melon), فَرَاوِلَةٌ (stroberi), dan جَوَافَةٌ (jambu). Untuk membayar kita memakai نُقُودٌ (uang).",
     "Untuk bertanya \"Apakah kamu punya sesuatu?\" kita berkata هَلْ عِنْدَكَ شَيْءٌ؟ kepada laki-laki, dan هَلْ عِنْدَكِ شَيْءٌ؟ kepada perempuan. Kata شَيْءٌ (sesuatu) boleh diganti dengan nama barang, misalnya هَلْ عِنْدَكَ تُفَّاحَةٌ؟",
     "Jika punya, jawablah نَعَمْ، عِنْدِي ... (Ya, aku punya ...). Jika tidak punya, jawablah لَا، لَيْسَ عِنْدِي ... (Tidak, aku tidak punya ...). Boleh ditambah وَلٰكِنْ عِنْدِي ... (tetapi aku punya ...).",
-    "Ungkapan jual beli lainnya: يَا بَائِعُ (wahai penjual), كَمْ ... عِنْدَكَ؟ (berapa ... yang kamu punya?), بِكَمْ هٰذَا؟ (berapa harga ini?), أُرِيدُ ... (aku ingin ...), طَيِّبٌ (baiklah), تَفَضَّلْ atau تَفَضَّلِي (silakan), شُكْرًا (terima kasih), dan عَفْوًا (sama-sama).",
+    "Ungkapan jual beli lainnya: يَا بَائِعُ (wahai penjual), كَمْ ... عِنْدَكَ؟ (berapa ... yang kamu punya?), بِكَمْ هٰذَا؟ (berapa harga ini?), أُرِيْدُ ... (aku ingin ...), طَيِّبٌ (baiklah), تَفَضَّلْ atau تَفَضَّلِي (silakan), شُكْرًا (terima kasih), dan عَفْوًا (sama-sama).",
     "Bilangan baru: عِشْرُونَ (20), وَاحِدٌ وَعِشْرُونَ (21), اِثْنَانِ وَعِشْرُونَ (22), dan ثَلَاثَةٌ وَعِشْرُونَ (23). Saat berbelanja, ucapkan salam, berbicaralah dengan sopan, dan jangan lupa berterima kasih.",
   ],
   kuis: [
@@ -332,7 +332,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: "📝",
-      pertanyaan: "Kata أُرِيدُ artinya ....",
+      pertanyaan: "Kata أُرِيْدُ artinya ....",
       pilihan: ["aku punya", "silakan", "terima kasih", "aku ingin"],
       jawaban: 3,
     },
@@ -352,7 +352,7 @@ export const MODUL_INI: Modul = {
     {
       gambar: "💬",
       pertanyaan: "Pembeli berkata شُكْرًا. Penjual menjawab dengan ....",
-      pilihan: ["شُكْرًا", "أُرِيدُ", "عَفْوًا", "لَيْسَ عِنْدِي"],
+      pilihan: ["شُكْرًا", "أُرِيْدُ", "عَفْوًا", "لَيْسَ عِنْدِي"],
       jawaban: 2,
       pembahasan: "عَفْوًا artinya sama-sama, jawaban untuk ucapan terima kasih.",
     },
@@ -400,7 +400,7 @@ export const MODUL_INI: Modul = {
         "هَلْ عِنْدَكِ مِظَلَّةٌ؟",
         "هَلْ عِنْدَكَ مِظَلَّةٌ؟",
         "نَعَمْ، عِنْدِي مِظَلَّةٌ.",
-        "أُرِيدُ لُعْبَةً.",
+        "أُرِيْدُ لُعْبَةً.",
       ],
       jawaban: 0,
       pembahasan: "Kepada perempuan kita memakai عِنْدَكِ (kasrah).",
@@ -416,7 +416,7 @@ export const MODUL_INI: Modul = {
       pertanyaan: "Penjual ditanya هَلْ عِنْدَكَ شَمَّامٌ؟ Melonnya sudah habis. Jawaban yang tepat adalah ....",
       pilihan: [
         "نَعَمْ، عِنْدِي شَمَّامٌ.",
-        "أُرِيدُ شَمَّامًا.",
+        "أُرِيْدُ شَمَّامًا.",
         "لَا، لَيْسَ عِنْدِي شَمَّامٌ.",
         "كَمْ شَمَّامًا عِنْدَكَ؟",
       ],
@@ -426,13 +426,13 @@ export const MODUL_INI: Modul = {
     {
       gambar: "🍎❓",
       pertanyaan: "Kamu ingin tahu berapa banyak apel yang dimiliki penjual. Kamu bertanya ....",
-      pilihan: ["هَلْ عِنْدَكَ تُفَّاحَةٌ؟", "بِكَمْ هٰذَا؟", "أُرِيدُ تُفَّاحَةً.", "كَمْ تُفَّاحَةً عِنْدَكَ؟"],
+      pilihan: ["هَلْ عِنْدَكَ تُفَّاحَةٌ؟", "بِكَمْ هٰذَا؟", "أُرِيْدُ تُفَّاحَةً.", "كَمْ تُفَّاحَةً عِنْدَكَ؟"],
       jawaban: 3,
     },
     {
       gambar: "🧺",
       pertanyaan: "Kalimat bahasa Arab untuk \"Aku ingin keranjang.\" adalah ....",
-      pilihan: ["أُرِيدُ سَلَّةً.", "عِنْدِي سَلَّةٌ.", "هَلْ عِنْدَكَ سَلَّةٌ؟", "لَيْسَ عِنْدِي سَلَّةٌ."],
+      pilihan: ["أُرِيْدُ سَلَّةً.", "عِنْدِي سَلَّةٌ.", "هَلْ عِنْدَكَ سَلَّةٌ؟", "لَيْسَ عِنْدِي سَلَّةٌ."],
       jawaban: 0,
     },
     {
@@ -441,7 +441,7 @@ export const MODUL_INI: Modul = {
       pilihan: [
         "هَلْ عِنْدَكَ لُعْبَةٌ؟",
         "بِكَمْ هٰذِهِ اللُّعْبَةُ؟",
-        "أُرِيدُ لُعْبَةً.",
+        "أُرِيْدُ لُعْبَةً.",
         "كَمْ لُعْبَةً عِنْدَكَ؟",
       ],
       jawaban: 1,
@@ -550,7 +550,7 @@ export const MODUL_INI: Modul = {
       pertanyaan: "Bacalah percakapan. Berapa apel yang ingin dibeli Salma?",
       pilihan: ["8", "2", "5", "3"],
       jawaban: 3,
-      pembahasan: "Salma berkata أُرِيدُ ٣, artinya aku ingin tiga.",
+      pembahasan: "Salma berkata أُرِيْدُ ٣, artinya aku ingin tiga.",
     },
     {
       gambar: "👀",
@@ -655,14 +655,14 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: "👦💭",
-      pertanyaan: "Ahmad berkata: أُرِيدُ مِظَلَّةً. Apa yang Ahmad inginkan?",
+      pertanyaan: "Ahmad berkata: أُرِيْدُ مِظَلَّةً. Apa yang Ahmad inginkan?",
       pilihan: ["Keranjang", "Mainan", "Payung", "Timbangan"],
       ikonPilihan: ["🧺", "🧸", "☂️", "⚖️"],
       jawaban: 2,
     },
     {
       gambar: "👧💭",
-      pertanyaan: "Zahra berkata: أُرِيدُ سَلَّةً. Apa yang Zahra inginkan?",
+      pertanyaan: "Zahra berkata: أُرِيْدُ سَلَّةً. Apa yang Zahra inginkan?",
       pilihan: ["Payung", "Apel", "Kardus", "Keranjang"],
       ikonPilihan: ["☂️", "🍎", "📦", "🧺"],
       jawaban: 3,
@@ -751,7 +751,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: "👦💭",
-      pertanyaan: "Bilal berkata: أُرِيدُ لُعْبَةً. Apa yang Bilal inginkan?",
+      pertanyaan: "Bilal berkata: أُرِيْدُ لُعْبَةً. Apa yang Bilal inginkan?",
       pilihan: ["Apel", "Payung", "Sayuran", "Mainan"],
       ikonPilihan: ["🍎", "☂️", "🥬", "🧸"],
       jawaban: 3,
@@ -846,9 +846,9 @@ export const MODUL_INI: Modul = {
     {
       jenis: "benarSalah",
       gambar: "❓",
-      pertanyaan: "Kata أُرِيدُ artinya aku punya.",
+      pertanyaan: "Kata أُرِيْدُ artinya aku punya.",
       jawaban: false,
-      pembahasan: "أُرِيدُ artinya aku ingin. Aku punya adalah عِنْدِي.",
+      pembahasan: "أُرِيْدُ artinya aku ingin. Aku punya adalah عِنْدِي.",
     },
     {
       jenis: "benarSalah",
@@ -922,9 +922,9 @@ export const MODUL_INI: Modul = {
     {
       jenis: "benarSalah",
       gambar: "🍎",
-      pertanyaan: "Kalimat أُرِيدُ تُفَّاحَةً. artinya \"Aku punya apel\".",
+      pertanyaan: "Kalimat أُرِيْدُ تُفَّاحَةً. artinya \"Aku punya apel\".",
       jawaban: false,
-      pembahasan: "أُرِيدُ تُفَّاحَةً artinya aku ingin apel.",
+      pembahasan: "أُرِيْدُ تُفَّاحَةً artinya aku ingin apel.",
     },
     {
       jenis: "isian",
@@ -1089,7 +1089,7 @@ export const MODUL_INI: Modul = {
       langkah: [
         "Pembeli: يَا بَائِعُ، هَلْ عِنْدَكَ تُفَّاحَةٌ؟",
         "Penjual: نَعَمْ، عِنْدِي تُفَّاحَةٌ.",
-        "Pembeli: أُرِيدُ تُفَّاحَةً.",
+        "Pembeli: أُرِيْدُ تُفَّاحَةً.",
         "Penjual: تَفَضَّلْ.",
         "Pembeli: شُكْرًا.",
       ],
@@ -1112,7 +1112,7 @@ export const MODUL_INI: Modul = {
       langkah: [
         "Maryam: هَلْ عِنْدَكِ مِظَلَّةٌ؟",
         "Penjual: لَا، لَيْسَ عِنْدِي مِظَلَّةٌ، وَلٰكِنْ عِنْدِي سَلَّةٌ.",
-        "Maryam: طَيِّبٌ، أُرِيدُ سَلَّةً.",
+        "Maryam: طَيِّبٌ، أُرِيْدُ سَلَّةً.",
         "Penjual: تَفَضَّلِي.",
       ],
       pembahasan: "Penjual tidak punya payung, jadi Maryam membeli keranjang.",
@@ -1126,7 +1126,7 @@ export const MODUL_INI: Modul = {
         "Penjual: نَعَمْ، عِنْدِي شَمَّامٌ.",
         "Pembeli: كَمْ شَمَّامًا عِنْدَكَ؟",
         "Penjual: عِنْدِي ٥.",
-        "Pembeli: أُرِيدُ ٢.",
+        "Pembeli: أُرِيْدُ ٢.",
       ],
     },
     {
@@ -1154,7 +1154,7 @@ export const MODUL_INI: Modul = {
       langkah: [
         "Pembeli: هَلْ عِنْدَكَ بُرْتُقَالٌ؟",
         "Penjual: لَا، لَيْسَ عِنْدِي بُرْتُقَالٌ، وَلٰكِنْ عِنْدِي جَوَافَةٌ.",
-        "Pembeli: طَيِّبٌ، أُرِيدُ جَوَافَةً.",
+        "Pembeli: طَيِّبٌ، أُرِيْدُ جَوَافَةً.",
         "Penjual: تَفَضَّلْ.",
       ],
     },
@@ -1178,7 +1178,7 @@ export const MODUL_INI: Modul = {
         "Penjual: وَعَلَيْكُمُ السَّلَامُ.",
         "Yusuf: هَلْ عِنْدَكَ لُعْبَةٌ؟",
         "Penjual: نَعَمْ، عِنْدِي لُعْبَةٌ.",
-        "Yusuf: أُرِيدُ لُعْبَةً.",
+        "Yusuf: أُرِيْدُ لُعْبَةً.",
       ],
     },
     {
@@ -1188,7 +1188,7 @@ export const MODUL_INI: Modul = {
       langkah: [
         "Ali: هَلْ عِنْدَكَ سَلَّةٌ؟",
         "Pedagang: لَا، لَيْسَ عِنْدِي سَلَّةٌ، وَلٰكِنْ عِنْدِي خَيْشٌ.",
-        "Ali: طَيِّبٌ، أُرِيدُ خَيْشًا.",
+        "Ali: طَيِّبٌ، أُرِيْدُ خَيْشًا.",
         "Pedagang: تَفَضَّلْ.",
       ],
     },
@@ -1199,7 +1199,7 @@ export const MODUL_INI: Modul = {
       langkah: [
         "Pembeli: كَمْ بِطِّيخًا عِنْدَكَ؟",
         "Penjual: عِنْدِي ٣.",
-        "Pembeli: أُرِيدُ ٢.",
+        "Pembeli: أُرِيْدُ ٢.",
         "Penjual: تَفَضَّلْ.",
         "Pembeli: شُكْرًا.",
       ],
@@ -1211,7 +1211,7 @@ export const MODUL_INI: Modul = {
       langkah: [
         "Khadijah: يَا بَائِعُ، هَلْ عِنْدَكَ خَضْرَةٌ؟",
         "Penjual: نَعَمْ، عِنْدِي خَضْرَةٌ.",
-        "Khadijah: أُرِيدُ خَضْرَةً.",
+        "Khadijah: أُرِيْدُ خَضْرَةً.",
         "Penjual: تَفَضَّلِي.",
         "Khadijah: شُكْرًا.",
       ],
@@ -1230,7 +1230,7 @@ export const MODUL_INI: Modul = {
       langkah: [
         "Pembeli: هَلْ عِنْدَكَ مِيزَانٌ؟",
         "Penjual: نَعَمْ، عِنْدِي مِيزَانٌ.",
-        "Pembeli: أُرِيدُ مِيزَانًا.",
+        "Pembeli: أُرِيْدُ مِيزَانًا.",
         "Penjual: تَفَضَّلْ.",
       ],
     },
@@ -1336,14 +1336,14 @@ export const MODUL_INI: Modul = {
         ["تَفَضَّلْ", "silakan"],
         ["شُكْرًا", "terima kasih"],
         ["عَفْوًا", "sama-sama"],
-        ["أُرِيدُ", "aku ingin"],
+        ["أُرِيْدُ", "aku ingin"],
       ],
     },
     {
       jenis: "pasangkan",
       gambar: "🔤🔗",
       pertanyaan: "Pasangkan kata-kata penting ini dengan artinya!",
-      pasangan: [["كَمْ", "berapa"], ["هَلْ", "apakah"], ["عِنْدِي", "aku punya"], ["أُرِيدُ", "aku ingin"]],
+      pasangan: [["كَمْ", "berapa"], ["هَلْ", "apakah"], ["عِنْدِي", "aku punya"], ["أُرِيْدُ", "aku ingin"]],
     },
     {
       jenis: "pasangkan",
@@ -1376,7 +1376,7 @@ export const MODUL_INI: Modul = {
         ["Menyerahkan barang kepada pembeli laki-laki", "تَفَضَّلْ"],
         ["Setelah menerima barang", "شُكْرًا"],
         ["Membalas ucapan terima kasih", "عَفْوًا"],
-        ["Menyatakan ingin membeli", "أُرِيدُ ..."],
+        ["Menyatakan ingin membeli", "أُرِيْدُ ..."],
       ],
     },
     {
@@ -1395,7 +1395,7 @@ export const MODUL_INI: Modul = {
       gambar: "🍉🔗",
       pertanyaan: "Pasangkan kalimat tentang semangka dengan artinya!",
       pasangan: [
-        ["أُرِيدُ بِطِّيخًا.", "Aku ingin semangka."],
+        ["أُرِيْدُ بِطِّيخًا.", "Aku ingin semangka."],
         ["عِنْدِي بِطِّيخٌ.", "Aku punya semangka."],
         ["لَيْسَ عِنْدِي بِطِّيخٌ.", "Aku tidak punya semangka."],
         ["هَلْ عِنْدَكَ بِطِّيخٌ؟", "Apakah kamu punya semangka?"],
@@ -1406,7 +1406,7 @@ export const MODUL_INI: Modul = {
       gambar: "☂️🔗",
       pertanyaan: "Pasangkan kalimat tentang payung dengan artinya!",
       pasangan: [
-        ["أُرِيدُ مِظَلَّةً.", "Aku ingin payung."],
+        ["أُرِيْدُ مِظَلَّةً.", "Aku ingin payung."],
         ["كَمْ مِظَلَّةً عِنْدَكَ؟", "Berapa payung yang kamu punya?"],
         ["بِكَمْ هٰذِهِ الْمِظَلَّةُ؟", "Berapa harga payung ini?"],
         ["هَلْ عِنْدَكِ مِظَلَّةٌ؟", "Apakah kamu (perempuan) punya payung?"],
@@ -1496,7 +1496,7 @@ export const MODUL_INI: Modul = {
         ["نَعَمْ، عِنْدِي فَرَاوِلَةٌ.", "Ya, aku punya stroberi."],
         ["لَا، لَيْسَ عِنْدِي جَوَافَةٌ.", "Tidak, aku tidak punya jambu."],
         ["عِنْدِي شَمَّامٌ وَبِطِّيخٌ.", "Aku punya melon dan semangka."],
-        ["أُرِيدُ بُرْتُقَالًا.", "Aku ingin jeruk."],
+        ["أُرِيْدُ بُرْتُقَالًا.", "Aku ingin jeruk."],
       ],
     },
     {
@@ -1518,7 +1518,7 @@ export const MODUL_INI: Modul = {
         ["Apakah kamu punya keranjang?", "هَلْ عِنْدَكَ سَلَّةٌ؟"],
         ["Berapa keranjang yang kamu punya?", "كَمْ سَلَّةً عِنْدَكَ؟"],
         ["Berapa harga keranjang ini?", "بِكَمْ هٰذِهِ السَّلَّةُ؟"],
-        ["Aku ingin keranjang.", "أُرِيدُ سَلَّةً."],
+        ["Aku ingin keranjang.", "أُرِيْدُ سَلَّةً."],
       ],
     },
     {
