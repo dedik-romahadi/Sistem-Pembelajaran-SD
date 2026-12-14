@@ -14,6 +14,7 @@ import { Bintang } from './Bintang'
 import { OwiBicara } from './Maskot'
 import { TombolBaca } from './TombolBaca'
 import { Teks } from './Teks'
+import { acakPosisiJawaban, ingatPosisiJawaban } from '../lib/posisi'
 
 const HURUF = ['A', 'B', 'C', 'D', 'E']
 const PUJIAN = ['Hebat! 🎉', 'Pintar sekali! ⭐', 'Betul! Kamu keren! 👏', 'Mantap! 💪']
@@ -136,7 +137,7 @@ type Props = {
 }
 
 export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚 Pilih Modul Lain', ambilSoalBaru }: Props) {
-  const [daftar, setDaftar] = useState(soal)
+  const [daftar, setDaftar] = useState(() => acakPosisiJawaban(soal))
   const [modeUlang, setModeUlang] = useState(!onSelesai)
   const [indeks, setIndeks] = useState(0)
   const [terjawab, setTerjawab] = useState(false)
@@ -151,6 +152,9 @@ export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚
 
   const s = daftar[indeks]
   const kemajuan = ((indeks + (terjawab ? 1 : 0)) / daftar.length) * 100
+
+  // Ingat posisi jawaban yang tampil, agar latihan berikutnya memindahkannya.
+  useEffect(() => ingatPosisiJawaban(daftar), [daftar])
 
   useEffect(() => {
     if (terjawab) tombolLanjut.current?.focus({ preventScroll: true })
@@ -202,7 +206,7 @@ export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚
   }
 
   function mulaiDari(baru: Soal[], ulang: boolean) {
-    setDaftar(baru)
+    setDaftar(acakPosisiJawaban(baru))
     setModeUlang(ulang)
     setIndeks(0)
     bersihkanJawaban()
