@@ -13,7 +13,7 @@ export const MODUL_INI: Modul = {
   ringkasan: "Kosakata makanan, minuman, dan alat makan, percakapan memesan dengan pola أُرِيْدُ أَنْ ..., angka 27–29, serta adab makan Islami.",
   materi: [
     "Restoran dalam bahasa Arab disebut مَطْعَمٌ. Di sana ada طَعَامٌ (makanan) dan شَرَابٌ (minuman). Daftar menu disebut قَائِمَةُ الطَّعَامِ. Pelayan disebut نَادِلٌ, dan juru masak disebut طَبَّاخٌ.",
-    "Nama makanan: رُزٌّ (nasi), سَمَكٌ (ikan), لَحْمٌ (daging), بَيْضَةٌ (telur), عَصِيْدَةٌ (bubur), شَعْرِيَّةٌ (mi), سَلَطَةٌ (salad), خُبْزٌ (roti), فَاكِهَةٌ (buah), dan إِدَامٌ (lauk). Pelengkapnya: فُلْفُلٌ (cabai), شَطَّةٌ (saus sambal), dan صَلْصَةُ الصُّوْيَا (kecap).",
+    "Nama makanan: رُزٌّ (nasi), سَمَكٌ (ikan), لَحْمٌ (daging), بَيْضَةٌ (telur), عَصِيْدَةٌ (bubur), شَعْرِيَّةٌ (mi), سَلَطَةٌ (salad), خُبْزٌ (roti), فَاكِهَةٌ (buah), dan إِدَامٌ (lauk). Pelengkapnya: فِلْفِلٌ (cabai), شَطَّةٌ (saus sambal), dan صَلْصَةُ الصُّوْيَا (kecap).",
     "Nama minuman: مَاءٌ (air), شَايٌ (teh), قَهْوَةٌ (kopi), حَلِيْبٌ (susu), dan عَصِيْرٌ (jus). Alat makan: صَحْنٌ (piring), مِلْعَقَةٌ (sendok), شَوْكَةٌ (garpu), سِكِّيْنٌ (pisau), كُوْبٌ (gelas), dan مَائِدَةٌ (meja makan).",
     "Kata benda ada yang mudzakkar (laki-laki) dan muannats (perempuan). Kata yang berakhiran ة biasanya muannats, misalnya قَهْوَةٌ dan بَيْضَةٌ. Anak laki-laki berkata أَنَا جَائِعٌ (saya lapar) dan أَنَا عَاطِشٌ (saya haus). Anak perempuan berkata أَنَا جَائِعَةٌ dan أَنَا عَاطِشَةٌ.",
     "Untuk mengatakan keinginan, pakai pola أُرِيْدُ أَنْ lalu kata kerja kedua berharakat akhir fathah. Contoh: أُرِيْدُ أَنْ آكُلَ (saya ingin makan), أُرِيْدُ أَنْ أَشْرَبَ (minum), أَجْلِسَ (duduk), أَدْرُسَ (belajar), أَقْرَأَ (membaca), أَشْتَرِيَ (membeli), أَسْمَعَ (mendengar), dan أَرْجِعَ (pulang). Kita bisa menambah nama makanan: أُرِيْدُ أَنْ آكُلَ رُزًّا.",
@@ -187,7 +187,7 @@ export const MODUL_INI: Modul = {
     {
       gambar: "🍉🍌",
       pertanyaan: "Bahasa Arab dari \"buah\" adalah ....",
-      pilihan: ["فُلْفُلٌ", "فَاكِهَةٌ", "إِدَامٌ", "شَطَّةٌ"],
+      pilihan: ["فِلْفِلٌ", "فَاكِهَةٌ", "إِدَامٌ", "شَطَّةٌ"],
       jawaban: 1,
     },
     {
@@ -551,7 +551,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: "🖼️",
-      pertanyaan: "Manakah gambar فُلْفُلٌ?",
+      pertanyaan: "Manakah gambar فِلْفِلٌ?",
       pilihan: ["Roti", "Buah", "Cabai", "Ikan"],
       ikonPilihan: ["🍞", "🍎", "🌶️", "🐟"],
       jawaban: 2,
@@ -1304,7 +1304,7 @@ export const MODUL_INI: Modul = {
       gambar: "🎯",
       pertanyaan: "Pasangkan pelengkap makanan dengan artinya!",
       pasangan: [
-        ["فُلْفُلٌ", "Cabai"],
+        ["فِلْفِلٌ", "Cabai"],
         ["شَطَّةٌ", "Saus sambal"],
         ["صَلْصَةُ الصُّوْيَا", "Kecap"],
       ],

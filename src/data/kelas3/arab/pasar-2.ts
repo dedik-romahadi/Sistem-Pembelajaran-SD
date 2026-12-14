@@ -34,7 +34,7 @@ export const MODUL_INI: Modul = {
     'Ciri fi\'il mudhari\' untuk "dia laki-laki": diawali huruf يَـ (ya) dan huruf terakhirnya biasanya berharakat dammah, seperti يَشْرَبُ. Kata yang berakhiran huruf ya, seperti يَشْتَرِي dan يُعْطِي, tidak memakai dammah di akhir (ya-nya disukun). Untuk membuat kalimat, tulis kata kerjanya dulu, lalu pelakunya. Contoh: يَشْرَبُ حَسَنٌ حَلِيْبًا = Hasan minum susu.',
     'Kalau pelakunya perempuan, huruf يَـ di awal diganti menjadi تَـ (ta). Contoh: يَشْتَرِي menjadi تَشْتَرِي, sehingga kalimatnya تَشْتَرِي مَرْيَمُ مَوْزًا = Maryam membeli pisang. Untuk يُعْطِي dan يُسَلِّمُ, harakat dammahnya tetap: تُعْطِي dan تُسَلِّمُ.',
     'Kalimat berurutan (الْجُمَلُ الْمُتَوَالِيَةُ) menceritakan kegiatan satu per satu sesuai urutan gambar. Kata ثُمَّ artinya "kemudian". Contoh: يَذْهَبُ عَلِيٌّ إِلَى السُّوْقِ، يَشْتَرِي عَلِيٌّ سَمَكًا، ثُمَّ يَرْجِعُ عَلِيٌّ إِلَى الْبَيْتِ.',
-    'Kata benda di pasar: سُوْقٌ (pasar), دُكَّانٌ (toko/kios), بَائِعٌ (penjual), بِضَاعَةٌ (barang dagangan), ثَمَنٌ (harga), نُقُوْدٌ (uang), طَعَامٌ (makanan), شَرَابٌ (minuman), خُبْزٌ (roti), تُفَّاحٌ (apel), مَوْزٌ (pisang), سَمَكٌ (ikan), مِيْزَانٌ (timbangan), dan كِيْسٌ (kantong).',
+    'Kata benda di pasar: سُوْقٌ (pasar), دُكَّانٌ (toko/kios), بَائِعٌ (penjual), بِضَاعَةٌ (barang dagangan), ثَمَنٌ (harga), نُقُوْدٌ (uang), طَعَامٌ (makanan), شَرَابٌ (minuman), خُبْزٌ (roti), تُفَّاحَةٌ (apel), مَوْزٌ (pisang), سَمَكٌ (ikan), مِيْزَانٌ (timbangan), dan كِيْسٌ (kantong).',
     'Ungkapan di pasar: اَلسَّلَامُ عَلَيْكُمْ dijawab وَعَلَيْكُمُ السَّلَامُ; كَمْ ثَمَنُ هٰذَا؟ = berapa harga ini?; شُكْرًا = terima kasih. Angka: عِشْرُوْنَ (20), وَاحِدٌ وَعِشْرُوْنَ (21), اِثْنَانِ وَعِشْرُوْنَ (22), ثَلَاثَةٌ وَعِشْرُوْنَ (23), أَرْبَعَةٌ وَعِشْرُوْنَ (24), خَمْسَةٌ وَعِشْرُوْنَ (25), سِتَّةٌ وَعِشْرُوْنَ (26).',
   ],
   kuis: [
@@ -577,7 +577,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '🖼️',
-      pertanyaan: 'Pilih gambar untuk kata تُفَّاحٌ!',
+      pertanyaan: 'Pilih gambar untuk kata تُفَّاحَةٌ!',
       pilihan: ['Apel', 'Pisang', 'Jeruk', 'Anggur'],
       ikonPilihan: ['🍎', '🍌', '🍊', '🍇'],
       jawaban: 0,
@@ -1415,7 +1415,7 @@ export const MODUL_INI: Modul = {
       gambar: '🔗📚',
       pertanyaan: 'Pasangkan barang belanjaan dengan artinya!',
       pasangan: [
-        ['تُفَّاحٌ', 'apel'],
+        ['تُفَّاحَةٌ', 'apel'],
         ['مَوْزٌ', 'pisang'],
         ['سَمَكٌ', 'ikan'],
         ['بَيْضٌ', 'telur'],

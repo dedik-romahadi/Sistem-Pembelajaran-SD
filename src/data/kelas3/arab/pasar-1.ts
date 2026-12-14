@@ -21,7 +21,7 @@ export const MODUL_INI: Modul = {
   materi: [
     "Pasar dalam bahasa Arab adalah سُوقٌ. \"Di pasar\" diucapkan فِي السُّوقِ. Di pasar ada penjual (بَائِعٌ) dan pembeli (مُشْتَرٍ). Penjual perempuan disebut بَائِعَةٌ.",
     "Kata benda mudzakkar (laki-laki) di pasar, misalnya: دُكَّانٌ (toko), مِيزَانٌ (timbangan), ثَمَنٌ (harga), تَاجِرٌ (pedagang), زَبُونٌ (pelanggan), dan خَيْشٌ (karung). Untuk menunjuknya kita memakai هٰذَا (ini).",
-    "Kata benda muannats (perempuan) biasanya diakhiri ta marbutah (ة), misalnya: مِظَلَّةٌ (payung), لُعْبَةٌ (mainan), سَلَّةٌ (keranjang), خُضْرَةٌ (sayuran), dan بِضَاعَةٌ (barang dagangan). Untuk menunjuknya kita memakai هٰذِهِ (ini).",
+    "Kata benda muannats (perempuan) biasanya diakhiri ta marbutah (ة), misalnya: مِظَلَّةٌ (payung), لُعْبَةٌ (mainan), سَلَّةٌ (keranjang), خَضْرَةٌ (sayuran), dan بِضَاعَةٌ (barang dagangan). Untuk menunjuknya kita memakai هٰذِهِ (ini).",
     "Buah-buahan (فَاكِهَةٌ) di pasar: تُفَّاحَةٌ (apel), بُرْتُقَالٌ (jeruk), بِطِّيخٌ (semangka), شَمَّامٌ (melon), فَرَاوِلَةٌ (stroberi), dan جَوَافَةٌ (jambu). Untuk membayar kita memakai نُقُودٌ (uang).",
     "Untuk bertanya \"Apakah kamu punya sesuatu?\" kita berkata هَلْ عِنْدَكَ شَيْءٌ؟ kepada laki-laki, dan هَلْ عِنْدَكِ شَيْءٌ؟ kepada perempuan. Kata شَيْءٌ (sesuatu) boleh diganti dengan nama barang, misalnya هَلْ عِنْدَكَ تُفَّاحَةٌ؟",
     "Jika punya, jawablah نَعَمْ، عِنْدِي ... (Ya, aku punya ...). Jika tidak punya, jawablah لَا، لَيْسَ عِنْدِي ... (Tidak, aku tidak punya ...). Boleh ditambah وَلٰكِنْ عِنْدِي ... (tetapi aku punya ...).",
@@ -108,10 +108,10 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: "🤔",
-      pertanyaan: "Arti kata خُضْرَةٌ dalam bahasa Indonesia adalah ....",
+      pertanyaan: "Arti kata خَضْرَةٌ dalam bahasa Indonesia adalah ....",
       pilihan: ["buah", "barang dagangan", "harga", "sayuran"],
       jawaban: 3,
-      pembahasan: "خُضْرَةٌ artinya sayuran.",
+      pembahasan: "خَضْرَةٌ artinya sayuran.",
     },
     {
       gambar: "❓",
@@ -218,7 +218,7 @@ export const MODUL_INI: Modul = {
     {
       gambar: "📖",
       pertanyaan: "Bahasa Arabnya \"payung\" adalah ....",
-      pilihan: ["سَلَّةٌ", "خُضْرَةٌ", "لُعْبَةٌ", "مِظَلَّةٌ"],
+      pilihan: ["سَلَّةٌ", "خَضْرَةٌ", "لُعْبَةٌ", "مِظَلَّةٌ"],
       jawaban: 3,
       pembahasan: "\"Payung\" dalam bahasa Arab adalah مِظَلَّةٌ.",
     },
@@ -231,9 +231,9 @@ export const MODUL_INI: Modul = {
     {
       gambar: "📝",
       pertanyaan: "Manakah bahasa Arab dari \"sayuran\"?",
-      pilihan: ["فَاكِهَةٌ", "خُضْرَةٌ", "تُفَّاحَةٌ", "جَوَافَةٌ"],
+      pilihan: ["فَاكِهَةٌ", "خَضْرَةٌ", "تُفَّاحَةٌ", "جَوَافَةٌ"],
       jawaban: 1,
-      pembahasan: "\"Sayuran\" dalam bahasa Arab adalah خُضْرَةٌ.",
+      pembahasan: "\"Sayuran\" dalam bahasa Arab adalah خَضْرَةٌ.",
     },
     {
       gambar: "✏️",
@@ -582,7 +582,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: "🧩",
-      pertanyaan: "Manakah gambar خُضْرَةٌ?",
+      pertanyaan: "Manakah gambar خَضْرَةٌ?",
       pilihan: ["Sayuran", "Stroberi", "Mainan", "Uang"],
       ikonPilihan: ["🥬", "🍓", "🧸", "💵"],
       jawaban: 0,
@@ -683,11 +683,11 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: "👨🗨️",
-      pertanyaan: "Pak Umar berkata: عِنْدِي خُضْرَةٌ. Apa yang dijual Pak Umar?",
+      pertanyaan: "Pak Umar berkata: عِنْدِي خَضْرَةٌ. Apa yang dijual Pak Umar?",
       pilihan: ["Apel", "Mainan", "Sayuran", "Payung"],
       ikonPilihan: ["🍎", "🧸", "🥬", "☂️"],
       jawaban: 2,
-      pembahasan: "خُضْرَةٌ artinya sayuran.",
+      pembahasan: "خَضْرَةٌ artinya sayuran.",
     },
     {
       gambar: "🤔🧺",
@@ -707,7 +707,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: "🔎",
-      pertanyaan: "Manakah yang termasuk خُضْرَةٌ?",
+      pertanyaan: "Manakah yang termasuk خَضْرَةٌ?",
       pilihan: ["Semangka", "Wortel", "Apel", "Stroberi"],
       ikonPilihan: ["🍉", "🥕", "🍎", "🍓"],
       jawaban: 1,
@@ -830,9 +830,9 @@ export const MODUL_INI: Modul = {
     {
       jenis: "benarSalah",
       gambar: "📚",
-      pertanyaan: "Kata خُضْرَةٌ artinya buah-buahan.",
+      pertanyaan: "Kata خَضْرَةٌ artinya buah-buahan.",
       jawaban: false,
-      pembahasan: "خُضْرَةٌ artinya sayuran. Buah adalah فَاكِهَةٌ.",
+      pembahasan: "خَضْرَةٌ artinya sayuran. Buah adalah فَاكِهَةٌ.",
     },
     { jenis: "benarSalah", gambar: "🗨️", pertanyaan: "Kata تَفَضَّلْ artinya silakan.", jawaban: true },
     {
@@ -1028,7 +1028,7 @@ export const MODUL_INI: Modul = {
     {
       jenis: "isian",
       gambar: "💬",
-      pertanyaan: "Kata خُضْرَةٌ artinya ....",
+      pertanyaan: "Kata خَضْرَةٌ artinya ....",
       jawaban: ["sayuran", "sayur", "sayur-sayuran", "sayur mayur", "sayur-mayur"],
       petunjuk: "Ketik artinya dalam bahasa Indonesia",
     },
@@ -1209,9 +1209,9 @@ export const MODUL_INI: Modul = {
       gambar: "🥬💬",
       pertanyaan: "Urutkan percakapan Khadijah membeli sayuran!",
       langkah: [
-        "Khadijah: يَا بَائِعُ، هَلْ عِنْدَكَ خُضْرَةٌ؟",
-        "Penjual: نَعَمْ، عِنْدِي خُضْرَةٌ.",
-        "Khadijah: أُرِيدُ خُضْرَةً.",
+        "Khadijah: يَا بَائِعُ، هَلْ عِنْدَكَ خَضْرَةٌ؟",
+        "Penjual: نَعَمْ، عِنْدِي خَضْرَةٌ.",
+        "Khadijah: أُرِيدُ خَضْرَةً.",
         "Penjual: تَفَضَّلِي.",
         "Khadijah: شُكْرًا.",
       ],
@@ -1255,7 +1255,7 @@ export const MODUL_INI: Modul = {
       jenis: "pasangkan",
       gambar: "🎯",
       pertanyaan: "Pasangkan nama benda di pasar dengan artinya!",
-      pasangan: [["مِظَلَّةٌ", "payung"], ["لُعْبَةٌ", "mainan"], ["سَلَّةٌ", "keranjang"], ["خُضْرَةٌ", "sayuran"]],
+      pasangan: [["مِظَلَّةٌ", "payung"], ["لُعْبَةٌ", "mainan"], ["سَلَّةٌ", "keranjang"], ["خَضْرَةٌ", "sayuran"]],
     },
     {
       jenis: "pasangkan",
@@ -1451,7 +1451,7 @@ export const MODUL_INI: Modul = {
       jenis: "pasangkan",
       gambar: "🖼️🔗",
       pertanyaan: "Pasangkan gambar dengan kata bahasa Arabnya!",
-      pasangan: [["🍇 buah", "فَاكِهَةٌ"], ["🥬 sayuran", "خُضْرَةٌ"], ["🧸 mainan", "لُعْبَةٌ"], ["🏪 toko", "دُكَّانٌ"]],
+      pasangan: [["🍇 buah", "فَاكِهَةٌ"], ["🥬 sayuran", "خَضْرَةٌ"], ["🧸 mainan", "لُعْبَةٌ"], ["🏪 toko", "دُكَّانٌ"]],
     },
     {
       jenis: "pasangkan",
@@ -1469,7 +1469,7 @@ export const MODUL_INI: Modul = {
       jenis: "pasangkan",
       gambar: "🗨️",
       pertanyaan: "Pasangkan benda dengan nama bahasa Arabnya!",
-      pasangan: [["keranjang", "سَلَّةٌ"], ["payung", "مِظَلَّةٌ"], ["sayuran", "خُضْرَةٌ"], ["toko", "دُكَّانٌ"]],
+      pasangan: [["keranjang", "سَلَّةٌ"], ["payung", "مِظَلَّةٌ"], ["sayuran", "خَضْرَةٌ"], ["toko", "دُكَّانٌ"]],
     },
     {
       jenis: "pasangkan",
@@ -1529,7 +1529,7 @@ export const MODUL_INI: Modul = {
         ["🏪 toko", "دُكَّانٌ"],
         ["☂️ payung", "مِظَلَّةٌ"],
         ["🍊 jeruk", "بُرْتُقَالٌ"],
-        ["🥬 sayuran", "خُضْرَةٌ"],
+        ["🥬 sayuran", "خَضْرَةٌ"],
       ],
     },
   ],

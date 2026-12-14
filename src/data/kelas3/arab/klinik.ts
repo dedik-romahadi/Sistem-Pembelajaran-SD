@@ -9,10 +9,10 @@ export const MODUL_INI: Modul = {
   materi: [
     'Di klinik (فِي الْمُسْتَوْصَفِ) kita bertemu طَبِيْبٌ (dokter laki-laki) atau طَبِيْبَةٌ (dokter perempuan), مُمَرِّضٌ atau مُمَرِّضَةٌ (perawat), dan صَيْدَلِيٌّ (apoteker) yang bekerja di صَيْدَلِيَّةٌ (apotek). Orang yang sakit disebut مَرِيْضٌ (laki-laki) atau مَرِيْضَةٌ (perempuan).',
     'Dokter memeriksa pasien, lalu menulis وَصْفَةٌ (resep). Resep dibawa ke apotek dan ditukar dengan دَوَاءٌ (obat). Penyakit disebut مَرَضٌ atau دَاءٌ. Hati-hati, دَاءٌ (penyakit) dan دَوَاءٌ (obat) bunyinya mirip.',
-    'Nama sakit yang sering kita alami: حُمَّى (demam), سُعَالٌ (batuk), زُكَامٌ (pilek/flu), عُطَاسٌ (bersin), صُدَاعٌ (sakit kepala), مَغْصٌ (sakit perut), رُعَافٌ (mimisan), قُلَاعٌ (sariawan), حِكَّةٌ (gatal), dan دُمَّلٌ (bisul). Semua ini biasa dialami anak-anak dan bisa sembuh dengan obat dan istirahat.',
+    'Nama sakit yang sering kita alami: حُمَّى (demam), سُعَالٌ (batuk), زُكَّامٌ (flu), عَطَسٌ (bersin), صُدَاعٌ (sakit kepala), مَغْصٌ (sakit perut), رِعَافٌ (mimisan), قُلَاعٌ (sariawan), حَكَّةٌ (gatal), dan دُمَّلٌ (bisul). Semua ini biasa dialami anak-anak dan bisa sembuh dengan obat dan istirahat.',
     'Anggota tubuh: رَأْسٌ (kepala), بَطْنٌ (perut), أَنْفٌ (hidung), فَمٌ (mulut), سِنٌّ (gigi), عَيْنٌ (mata), أُذُنٌ (telinga), dan يَدٌ (tangan).',
     'Untuk menyampaikan keluhan, ucapkan أَشْعُرُ بِالْمَرَضِ (Saya merasa sakit). Ganti kata الْمَرَضِ dengan nama sakitnya, misalnya أَشْعُرُ بِالصُّدَاعِ (Saya merasa sakit kepala). Kata sesudah بِـ berharakat kasrah. Dokter biasanya bertanya مَا بِكَ؟ kepada anak laki-laki atau مَا بِكِ؟ kepada anak perempuan, artinya "Kamu sakit apa?".',
-    'Di apotek, apoteker berkata هٰذَا دَوَاءٌ لِلزُّكَامِ (Ini obat untuk pilek) sambil berkata تَفَضَّلْ (silakan, untuk laki-laki) atau تَفَضَّلِيْ (untuk perempuan). Kita menjawab شُكْرًا (terima kasih), lalu apoteker menjawab عَفْوًا (sama-sama). Pesan dokter: اِشْرَبِ الدَّوَاءَ (Minumlah obat!) dan اِسْتَرِحْ (Beristirahatlah!).',
+    'Di apotek, apoteker berkata هٰذَا دَوَاءٌ لِلزُّكَّامِ (Ini obat untuk flu) sambil berkata تَفَضَّلْ (silakan, untuk laki-laki) atau تَفَضَّلِيْ (untuk perempuan). Kita menjawab شُكْرًا (terima kasih), lalu apoteker menjawab عَفْوًا (sama-sama). Pesan dokter: اِشْرَبِ الدَّوَاءَ (Minumlah obat!) dan اِسْتَرِحْ (Beristirahatlah!).',
     'Saat menjenguk orang sakit, ucapkan salam dengan lembut dan doakan dia: لَا بَأْسَ طَهُوْرٌ إِنْ شَاءَ اللّٰهُ (Tidak apa-apa, semoga sakit ini menyucikan dari dosa, insyaallah). Kita juga boleh berdoa شَفَاكَ اللّٰهُ (Semoga Allah menyembuhkanmu). Sakit itu ujian kecil; kita bersabar, berobat, dan berdoa.',
     'Di klinik ada nomor antrean. Angka 21 sampai 29 dibaca dengan satuan dulu, lalu وَعِشْرُوْنَ (dan dua puluh): وَاحِدٌ وَعِشْرُوْنَ (21), اِثْنَانِ وَعِشْرُوْنَ (22), ثَلَاثَةٌ وَعِشْرُوْنَ (23), أَرْبَعَةٌ وَعِشْرُوْنَ (24), خَمْسَةٌ وَعِشْرُوْنَ (25), سِتَّةٌ وَعِشْرُوْنَ (26), سَبْعَةٌ وَعِشْرُوْنَ (27), ثَمَانِيَةٌ وَعِشْرُوْنَ (28), تِسْعَةٌ وَعِشْرُوْنَ (29).',
   ],
@@ -83,13 +83,13 @@ export const MODUL_INI: Modul = {
     {
       gambar: '🔤',
       pertanyaan: 'Kata سُعَالٌ artinya ...',
-      pilihan: ['pilek', 'mimisan', 'batuk', 'sariawan'],
+      pilihan: ['flu', 'mimisan', 'batuk', 'sariawan'],
       jawaban: 2,
     },
     {
       gambar: '📖',
-      pertanyaan: 'Kata زُكَامٌ artinya ...',
-      pilihan: ['sakit perut', 'bisul', 'gatal', 'pilek (flu)'],
+      pertanyaan: 'Kata زُكَّامٌ artinya ...',
+      pilihan: ['sakit perut', 'bisul', 'gatal', 'flu'],
       jawaban: 3,
     },
     {
@@ -106,14 +106,14 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '🔎',
-      pertanyaan: 'Kata رُعَافٌ artinya ...',
+      pertanyaan: 'Kata رِعَافٌ artinya ...',
       pilihan: ['sariawan', 'bisul', 'mimisan', 'bersin'],
       jawaban: 2,
     },
     {
       gambar: '✏️',
       pertanyaan: 'Kata قُلَاعٌ artinya ...',
-      pilihan: ['gatal', 'demam', 'pilek', 'sariawan'],
+      pilihan: ['gatal', 'demam', 'flu', 'sariawan'],
       jawaban: 3,
     },
     {
@@ -124,13 +124,13 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '📚',
-      pertanyaan: 'Kata حِكَّةٌ artinya ...',
-      pilihan: ['mimisan', 'gatal', 'pilek', 'sakit perut'],
+      pertanyaan: 'Kata حَكَّةٌ artinya ...',
+      pilihan: ['mimisan', 'gatal', 'flu', 'sakit perut'],
       jawaban: 1,
     },
     {
       gambar: '🔤',
-      pertanyaan: 'Kata عُطَاسٌ artinya ...',
+      pertanyaan: 'Kata عَطَسٌ artinya ...',
       pilihan: ['batuk', 'demam', 'bersin', 'bisul'],
       jawaban: 2,
     },
@@ -150,13 +150,13 @@ export const MODUL_INI: Modul = {
     {
       gambar: '🌡️',
       pertanyaan: 'Bahasa Arab untuk "demam" adalah ...',
-      pilihan: ['حِكَّةٌ', 'حُمَّى', 'سُعَالٌ', 'صُدَاعٌ'],
+      pilihan: ['حَكَّةٌ', 'حُمَّى', 'سُعَالٌ', 'صُدَاعٌ'],
       jawaban: 1,
     },
     {
       gambar: '😷❓',
       pertanyaan: 'Bahasa Arab untuk "batuk" adalah ...',
-      pilihan: ['زُكَامٌ', 'رُعَافٌ', 'سُعَالٌ', 'قُلَاعٌ'],
+      pilihan: ['زُكَّامٌ', 'رِعَافٌ', 'سُعَالٌ', 'قُلَاعٌ'],
       jawaban: 2,
     },
     {
@@ -192,14 +192,14 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '🤧❓',
-      pertanyaan: 'Bahasa Arab untuk "pilek" adalah ...',
-      pilihan: ['زُكَامٌ', 'سُعَالٌ', 'عُطَاسٌ', 'رُعَافٌ'],
+      pertanyaan: 'Bahasa Arab untuk "flu" adalah ...',
+      pilihan: ['زُكَّامٌ', 'سُعَالٌ', 'عَطَسٌ', 'رِعَافٌ'],
       jawaban: 0,
     },
     {
       gambar: '🦟❓',
       pertanyaan: 'Bahasa Arab untuk "gatal" adalah ...',
-      pilihan: ['قُلَاعٌ', 'حِكَّةٌ', 'مَغْصٌ', 'حُمَّى'],
+      pilihan: ['قُلَاعٌ', 'حَكَّةٌ', 'مَغْصٌ', 'حُمَّى'],
       jawaban: 1,
     },
     {
@@ -212,7 +212,7 @@ export const MODUL_INI: Modul = {
     {
       gambar: '👥',
       pertanyaan: 'Manakah yang merupakan nama orang yang bekerja di klinik?',
-      pilihan: ['زُكَامٌ', 'مَغْصٌ', 'وَصْفَةٌ', 'مُمَرِّضَةٌ'],
+      pilihan: ['زُكَّامٌ', 'مَغْصٌ', 'وَصْفَةٌ', 'مُمَرِّضَةٌ'],
       jawaban: 3,
       pembahasan: 'مُمَرِّضَةٌ artinya perawat perempuan. Yang lain adalah nama penyakit dan resep.',
     },
@@ -238,7 +238,7 @@ export const MODUL_INI: Modul = {
     {
       gambar: '🗣️🤔',
       pertanyaan: 'أَشْعُرُ بِالْحُمَّى artinya ...',
-      pilihan: ['Saya merasa bersin-bersin.', 'Saya merasa sariawan.', 'Saya merasa pilek.', 'Saya merasa demam.'],
+      pilihan: ['Saya merasa bersin-bersin.', 'Saya merasa sariawan.', 'Saya merasa flu.', 'Saya merasa demam.'],
       jawaban: 3,
     },
     {
@@ -250,21 +250,21 @@ export const MODUL_INI: Modul = {
     {
       gambar: '👦😷',
       pertanyaan: 'Umar sedang batuk. Kalimat yang tepat untuk Umar adalah ...',
-      pilihan: ['أَشْعُرُ بِالزُّكَامِ', 'أَشْعُرُ بِالسُّعَالِ', 'أَشْعُرُ بِالْقُلَاعِ', 'أَشْعُرُ بِالْحِكَّةِ'],
+      pilihan: ['أَشْعُرُ بِالزُّكَّامِ', 'أَشْعُرُ بِالسُّعَالِ', 'أَشْعُرُ بِالْقُلَاعِ', 'أَشْعُرُ بِالْحَكَّةِ'],
       jawaban: 1,
     },
     {
       gambar: '👧🤧',
-      pertanyaan: 'Nadia sedang pilek. Kalimat yang tepat untuk Nadia adalah ...',
-      pilihan: ['أَشْعُرُ بِالرُّعَافِ', 'أَشْعُرُ بِالدُّمَّلِ', 'أَشْعُرُ بِالزُّكَامِ', 'أَشْعُرُ بِالْمَغْصِ'],
+      pertanyaan: 'Nadia sedang flu. Kalimat yang tepat untuk Nadia adalah ...',
+      pilihan: ['أَشْعُرُ بِالرِّعَافِ', 'أَشْعُرُ بِالدُّمَّلِ', 'أَشْعُرُ بِالزُّكَّامِ', 'أَشْعُرُ بِالْمَغْصِ'],
       jawaban: 2,
     },
     {
       gambar: '👦🩸',
       pertanyaan: 'Hidung Bilal mengeluarkan sedikit darah (mimisan). Bilal berkata ...',
-      pilihan: ['أَشْعُرُ بِالْعُطَاسِ', 'أَشْعُرُ بِالصُّدَاعِ', 'أَشْعُرُ بِالْحُمَّى', 'أَشْعُرُ بِالرُّعَافِ'],
+      pilihan: ['أَشْعُرُ بِالْعَطَسِ', 'أَشْعُرُ بِالصُّدَاعِ', 'أَشْعُرُ بِالْحُمَّى', 'أَشْعُرُ بِالرِّعَافِ'],
       jawaban: 3,
-      pembahasan: 'Mimisan dalam bahasa Arab رُعَافٌ. Tenang saja, mimisan biasanya cepat berhenti.',
+      pembahasan: 'Mimisan dalam bahasa Arab رِعَافٌ. Tenang saja, mimisan biasanya cepat berhenti.',
     },
     {
       gambar: '✏️',
@@ -281,20 +281,20 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '💬📖',
-      pertanyaan: 'هٰذَا دَوَاءٌ لِلزُّكَامِ artinya ...',
-      pilihan: ['Ini obat untuk batuk.', 'Ini resep untuk pilek.', 'Ini obat untuk pilek.', 'Ini obat untuk sakit perut.'],
+      pertanyaan: 'هٰذَا دَوَاءٌ لِلزُّكَّامِ artinya ...',
+      pilihan: ['Ini obat untuk batuk.', 'Ini resep untuk flu.', 'Ini obat untuk flu.', 'Ini obat untuk sakit perut.'],
       jawaban: 2,
     },
     {
       gambar: '🧑‍🔬😣',
       pertanyaan: 'Apoteker memberikan obat sakit perut. Ia berkata ...',
-      pilihan: ['هٰذَا دَوَاءٌ لِلصُّدَاعِ', 'هٰذَا دَوَاءٌ لِلْحُمَّى', 'هٰذَا دَوَاءٌ لِلرُّعَافِ', 'هٰذَا دَوَاءٌ لِلْمَغْصِ'],
+      pilihan: ['هٰذَا دَوَاءٌ لِلصُّدَاعِ', 'هٰذَا دَوَاءٌ لِلْحُمَّى', 'هٰذَا دَوَاءٌ لِلرِّعَافِ', 'هٰذَا دَوَاءٌ لِلْمَغْصِ'],
       jawaban: 3,
     },
     {
       gambar: '💊🌡️',
       pertanyaan: 'Obat untuk demam: هٰذَا دَوَاءٌ ....',
-      pilihan: ['لِلْحُمَّى', 'لِلْحِكَّةِ', 'لِلسُّعَالِ', 'لِلْقُلَاعِ'],
+      pilihan: ['لِلْحُمَّى', 'لِلْحَكَّةِ', 'لِلسُّعَالِ', 'لِلْقُلَاعِ'],
       jawaban: 0,
     },
     {
@@ -432,7 +432,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '🩸🔍',
-      pertanyaan: 'رُعَافٌ adalah keluarnya sedikit darah dari ...',
+      pertanyaan: 'رِعَافٌ adalah keluarnya sedikit darah dari ...',
       pilihan: ['telinga', 'mata', 'hidung', 'tangan'],
       jawaban: 2,
     },
@@ -513,7 +513,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '🖼️🔤',
-      pertanyaan: 'Pilih gambar untuk kata عُطَاسٌ!',
+      pertanyaan: 'Pilih gambar untuk kata عَطَسٌ!',
       pilihan: ['Demam', 'Sariawan', 'Bersin', 'Gatal'],
       ikonPilihan: ['🤒', '👄', '🤧', '🦟'],
       jawaban: 2,
@@ -527,14 +527,14 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '🖼️🔎',
-      pertanyaan: 'Pilih gambar untuk kata رُعَافٌ!',
+      pertanyaan: 'Pilih gambar untuk kata رِعَافٌ!',
       pilihan: ['Mimisan', 'Bersin', 'Sakit kepala', 'Batuk'],
       ikonPilihan: ['🩸', '🤧', '🤕', '😷'],
       jawaban: 0,
     },
     {
       gambar: '🖼️❓',
-      pertanyaan: 'Pilih gambar untuk kata حِكَّةٌ!',
+      pertanyaan: 'Pilih gambar untuk kata حَكَّةٌ!',
       pilihan: ['Demam', 'Gatal karena digigit nyamuk', 'Mimisan', 'Sakit kepala'],
       ikonPilihan: ['🤒', '🦟', '🩸', '🤕'],
       jawaban: 1,
@@ -555,7 +555,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '🗣️🖼️',
-      pertanyaan: 'Pilih gambar untuk ucapan أَشْعُرُ بِالزُّكَامِ',
+      pertanyaan: 'Pilih gambar untuk ucapan أَشْعُرُ بِالزُّكَّامِ',
       pilihan: ['Pilek', 'Sakit kepala', 'Gatal', 'Mimisan'],
       ikonPilihan: ['🤧', '🤕', '🦟', '🩸'],
       jawaban: 0,
@@ -618,7 +618,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '👧🗣️',
-      pertanyaan: 'Zahra berkata, "أَشْعُرُ بِالْعُطَاسِ" Gambar yang sesuai dengan keadaan Zahra adalah ...',
+      pertanyaan: 'Zahra berkata, "أَشْعُرُ بِالْعَطَسِ" Gambar yang sesuai dengan keadaan Zahra adalah ...',
       pilihan: ['Mimisan', 'Bersin', 'Demam', 'Sariawan'],
       ikonPilihan: ['🩸', '🤧', '🤒', '👄'],
       jawaban: 1,
@@ -653,7 +653,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '💬🖼️',
-      pertanyaan: 'Apoteker berkata, "هٰذَا دَوَاءٌ لِلرُّعَافِ" Obat itu untuk ...',
+      pertanyaan: 'Apoteker berkata, "هٰذَا دَوَاءٌ لِلرِّعَافِ" Obat itu untuk ...',
       pilihan: ['Demam', 'Batuk', 'Mimisan', 'Bersin'],
       ikonPilihan: ['🤒', '😷', '🩸', '🤧'],
       jawaban: 2,
@@ -695,7 +695,7 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'benarSalah',
       gambar: '🧠',
-      pertanyaan: 'Kata زُكَامٌ artinya pilek.',
+      pertanyaan: 'Kata زُكَّامٌ artinya flu.',
       jawaban: true,
     },
     {
@@ -734,16 +734,16 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'benarSalah',
       gambar: '✏️',
-      pertanyaan: 'Pada kalimat أَشْعُرُ بِالزُّكَامِ, kata sesudah huruf بِـ berharakat kasrah di akhirnya.',
+      pertanyaan: 'Pada kalimat أَشْعُرُ بِالزُّكَّامِ, kata sesudah huruf بِـ berharakat kasrah di akhirnya.',
       jawaban: true,
       pembahasan: 'Huruf بِـ adalah huruf jar, jadi kata sesudahnya berharakat kasrah.',
     },
     {
       jenis: 'benarSalah',
       gambar: '💬',
-      pertanyaan: 'هٰذَا دَوَاءٌ لِلْحِكَّةِ artinya "Ini obat untuk batuk".',
+      pertanyaan: 'هٰذَا دَوَاءٌ لِلْحَكَّةِ artinya "Ini obat untuk batuk".',
       jawaban: false,
-      pembahasan: 'حِكَّةٌ artinya gatal, jadi artinya "Ini obat untuk gatal".',
+      pembahasan: 'حَكَّةٌ artinya gatal, jadi artinya "Ini obat untuk gatal".',
     },
     {
       jenis: 'benarSalah',
@@ -761,7 +761,7 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'benarSalah',
       gambar: '🔎',
-      pertanyaan: 'رُعَافٌ adalah keluarnya sedikit darah dari hidung.',
+      pertanyaan: 'رِعَافٌ adalah keluarnya sedikit darah dari hidung.',
       jawaban: true,
     },
     {
@@ -871,9 +871,9 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'benarSalah',
       gambar: '🧠',
-      pertanyaan: 'Kata حِكَّةٌ artinya bersin.',
+      pertanyaan: 'Kata حَكَّةٌ artinya bersin.',
       jawaban: false,
-      pembahasan: 'حِكَّةٌ artinya gatal. Bersin adalah عُطَاسٌ.',
+      pembahasan: 'حَكَّةٌ artinya gatal. Bersin adalah عَطَسٌ.',
     },
     {
       jenis: 'isian',
@@ -922,7 +922,7 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'isian',
       gambar: '🔤⌨️',
-      pertanyaan: 'Dalam bahasa Indonesia, رُعَافٌ disebut ....',
+      pertanyaan: 'Dalam bahasa Indonesia, رِعَافٌ disebut ....',
       jawaban: ['mimisan'],
       petunjuk: 'Ketik satu kata',
     },
@@ -943,8 +943,8 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'isian',
       gambar: '💬⌨️',
-      pertanyaan: 'Apoteker berkata, "هٰذَا دَوَاءٌ لِلزُّكَامِ" Obat itu untuk penyakit ....',
-      jawaban: ['pilek', 'flu', 'selesma', 'influenza'],
+      pertanyaan: 'Apoteker berkata, "هٰذَا دَوَاءٌ لِلزُّكَّامِ" Obat itu untuk penyakit ....',
+      jawaban: ['flu', 'influenza', 'pilek', 'selesma'],
       petunjuk: 'Ketik satu kata',
     },
     {
@@ -1089,7 +1089,7 @@ export const MODUL_INI: Modul = {
       jenis: 'urutkan',
       gambar: '👦🤧',
       pertanyaan: 'Urutkan percakapan Bilal di apotek!',
-      langkah: ['Apoteker: مَا بِكَ يَا بِلَالُ؟', 'Bilal: أَشْعُرُ بِالزُّكَامِ.', 'Apoteker: تَفَضَّلْ، هٰذَا دَوَاءٌ لِلزُّكَامِ.', 'Bilal: شُكْرًا.'],
+      langkah: ['Apoteker: مَا بِكَ يَا بِلَالُ؟', 'Bilal: أَشْعُرُ بِالزُّكَّامِ.', 'Apoteker: تَفَضَّلْ، هٰذَا دَوَاءٌ لِلزُّكَّامِ.', 'Bilal: شُكْرًا.'],
     },
     {
       jenis: 'urutkan',
@@ -1137,19 +1137,19 @@ export const MODUL_INI: Modul = {
       jenis: 'pasangkan',
       gambar: '🧩',
       pertanyaan: 'Pasangkan nama penyakit dengan artinya!',
-      pasangan: [['حُمَّى', 'demam'], ['سُعَالٌ', 'batuk'], ['زُكَامٌ', 'pilek'], ['صُدَاعٌ', 'sakit kepala']],
+      pasangan: [['حُمَّى', 'demam'], ['سُعَالٌ', 'batuk'], ['زُكَّامٌ', 'flu'], ['صُدَاعٌ', 'sakit kepala']],
     },
     {
       jenis: 'pasangkan',
       gambar: '🔗',
       pertanyaan: 'Pasangkan nama penyakit dengan artinya!',
-      pasangan: [['مَغْصٌ', 'sakit perut'], ['رُعَافٌ', 'mimisan'], ['قُلَاعٌ', 'sariawan'], ['دُمَّلٌ', 'bisul']],
+      pasangan: [['مَغْصٌ', 'sakit perut'], ['رِعَافٌ', 'mimisan'], ['قُلَاعٌ', 'sariawan'], ['دُمَّلٌ', 'bisul']],
     },
     {
       jenis: 'pasangkan',
       gambar: '🧩🔗',
       pertanyaan: 'Pasangkan kata dengan artinya!',
-      pasangan: [['حِكَّةٌ', 'gatal'], ['عُطَاسٌ', 'bersin'], ['مَرَضٌ', 'penyakit'], ['مَرِيْضٌ', 'orang sakit']],
+      pasangan: [['حَكَّةٌ', 'gatal'], ['عَطَسٌ', 'bersin'], ['مَرَضٌ', 'penyakit'], ['مَرِيْضٌ', 'orang sakit']],
     },
     {
       jenis: 'pasangkan',
@@ -1174,7 +1174,7 @@ export const MODUL_INI: Modul = {
       jenis: 'pasangkan',
       gambar: '🔍🩺',
       pertanyaan: 'Pasangkan penyakit dengan bagian tubuh yang terasa sakit!',
-      pasangan: [['صُدَاعٌ', 'kepala'], ['مَغْصٌ', 'perut'], ['رُعَافٌ', 'hidung'], ['قُلَاعٌ', 'mulut']],
+      pasangan: [['صُدَاعٌ', 'kepala'], ['مَغْصٌ', 'perut'], ['رِعَافٌ', 'hidung'], ['قُلَاعٌ', 'mulut']],
     },
     {
       jenis: 'pasangkan',
@@ -1186,19 +1186,19 @@ export const MODUL_INI: Modul = {
       jenis: 'pasangkan',
       gambar: '🗣️🔗',
       pertanyaan: 'Pasangkan kalimat dengan artinya!',
-      pasangan: [['أَشْعُرُ بِالزُّكَامِ', 'Saya merasa pilek.'], ['أَشْعُرُ بِالرُّعَافِ', 'Saya merasa mimisan.'], ['أَشْعُرُ بِالْحِكَّةِ', 'Saya merasa gatal.'], ['أَشْعُرُ بِالْقُلَاعِ', 'Saya merasa sariawan.']],
+      pasangan: [['أَشْعُرُ بِالزُّكَّامِ', 'Saya merasa flu.'], ['أَشْعُرُ بِالرِّعَافِ', 'Saya merasa mimisan.'], ['أَشْعُرُ بِالْحَكَّةِ', 'Saya merasa gatal.'], ['أَشْعُرُ بِالْقُلَاعِ', 'Saya merasa sariawan.']],
     },
     {
       jenis: 'pasangkan',
       gambar: '💊🗣️',
       pertanyaan: 'Pasangkan kalimat dengan artinya!',
-      pasangan: [['هٰذَا دَوَاءٌ لِلسُّعَالِ', 'Ini obat untuk batuk.'], ['هٰذَا دَوَاءٌ لِلْحُمَّى', 'Ini obat untuk demam.'], ['هٰذَا دَوَاءٌ لِلدُّمَّلِ', 'Ini obat untuk bisul.'], ['هٰذَا دَوَاءٌ لِلْحِكَّةِ', 'Ini obat untuk gatal.']],
+      pasangan: [['هٰذَا دَوَاءٌ لِلسُّعَالِ', 'Ini obat untuk batuk.'], ['هٰذَا دَوَاءٌ لِلْحُمَّى', 'Ini obat untuk demam.'], ['هٰذَا دَوَاءٌ لِلدُّمَّلِ', 'Ini obat untuk bisul.'], ['هٰذَا دَوَاءٌ لِلْحَكَّةِ', 'Ini obat untuk gatal.']],
     },
     {
       jenis: 'pasangkan',
       gambar: '💊💬',
       pertanyaan: 'Pasangkan kalimat dengan artinya!',
-      pasangan: [['هٰذَا دَوَاءٌ لِلزُّكَامِ', 'Ini obat untuk pilek.'], ['هٰذَا دَوَاءٌ لِلصُّدَاعِ', 'Ini obat untuk sakit kepala.'], ['هٰذَا دَوَاءٌ لِلْمَغْصِ', 'Ini obat untuk sakit perut.'], ['هٰذَا دَوَاءٌ لِلْقُلَاعِ', 'Ini obat untuk sariawan.']],
+      pasangan: [['هٰذَا دَوَاءٌ لِلزُّكَّامِ', 'Ini obat untuk flu.'], ['هٰذَا دَوَاءٌ لِلصُّدَاعِ', 'Ini obat untuk sakit kepala.'], ['هٰذَا دَوَاءٌ لِلْمَغْصِ', 'Ini obat untuk sakit perut.'], ['هٰذَا دَوَاءٌ لِلْقُلَاعِ', 'Ini obat untuk sariawan.']],
     },
     {
       jenis: 'pasangkan',
@@ -1264,25 +1264,25 @@ export const MODUL_INI: Modul = {
       jenis: 'pasangkan',
       gambar: '🔗',
       pertanyaan: 'Pasangkan nama sakit dengan bahasa Arabnya!',
-      pasangan: [['sakit kepala', 'صُدَاعٌ'], ['sakit perut', 'مَغْصٌ'], ['batuk', 'سُعَالٌ'], ['gatal', 'حِكَّةٌ'], ['mimisan', 'رُعَافٌ']],
+      pasangan: [['sakit kepala', 'صُدَاعٌ'], ['sakit perut', 'مَغْصٌ'], ['batuk', 'سُعَالٌ'], ['gatal', 'حَكَّةٌ'], ['mimisan', 'رِعَافٌ']],
     },
     {
       jenis: 'pasangkan',
       gambar: '🧩',
       pertanyaan: 'Pasangkan nama sakit dengan bahasa Arabnya!',
-      pasangan: [['demam', 'حُمَّى'], ['pilek', 'زُكَامٌ'], ['bersin', 'عُطَاسٌ'], ['sariawan', 'قُلَاعٌ'], ['bisul', 'دُمَّلٌ']],
+      pasangan: [['demam', 'حُمَّى'], ['flu', 'زُكَّامٌ'], ['bersin', 'عَطَسٌ'], ['sariawan', 'قُلَاعٌ'], ['bisul', 'دُمَّلٌ']],
     },
     {
       jenis: 'pasangkan',
       gambar: '🗣️💊',
       pertanyaan: 'Pasangkan keluhan pasien dengan obat yang diberikan!',
-      pasangan: [['أَشْعُرُ بِالسُّعَالِ', 'هٰذَا دَوَاءٌ لِلسُّعَالِ'], ['أَشْعُرُ بِالْحُمَّى', 'هٰذَا دَوَاءٌ لِلْحُمَّى'], ['أَشْعُرُ بِالْحِكَّةِ', 'هٰذَا دَوَاءٌ لِلْحِكَّةِ'], ['أَشْعُرُ بِالرُّعَافِ', 'هٰذَا دَوَاءٌ لِلرُّعَافِ']],
+      pasangan: [['أَشْعُرُ بِالسُّعَالِ', 'هٰذَا دَوَاءٌ لِلسُّعَالِ'], ['أَشْعُرُ بِالْحُمَّى', 'هٰذَا دَوَاءٌ لِلْحُمَّى'], ['أَشْعُرُ بِالْحَكَّةِ', 'هٰذَا دَوَاءٌ لِلْحَكَّةِ'], ['أَشْعُرُ بِالرِّعَافِ', 'هٰذَا دَوَاءٌ لِلرِّعَافِ']],
     },
     {
       jenis: 'pasangkan',
       gambar: '💬💊',
       pertanyaan: 'Pasangkan keluhan pasien dengan obat yang diberikan!',
-      pasangan: [['أَشْعُرُ بِالزُّكَامِ', 'هٰذَا دَوَاءٌ لِلزُّكَامِ'], ['أَشْعُرُ بِالصُّدَاعِ', 'هٰذَا دَوَاءٌ لِلصُّدَاعِ'], ['أَشْعُرُ بِالْمَغْصِ', 'هٰذَا دَوَاءٌ لِلْمَغْصِ'], ['أَشْعُرُ بِالْقُلَاعِ', 'هٰذَا دَوَاءٌ لِلْقُلَاعِ']],
+      pasangan: [['أَشْعُرُ بِالزُّكَّامِ', 'هٰذَا دَوَاءٌ لِلزُّكَّامِ'], ['أَشْعُرُ بِالصُّدَاعِ', 'هٰذَا دَوَاءٌ لِلصُّدَاعِ'], ['أَشْعُرُ بِالْمَغْصِ', 'هٰذَا دَوَاءٌ لِلْمَغْصِ'], ['أَشْعُرُ بِالْقُلَاعِ', 'هٰذَا دَوَاءٌ لِلْقُلَاعِ']],
     },
     {
       jenis: 'pasangkan',
