@@ -10,7 +10,7 @@ export const lapor = (bab: string, no: number, pesan: string) => {
 export const norm = (t: string) =>
   t
     .toLowerCase()
-    .replace(/[^\p{L}\p{M}\p{N} ]/gu, ' ')
+    .replace(/[^\p{L}\p{M}\p{N} +−×÷:=<>]/gu, ' ')
     .replace(/\s+/g, ' ')
     .trim()
 
