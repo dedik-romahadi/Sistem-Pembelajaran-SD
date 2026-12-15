@@ -3,7 +3,7 @@ import type { Modul } from '../../kurikulum'
 // Bahasa Arab kelas 3: Di Restoran (فِي الْمَطْعَمِ). Cakupan mengikuti buku pegangan sekolah; semua materi dan soal ditulis sendiri.
 
 const PESAN_HASAN = "Pelayan: أَهْلًا وَسَهْلًا. مَاذَا تُرِيْدُ؟\nHasan: أُرِيْدُ أَنْ آكُلَ رُزًّا وَسَمَكًا.\nPelayan: وَمَاذَا تُرِيْدُ أَنْ تَشْرَبَ؟\nHasan: أُرِيْدُ أَنْ أَشْرَبَ شَايًا.\nPelayan: تَفَضَّلْ.\nHasan: شُكْرًا."
-const SALMA_LAPAR = "Ibu: مَاذَا بِكِ يَا سَلْمَى؟\nSalma: أَنَا جَائِعَةٌ يَا أُمِّيْ.\nIbu: هَلْ تُرِيْدِيْنَ أَنْ تَأْكُلِيْ عَصِيْدَةً؟\nSalma: لَا، أُرِيْدُ أَنْ آكُلَ شَعْرِيَّةً.\nIbu: هَيَّا!"
+const SALMA_LAPAR = "Ibu: مَاذَا بِكِ يَا سَلْمَى؟\nSalma: أَنَا جَائِعَةٌ يَا أُمِّيْ.\nIbu: هَلْ تُرِيْدِيْنَ أَنْ تَأْكُلِيْ عَصِيْدَةً؟\nSalma: لَا، أُرِيْدُ أَنْ آكُلَ شَعِيْرِيَّةً.\nIbu: هَيَّا!"
 const UMAR_HAUS = "Ali: مَاذَا بِكَ يَا عُمَرُ؟\nUmar: أَنَا عَاطِشٌ.\nAli: هَلْ تُرِيْدُ أَنْ تَشْرَبَ عَصِيْرًا؟\nUmar: نَعَمْ، أُرِيْدُ أَنْ أَشْرَبَ عَصِيْرًا."
 
 export const MODUL_INI: Modul = {
@@ -13,7 +13,7 @@ export const MODUL_INI: Modul = {
   ringkasan: "Kosakata makanan, minuman, dan alat makan, percakapan memesan dengan pola أُرِيْدُ أَنْ ..., angka 27–29, serta adab makan Islami.",
   materi: [
     "Restoran dalam bahasa Arab disebut مَطْعَمٌ. Di sana ada طَعَامٌ (makanan) dan شَرَابٌ (minuman). Daftar menu disebut قَائِمَةُ الطَّعَامِ. Pelayan disebut نَادِلٌ, dan juru masak disebut طَبَّاخٌ.",
-    "Nama makanan: رُزٌّ (nasi), سَمَكٌ (ikan), لَحْمٌ (daging), بَيْضَةٌ (telur), عَصِيْدَةٌ (bubur), شَعْرِيَّةٌ (mi), سَلَطَةٌ (salad), خُبْزٌ (roti), فَاكِهَةٌ (buah), dan إِدَامٌ (lauk). Pelengkapnya: فِلْفِلٌ (cabai), شَطَّةٌ (saus sambal), dan صَلْصَةُ الصُّوْيَا (kecap).",
+    "Nama makanan: رُزٌّ (nasi), سَمَكٌ (ikan), لَحْمٌ (daging), بَيْضَةٌ (telur), عَصِيْدَةٌ (bubur), شَعِيْرِيَّةٌ (mi), سَلَطَةٌ (salad), خُبْزٌ (roti), فَاكِهَةٌ (buah), dan إِدَامٌ (lauk). Pelengkapnya: فِلْفِلٌ (cabai), شَطَّةٌ (saus sambal), dan صَلْصَةُ الصُّوْيَا (kecap).",
     "Nama minuman: مَاءٌ (air), شَايٌ (teh), قَهْوَةٌ (kopi), حَلِيْبٌ (susu), dan عَصِيْرٌ (jus). Alat makan: صَحْنٌ (piring), مِلْعَقَةٌ (sendok), شَوْكَةٌ (garpu), سِكِّيْنٌ (pisau), كُوْبٌ (gelas), dan مَائِدَةٌ (meja makan).",
     "Kata benda ada yang mudzakkar (laki-laki) dan muannats (perempuan). Kata yang berakhiran ة biasanya muannats, misalnya قَهْوَةٌ dan بَيْضَةٌ. Anak laki-laki berkata أَنَا جَائِعٌ (saya lapar) dan أَنَا عَاطِشٌ (saya haus). Anak perempuan berkata أَنَا جَائِعَةٌ dan أَنَا عَاطِشَةٌ.",
     "Untuk mengatakan keinginan, pakai pola أُرِيْدُ أَنْ lalu kata kerja kedua berharakat akhir fathah. Contoh: أُرِيْدُ أَنْ آكُلَ (saya ingin makan), أُرِيْدُ أَنْ أَشْرَبَ (minum), أَجْلِسَ (duduk), أَدْرُسَ (belajar), أَقْرَأَ (membaca), أَشْتَرِيَ (membeli), أَسْمَعَ (mendengar), dan أَرْجِعَ (pulang). Kita bisa menambah nama makanan: أُرِيْدُ أَنْ آكُلَ رُزًّا.",
@@ -149,7 +149,7 @@ export const MODUL_INI: Modul = {
     {
       gambar: "🥣",
       pertanyaan: "Bahasa Arab dari \"bubur\" adalah ....",
-      pilihan: ["عَصِيْرٌ", "شَعْرِيَّةٌ", "إِدَامٌ", "عَصِيْدَةٌ"],
+      pilihan: ["عَصِيْرٌ", "شَعِيْرِيَّةٌ", "إِدَامٌ", "عَصِيْدَةٌ"],
       jawaban: 3,
       pembahasan: "Hati-hati: عَصِيْدَةٌ adalah bubur, sedangkan عَصِيْرٌ adalah jus.",
     },
@@ -345,7 +345,7 @@ export const MODUL_INI: Modul = {
       pertanyaan: "Salma ingin makan apa?",
       pilihan: ["Mi", "Bubur", "Nasi", "Salad"],
       jawaban: 0,
-      pembahasan: "Salma menolak bubur (لَا) dan memilih شَعْرِيَّةٌ, yaitu mi.",
+      pembahasan: "Salma menolak bubur (لَا) dan memilih شَعِيْرِيَّةٌ, yaitu mi.",
     },
     {
       gambar: "🧠",
@@ -558,7 +558,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: "🖼️",
-      pertanyaan: "Manakah gambar شَعْرِيَّةٌ?",
+      pertanyaan: "Manakah gambar شَعِيْرِيَّةٌ?",
       pilihan: ["Nasi", "Salad", "Telur", "Mi"],
       ikonPilihan: ["🍚", "🥗", "🥚", "🍜"],
       jawaban: 3,
@@ -888,9 +888,9 @@ export const MODUL_INI: Modul = {
     {
       jenis: "benarSalah",
       gambar: "📝",
-      pertanyaan: "شَعْرِيَّةٌ artinya bubur.",
+      pertanyaan: "شَعِيْرِيَّةٌ artinya bubur.",
       jawaban: false,
-      pembahasan: "شَعْرِيَّةٌ artinya mi. Bubur adalah عَصِيْدَةٌ.",
+      pembahasan: "شَعِيْرِيَّةٌ artinya mi. Bubur adalah عَصِيْدَةٌ.",
     },
     {
       jenis: "benarSalah",
@@ -984,7 +984,7 @@ export const MODUL_INI: Modul = {
     {
       jenis: "isian",
       gambar: "🎯",
-      pertanyaan: "Arti kata شَعْرِيَّةٌ adalah ....",
+      pertanyaan: "Arti kata شَعِيْرِيَّةٌ adalah ....",
       jawaban: ["mi", "mie"],
       petunjuk: "Ketik artinya dalam bahasa Indonesia",
     },
@@ -1293,7 +1293,7 @@ export const MODUL_INI: Modul = {
       gambar: "✏️",
       pertanyaan: "Pasangkan nama hidangan dengan artinya!",
       pasangan: [
-        ["شَعْرِيَّةٌ", "Mi"],
+        ["شَعِيْرِيَّةٌ", "Mi"],
         ["سَلَطَةٌ", "Salad"],
         ["عَصِيْدَةٌ", "Bubur"],
         ["فَاكِهَةٌ", "Buah"],

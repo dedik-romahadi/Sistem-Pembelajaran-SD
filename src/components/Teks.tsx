@@ -10,6 +10,14 @@ const POTONGAN_ARAB = new RegExp(`[${HURUF_ARAB}](?:[${HURUF_ARAB}\\s]*[${HURUF_
  */
 export function Teks({ children }: { children: string }) {
   if (!/[؀-ۿ]/.test(children)) return <>{children}</>
+  // Kalimat yang seluruhnya Arab (tanpa huruf Latin) ditampilkan utuh dari kanan ke kiri, supaya
+  // titik, titik dua, dan tanda tanya di dalamnya ikut berada di posisi yang benar.
+  if (!/[A-Za-z]/.test(children))
+    return (
+      <bdi dir="rtl" lang="ar" className="arab">
+        {children}
+      </bdi>
+    )
   const hasil: React.ReactNode[] = []
   let akhir = 0
   for (const m of children.matchAll(POTONGAN_ARAB)) {

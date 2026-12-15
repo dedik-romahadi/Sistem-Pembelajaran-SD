@@ -292,7 +292,7 @@ export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚
       <div key={`${indeks}-${s.id}`} className="kartu-soal muncul-geser">
         <span className={`label-jenis jenis-${jenisSoal(s)}`}>{LABEL_JENIS[jenisSoal(s)]}</span>
         <Ilustrasi soal={s} nomor={indeks} />
-        {s.bacaan && <blockquote className="bacaan">{s.bacaan}</blockquote>}
+        {s.bacaan && <blockquote className="bacaan"><Teks>{s.bacaan}</Teks></blockquote>}
         <div className="kepala-soal">
           <h3><Teks>{s.pertanyaan}</Teks></h3>
           <TombolBaca teks={teksDibacakan(s)} label="Dengarkan" />
