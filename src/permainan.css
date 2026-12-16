@@ -786,3 +786,329 @@
     font-size: 0.9rem;
   }
 }
+
+/* ===== Koin ===== */
+.koin {
+  display: inline-block;
+  flex-shrink: 0;
+  vertical-align: -0.22em;
+}
+
+.kepala .tautan-koin {
+  position: relative;
+  margin-left: auto;
+}
+
+.tautan-koin i {
+  position: absolute;
+  top: -0.6rem;
+  right: -0.5rem;
+  font-style: normal;
+  animation: hadiah-lompat 1.2s ease-in-out infinite;
+}
+
+@keyframes hadiah-lompat {
+  50% {
+    transform: translateY(-4px) rotate(8deg);
+  }
+}
+
+.koin-didapat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.6rem 1.6rem;
+  border-radius: var(--radius);
+  background: #fef3c7;
+  color: #92400e;
+  animation: pop-kombo 0.6s 0.3s cubic-bezier(0.34, 1.8, 0.64, 1) both;
+}
+
+.koin-didapat strong {
+  font-size: 1.5rem;
+  font-weight: 900;
+}
+
+.koin-didapat small {
+  font-weight: 700;
+}
+
+.kabar-hadiah {
+  display: block;
+  text-align: center;
+  margin: 0.6rem 0;
+  padding: 0.6rem 1.1rem;
+  border-radius: 18px;
+  background: #dcfce7;
+  color: #166534;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+/* ===== Misi harian ===== */
+.tombol-sambutan {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.misi-harian,
+.cara-koin {
+  margin: 1.5rem 0;
+  padding: 1rem 1.25rem 1.1rem;
+  border-radius: var(--radius);
+  background: #fff;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.07);
+}
+
+.misi-harian h2,
+.cara-koin h2 {
+  margin: 0 0 0.6rem;
+}
+
+.misi-harian ul {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.misi-harian li {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  min-height: 4rem;
+  padding: 0.55rem 0.9rem;
+  border-radius: 18px;
+  background: #f1f5f9;
+}
+
+.misi-harian li.siap {
+  background: #fef3c7;
+}
+
+.misi-harian li.diambil {
+  background: #dcfce7;
+}
+
+.ikon-misi {
+  font-size: 1.7rem;
+}
+
+.isi-misi {
+  display: grid;
+  flex: 1;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  column-gap: 0.6rem;
+  min-width: 0;
+}
+
+.isi-misi strong {
+  grid-column: 1 / -1;
+  line-height: 1.25;
+}
+
+.isi-misi small {
+  font-weight: 800;
+  color: #475569;
+}
+
+.bilah-misi {
+  height: 10px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.bilah-misi span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: #22c55e;
+  transition: width 0.6s ease;
+}
+
+.nilai-hadiah {
+  font-weight: 900;
+  color: #92400e;
+  white-space: nowrap;
+}
+
+.tombol-hadiah {
+  padding-inline: 0.9rem;
+  white-space: nowrap;
+  animation: tombol-ajak 1.4s ease-in-out infinite;
+}
+
+@keyframes tombol-ajak {
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.sudah-diambil {
+  display: grid;
+  place-items: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  background: #16a34a;
+  color: #fff;
+  font-weight: 900;
+}
+
+.misi-harian > p {
+  margin: 0.8rem 0 0;
+  font-weight: 700;
+  color: #475569;
+}
+
+.cara-koin ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+/* ===== Kamar Owi ===== */
+.panggung-owi {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  padding: 1rem 1rem 1.2rem;
+  border: 6px solid #fff;
+  border-radius: 30px;
+  background: radial-gradient(ellipse 60% 22% at 50% 66%, #a78bfa, transparent), linear-gradient(180deg, #312e81, #6d28d9);
+  color: #fff;
+  box-shadow: 0 8px 0 rgba(0, 0, 0, 0.08);
+  scroll-margin-top: 125px;
+}
+
+.panggung-owi > :not(.suasana) {
+  position: relative;
+}
+
+.panggung-owi h1 {
+  margin: 0;
+  color: #fff;
+}
+
+.saldo {
+  margin: 0.3rem 0 2rem;
+  padding: 0.2rem 1rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  font-size: 1.15rem;
+}
+
+.papan-kostum {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 0.6rem;
+  min-height: 7.2rem;
+  margin-top: 0.8rem;
+  text-align: center;
+}
+
+.papan-kostum p {
+  margin: 0;
+  font-weight: 700;
+}
+
+.papan-kostum .baris-tombol {
+  margin: 0;
+}
+
+.rak-kostum h2 {
+  margin: 1.5rem 0 0.7rem;
+}
+
+.rak-kostum ul {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.9rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.kotak-kostum {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  width: 100%;
+  height: 100%;
+  padding: 1.5rem 0.5rem 0.7rem;
+  border: 3px solid #e2e8f0;
+  border-radius: var(--radius);
+  background: #fff;
+  color: var(--teks);
+  font: inherit;
+  cursor: pointer;
+  box-shadow: 0 5px 0 #cbd5e1;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.kotak-kostum:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 0 #cbd5e1;
+}
+
+.kotak-kostum:active {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 #cbd5e1;
+}
+
+.kotak-kostum.dicoba {
+  border-color: #8b5cf6;
+  background: #f5f3ff;
+}
+
+.kotak-kostum.dipakai {
+  border-color: #16a34a;
+  background: #f0fdf4;
+}
+
+.kotak-kostum small {
+  font-weight: 800;
+  color: #64748b;
+}
+
+.kotak-kostum small.cukup {
+  color: #92400e;
+}
+
+.kotak-kostum.dipakai small {
+  color: #15803d;
+}
+
+/* Contoh di rak diam dan tidak menangkap ketukan; hanya Owi di panggung yang bergerak. */
+.contoh-kostum {
+  pointer-events: none;
+}
+
+.contoh-kostum .owi,
+.contoh-kostum .owi * {
+  animation: none !important;
+}
+
+@media (max-width: 600px) {
+  .rak-kostum ul {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .misi-harian {
+    padding-inline: 0.8rem;
+  }
+
+  .misi-harian li {
+    gap: 0.6rem;
+    padding-inline: 0.7rem;
+  }
+}

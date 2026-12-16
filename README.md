@@ -43,6 +43,9 @@ Dibangun dengan Vite + React + TypeScript, data akun dan nilai di Firebase, disa
 - **Tampilan permainan** di semua kelas dan mapel: tiap mapel punya dunianya sendiri (peta petualangan), latihan
   berupa misi per babak dengan kombo dan peti harta. Modul baru otomatis masuk ke peta; dunia diatur di `src/lib/dunia.ts`.
 - **Gamifikasi**: 1–3 bintang per modul (nilai terbaik disimpan), lencana, dan streak hari belajar.
+- **Koin, Kamar Owi, dan misi harian** (khusus siswa): 1 koin per jawaban benar di misi atau per soal salah yang
+  diperbaiki, 10 koin per bintang, dan hadiah tiga misi harian. Koin dipakai membeli kostum Owi di `#/owi`.
+  Harga, hadiah, dan daftar misi ada di `src/lib/permainan.ts`; gambar kostum di `src/components/Kostum.tsx`.
 - **Maskot Owi** (SVG buatan sendiri), tema ceria dengan animasi; menghormati pengaturan *kurangi gerakan*.
 - **Akun tiga peran**: siswa, guru, orang tua (orang tua bisa menghubungkan beberapa anak).
 - **Wajib masuk sebelum belajar**: tamu hanya melihat beranda; halaman kelas, materi, latihan, dan rapor
@@ -98,7 +101,7 @@ Semua materi ada di [`src/data/kurikulum.ts`](src/data/kurikulum.ts). Tambahkan 
 
 | Koleksi | Dokumen | Isi |
 |---|---|---|
-| `users` | `{uid}` | `nama`, `peran` (`siswa`/`guru`/`ortu`), `kelas`, `anakUids` (kode siswa anak, maks. 10), `streakHari`, `streakTerakhir`, `soalSalah` (id soal yang terakhir dijawab salah), `soalTerakhir` (per modul: id soal paket latihan terakhir) |
+| `users` | `{uid}` | `nama`, `peran` (`siswa`/`guru`/`ortu`), `kelas`, `anakUids` (kode siswa anak, maks. 10), `streakHari`, `streakTerakhir`, `soalSalah` (id soal yang terakhir dijawab salah), `soalTerakhir` (per modul: id soal paket latihan terakhir), `permainan` (`koin`, `kostum`, `pakai`, `harian`; saldo dihitung: koin + 10 × bintang − harga kostum) |
 | `hasil` | `{uid}_{modulId}` | nilai **terbaik** per modul: `uid`, `nama`, `kelas`, `modulId`, `skor`, `total`, `waktu` |
 
 Jangan menyimpan data pribadi siswa di repositori ini; repo bersifat publik.

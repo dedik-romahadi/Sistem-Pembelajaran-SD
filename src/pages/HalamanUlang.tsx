@@ -5,6 +5,7 @@ import { Kuis } from '../components/Kuis'
 import { OwiBicara } from '../components/Maskot'
 import { DAFTAR_MAPEL, MODUL, type Soal } from '../data/kurikulum'
 import { useAuth } from '../lib/auth'
+import { usePermainan } from '../lib/permainan'
 import { bunyi } from '../lib/suara'
 import { catatJawaban, useSoalSalah } from '../lib/ulang'
 
@@ -13,6 +14,7 @@ import { catatJawaban, useSoalSalah } from '../lib/ulang'
 export default function HalamanUlang() {
   const { kelas, mapel } = useParams()
   const { profil } = useAuth()
+  const { catatPerbaikan } = usePermainan()
   const navigasi = useNavigate()
   const idSalah = useSoalSalah()
   // Daftar soal dibekukan saat latihan dimulai, agar tidak berubah ketika soal dijawab benar.
@@ -41,7 +43,11 @@ export default function HalamanUlang() {
         {latihan ? (
           <Kuis
             soal={latihan}
-            onJawab={(s, benar) => s.id && catatJawaban(profil?.uid, s.id, benar)}
+            onJawab={(s, benar) => {
+              if (!s.id) return
+              if (benar && idSalah.includes(s.id)) catatPerbaikan()
+              catatJawaban(profil?.uid, s.id, benar)
+            }}
             onKembali={() => navigasi(kembali)}
             labelKembali={`${info.ikon} Kembali ke ${info.nama}`}
           />

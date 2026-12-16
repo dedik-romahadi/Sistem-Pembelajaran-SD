@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react'
+import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react'
 import type {
   Gerak,
   Soal,
@@ -12,6 +12,7 @@ import { hitungBintang } from '../lib/nilai'
 import { SOAL_PER_BABAK, type JenisSuasana } from '../lib/dunia'
 import { bunyi, bunyiKombo, hentikanBacaan } from '../lib/suara'
 import { Bintang } from './Bintang'
+import { Koin } from './Koin'
 import { OwiBicara } from './Maskot'
 import { JalurMisi, JedaBabak, PetiHarta } from './Misi'
 import { TombolBaca } from './TombolBaca'
@@ -127,11 +128,16 @@ function Ilustrasi({ soal, nomor }: { soal: Soal; nomor: number }) {
   )
 }
 
+export type HadiahKoin = { koin: number; benar: number; bintangBaru: number }
+// Data tambahan saat latihan penuh selesai; `beriKoin` menampilkan koin yang didapat di layar hasil.
+export type HasilMain = { kombo: number; beriKoin: (h: HadiahKoin | null) => void }
+
 type Props = {
   soal: Soal[]
   // Ada = latihan penuh yang nilainya disimpan. Tidak ada = latihan ulang (nilai tidak disimpan).
-  onSelesai?: (skor: number) => Promise<string>
-  onJawab?: (soal: Soal, benar: boolean) => void
+  onSelesai?: (skor: number, hasil: HasilMain) => Promise<string>
+  // `ulang` = dijawab di latihan ulang (bukan latihan penuh yang dinilai).
+  onJawab?: (soal: Soal, benar: boolean, ulang: boolean) => void
   onKembali: () => void
   labelKembali?: string
   // Bila ada, "Latihan Lagi" mengambil paket soal baru (bank soal besar) alih-alih mengulang soal yang sama.
@@ -139,9 +145,11 @@ type Props = {
   // Tampilan permainan: jalur misi, jeda tiap babak, kombo, dan peti harta (tidak untuk latihan ulang).
   // Nilainya suasana latar jalur misi.
   misi?: JenisSuasana
+  // Pesan tambahan di layar hasil (mis. hadiah misi harian siap diambil).
+  kabar?: ReactNode
 }
 
-export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚 Pilih Modul Lain', ambilSoalBaru, misi }: Props) {
+export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚 Pilih Modul Lain', ambilSoalBaru, misi, kabar }: Props) {
   const [daftar, setDaftar] = useState(() => acakPosisiJawaban(soal))
   const [modeUlang, setModeUlang] = useState(!onSelesai)
   const [indeks, setIndeks] = useState(0)
@@ -157,6 +165,7 @@ export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚
   const [komboTerbaik, setKomboTerbaik] = useState(0)
   const [jeda, setJeda] = useState(false)
   const [petiTerbuka, setPetiTerbuka] = useState(false)
+  const [hadiah, setHadiah] = useState<HadiahKoin | null>(null)
   const tombolLanjut = useRef<HTMLButtonElement>(null)
   const wadah = useRef<HTMLDivElement>(null)
 
@@ -180,7 +189,7 @@ export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚
     hentikanBacaan()
     setTerjawab(true)
     setTepat(ok)
-    onJawab?.(s, ok)
+    onJawab?.(s, ok, modeUlang)
     setRiwayat((r) => [...r, ok])
     const beruntun = ok ? kombo + 1 : 0
     setKombo(beruntun)
@@ -225,7 +234,7 @@ export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚
       return
     }
     setPesanSimpan('Menyimpan nilai…')
-    setPesanSimpan(await onSelesai(benar).catch(() => 'Nilai gagal disimpan. Coba lagi nanti.'))
+    setPesanSimpan(await onSelesai(benar, { kombo: komboTerbaik, beriKoin: setHadiah }).catch(() => 'Nilai gagal disimpan. Coba lagi nanti.'))
   }
 
   function mulaiDari(baru: Soal[], ulang: boolean) {
@@ -242,6 +251,7 @@ export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚
     setKomboTerbaik(0)
     setJeda(false)
     setPetiTerbuka(false)
+    setHadiah(null)
   }
 
   if (selesai && bermisi && benar > 0 && !petiTerbuka) {
@@ -291,6 +301,17 @@ export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚
         <p className="skor-besar">
           {benar} <span>dari {daftar.length} benar</span>
         </p>
+        {hadiah && hadiah.koin > 0 && (
+          <div className="koin-didapat">
+            <strong>
+              <Koin ukuran={34} /> +{hadiah.koin} koin
+            </strong>
+            <small>
+              {hadiah.benar} jawaban benar{hadiah.bintangBaru > 0 && ` dan ${hadiah.bintangBaru} bintang baru`}
+            </small>
+          </div>
+        )}
+        {kabar}
         {bermisi && komboTerbaik >= 2 && (
           <p className="catatan">🔥 Kombo terpanjang: {komboTerbaik} jawaban benar beruntun</p>
         )}

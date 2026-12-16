@@ -1,6 +1,7 @@
 import type { CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
 import { OwiBicara } from '../components/Maskot'
+import { MisiHarian } from '../components/MisiHarian'
 import { PilihAnak } from '../components/PilihAnak'
 import { DAFTAR_KELAS, MODUL } from '../data/kurikulum'
 import { useAuth } from '../lib/auth'
@@ -50,12 +51,19 @@ export default function Beranda() {
             </Link>
           )}
           {siswa && (
-            <Link to={`/kelas/${siswa.kelas}`} className="tombol">
-              Lanjut ke Kelas {siswa.kelas} ➜
-            </Link>
+            <div className="tombol-sambutan">
+              <Link to={`/kelas/${siswa.kelas}`} className="tombol">
+                Lanjut ke Kelas {siswa.kelas}
+              </Link>
+              <Link to="/owi" className="tombol tombol-kedua">
+                🎩 Dandani Owi
+              </Link>
+            </div>
           )}
         </OwiBicara>
       </section>
+
+      <MisiHarian />
 
       <h2 className="judul-bagian">Pilih Kelas</h2>
       <PilihAnak />

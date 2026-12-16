@@ -3,7 +3,7 @@ import type { Soal } from '../data/kurikulum'
 import { useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { Bintang } from '../components/Bintang'
-import { Kuis } from '../components/Kuis'
+import { Kuis, type HasilMain } from '../components/Kuis'
 import { OwiBicara } from '../components/Maskot'
 import { PilihAnak } from '../components/PilihAnak'
 import { TombolBaca } from '../components/TombolBaca'
@@ -13,6 +13,7 @@ import { catatJawaban, useSoalSalah } from '../lib/ulang'
 import { catatPaket, modulBerpaket, pilihPaket, SOAL_PER_LATIHAN } from '../lib/paket'
 import { useAuth } from '../lib/auth'
 import { duniaMapel, SOAL_PER_BABAK, wilayahModul } from '../lib/dunia'
+import { usePermainan } from '../lib/permainan'
 import { useProgres } from '../lib/progres'
 import { bunyi } from '../lib/suara'
 
@@ -20,6 +21,7 @@ export default function HalamanModul() {
   const { id } = useParams()
   const { profil } = useAuth()
   const { bintangModul, nilaiModul, catat, anakDilihat } = useProgres()
+  const { catatMisi, catatPerbaikan, hadiahSiap } = usePermainan()
   const ortu = profil?.peran === 'ortu'
   const navigasi = useNavigate()
   const [mulai, setMulai] = useState<'penuh' | 'ulang' | null>(null)
@@ -44,10 +46,11 @@ export default function HalamanModul() {
     return p
   }
 
-  async function simpan(skor: number): Promise<string> {
+  async function simpan(skor: number, { kombo, beriKoin }: HasilMain): Promise<string> {
     if (profil?.peran !== 'siswa') {
       return profil ? 'Nilai hanya disimpan untuk akun siswa.' : 'Masuk sebagai siswa agar bintangmu tersimpan di rapor.'
     }
+    beriKoin(catatMisi({ skor, total: jumlahSoal, kombo, dunia: `${kelas}-${mapel.id}`, bintangLama: terbaik }))
     const r = await catat({
       uid: profil.uid,
       nama: profil.nama,
@@ -93,7 +96,18 @@ export default function HalamanModul() {
             soal={mulai === 'ulang' ? soalSalah : paket}
             ambilSoalBaru={mulai === 'penuh' && berpaket ? paketBaru : undefined}
             onSelesai={mulai === 'penuh' ? simpan : undefined}
-            onJawab={(s, benar) => s.id && catatJawaban(profil?.uid, s.id, benar)}
+            onJawab={(s, benar, ulang) => {
+              if (!s.id) return
+              if (ulang && benar && idSalah.includes(s.id)) catatPerbaikan()
+              catatJawaban(profil?.uid, s.id, benar)
+            }}
+            kabar={
+              hadiahSiap > 0 && (
+                <Link to="/owi" className="kabar-hadiah">
+                  🎁 Ambil hadiah misi harian
+                </Link>
+              )
+            }
             misi={wilayah.suasana}
             labelKembali="🗺️ Kembali ke Peta"
             onKembali={() => navigasi(`/kelas/${kelas}/${mapel.id}`)}

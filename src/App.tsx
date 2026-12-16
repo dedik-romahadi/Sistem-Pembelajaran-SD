@@ -1,9 +1,11 @@
 import { lazy, Suspense, useEffect, useState, type ReactNode } from 'react'
 import { HashRouter, Link, Navigate, NavLink, Route, Routes, useLocation, useNavigate } from 'react-router-dom'
 import { PembaruAplikasi, PitaOffline, TombolPasang } from './components/Aplikasi'
+import { Koin } from './components/Koin'
 import { Owi } from './components/Maskot'
 import { AuthProvider, useAuth } from './lib/auth'
 import { firebaseAktif } from './lib/firebase'
+import { usePermainan } from './lib/permainan'
 import { ProgresProvider, useProgres } from './lib/progres'
 import { aturSuara, bunyi, suaraAktif } from './lib/suara'
 import Beranda from './pages/Beranda'
@@ -13,6 +15,7 @@ const HalamanKelas = lazy(() => import('./pages/HalamanKelas'))
 const HalamanMapel = lazy(() => import('./pages/HalamanMapel'))
 const HalamanModul = lazy(() => import('./pages/HalamanModul'))
 const HalamanUlang = lazy(() => import('./pages/HalamanUlang'))
+const KamarOwi = lazy(() => import('./pages/KamarOwi'))
 const Masuk = lazy(() => import('./pages/Masuk'))
 const Rapor = lazy(() => import('./pages/Rapor'))
 
@@ -41,6 +44,7 @@ function TombolSuara() {
 function Kepala() {
   const { profil, memuat, keluar } = useAuth()
   const { totalBintang, streak } = useProgres()
+  const { siswa, koin, hadiahSiap } = usePermainan()
   const navigasi = useNavigate()
 
   async function keluarAkun() {
@@ -54,6 +58,17 @@ function Kepala() {
         <Owi ukuran={40} />
         <span>Ayo Belajar!</span>
       </Link>
+      {siswa && (
+        <Link
+          to="/owi"
+          className="lencana-kepala tautan-koin"
+          title="Kamar Owi"
+          aria-label={`Kamar Owi, ${koin} koin${hadiahSiap ? ', ada hadiah misi harian' : ''}`}
+        >
+          <Koin /> <b>{koin}</b>
+          {hadiahSiap > 0 && <i aria-hidden="true">🎁</i>}
+        </Link>
+      )}
       <nav>
         {profil?.peran === 'siswa' && (
           <>
@@ -123,6 +138,7 @@ function Isi() {
           <Route path="/kelas/:kelas/:mapel" element={lindungi(<HalamanMapel />)} />
           <Route path="/kelas/:kelas/:mapel/ulang" element={lindungi(<HalamanUlang />)} />
           <Route path="/modul/:id" element={lindungi(<HalamanModul />)} />
+          <Route path="/owi" element={lindungi(<KamarOwi />)} />
           <Route path="/masuk" element={<Masuk />} />
           <Route path="/rapor" element={lindungi(<Rapor />)} />
           <Route path="*" element={<Navigate to="/" replace />} />

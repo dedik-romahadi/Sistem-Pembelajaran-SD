@@ -43,6 +43,7 @@ export {
   getDoc,
   getDocFromCache,
   getDocs,
+  increment,
   query,
   setDoc,
   updateDoc,

@@ -1,6 +1,7 @@
-import { createContext, useContext, useEffect, useState, type ReactNode } from 'react'
+import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from 'react'
 import { firebaseAktif, muatFirebase, tulisLatar } from './firebase'
 import { tanggalLokal } from './nilai'
+import type { Permainan, UbahPermainan } from './permainan'
 
 export type Peran = 'siswa' | 'guru' | 'ortu'
 
@@ -14,6 +15,7 @@ export type Profil = {
   streakTerakhir?: string // tanggal terakhir belajar, YYYY-MM-DD (waktu lokal)
   soalSalah?: string[] // id soal yang terakhir dijawab salah (disinkronkan oleh ./ulang)
   soalTerakhir?: Record<string, string[]> // per modul: id soal di paket latihan terakhir (lihat ./paket)
+  permainan?: Permainan // untuk siswa: koin, kostum Owi, dan misi harian (lihat ./permainan)
 }
 
 type DataDaftar = { nama: string; peran: Peran; kelas?: number; kodeAnak?: string }
@@ -28,6 +30,7 @@ type AuthNilai = {
   hubungkanAnak: (kode: string) => Promise<void>
   lepasAnak: (uid: string) => Promise<void>
   catatAktivitas: () => Promise<void>
+  ubahPermainan: (ubah: (kini: Permainan) => UbahPermainan | null) => void
 }
 
 const AuthContext = createContext<AuthNilai | null>(null)
@@ -62,6 +65,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     return normalkan(data, data.uid)
   })
   const [memuat, setMemuat] = useState(firebaseAktif)
+  // Profil paling baru, termasuk perubahan yang belum sempat digambar ulang. Dipakai agar dua perubahan
+  // berurutan (mis. koin lalu streak di akhir misi) tidak saling menimpa.
+  const terkini = useRef(profil)
+  useEffect(() => {
+    terkini.current = profil
+  }, [profil])
 
   useEffect(() => {
     if (!firebaseAktif) return
@@ -95,6 +104,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   function simpanDemo(p: Profil) {
     localStorage.setItem(KUNCI_DEMO, JSON.stringify(p))
+    gantiProfil(p)
+  }
+
+  function gantiProfil(p: Profil) {
+    terkini.current = p
     setProfil(p)
   }
 
@@ -172,6 +186,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     },
     // Dipanggil setiap siswa menyelesaikan latihan: perbarui hitungan hari belajar berturut-turut.
     async catatAktivitas() {
+      const profil = terkini.current
       if (!profil || profil.peran !== 'siswa') return
       const hariIni = tanggalLokal(new Date())
       if (profil.streakTerakhir === hariIni) return
@@ -182,10 +197,42 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         simpanDemo(baru)
         return
       }
-      const fb = await muatFirebase()
       // Tetap tercatat walau offline: terkirim otomatis saat tersambung.
-      setProfil(baru)
+      gantiProfil(baru)
+      const fb = await muatFirebase()
       await tulisLatar(fb.updateDoc(fb.doc(fb.db, 'users', profil.uid), { streakHari, streakTerakhir: hariIni }))
+    },
+    // Ubah koin, kostum, atau misi harian. Koin dan kostum dikirim sebagai penambahan (increment/arrayUnion)
+    // sehingga dua perangkat tidak saling menimpa; saat offline masuk antrean.
+    ubahPermainan(ubah) {
+      const p = terkini.current
+      if (!p || p.peran !== 'siswa') return
+      const lama = p.permainan ?? {}
+      const u = ubah(lama)
+      if (!u) return
+      const permainan: Permainan = { ...lama }
+      if (u.koin) permainan.koin = (lama.koin ?? 0) + u.koin
+      if (u.kostum) permainan.kostum = [...(lama.kostum ?? []), u.kostum]
+      if (u.pakai) permainan.pakai = u.pakai
+      if (u.harian) permainan.harian = u.harian
+      const baru = { ...p, permainan }
+      if (!firebaseAktif) {
+        simpanDemo(baru)
+        return
+      }
+      gantiProfil(baru)
+      muatFirebase()
+        .then((fb) =>
+          tulisLatar(
+            fb.updateDoc(fb.doc(fb.db, 'users', p.uid), {
+              ...(u.koin && { 'permainan.koin': fb.increment(u.koin) }),
+              ...(u.kostum && { 'permainan.kostum': fb.arrayUnion(u.kostum) }),
+              ...(u.pakai && { 'permainan.pakai': u.pakai }),
+              ...(u.harian && { 'permainan.harian': u.harian }),
+            }),
+          ),
+        )
+        .catch((e: unknown) => console.warn('Koin atau kostum belum tersimpan di akun:', e))
     },
   }
 

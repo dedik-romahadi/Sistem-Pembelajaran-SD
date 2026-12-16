@@ -1,5 +1,8 @@
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { useAuth } from '../lib/auth'
+import type { Pakaian } from '../lib/permainan'
 import { bunyi } from '../lib/suara'
+import { KOSTUM_BADAN, KOSTUM_BELAKANG, KOSTUM_KEPALA, KOSTUM_MATA } from './Kostum'
 
 export type Suasana = 'senang' | 'semangat' | 'berpikir' | 'sedih'
 
@@ -7,7 +10,18 @@ export type Suasana = 'senang' | 'semangat' | 'berpikir' | 'sedih'
 // Bagian tubuhnya dikelompokkan agar bisa bergerak sendiri-sendiri lewat CSS:
 // bernapas, berkedip, melirik, mengepak/melambai, dan menggerakkan jambul.
 // Saat diketuk, Owi melompat berputar, ber-"hu-hu", dan memunculkan kilau.
-export function Owi({ suasana = 'senang', ukuran = 96 }: { suasana?: Suasana; ukuran?: number }) {
+// Owi memakai kostum pilihan siswa yang sedang masuk, kecuali `pakaian` diisi (mis. saat mencoba kostum).
+export function Owi({
+  suasana = 'senang',
+  ukuran = 96,
+  pakaian,
+}: {
+  suasana?: Suasana
+  ukuran?: number
+  pakaian?: Pakaian
+}) {
+  const { profil } = useAuth()
+  const { kepala, mata, badan } = pakaian ?? profil?.permainan?.pakai ?? {}
   const [hore, setHore] = useState(0)
   const pewaktu = useRef<number | undefined>(undefined)
   // Jeda acak agar beberapa Owi di satu halaman tidak berkedip bersamaan.
@@ -45,6 +59,7 @@ export function Owi({ suasana = 'senang', ukuran = 96 }: { suasana?: Suasana; uk
       <ellipse className="owi-bayangan" cx="60" cy="117" rx="26" ry="3" fill="#000" opacity="0.12" />
       <g className="owi-reaksi" key={hore}>
         <g className="owi-tubuh">
+          {badan && KOSTUM_BELAKANG[badan]}
           {/* sayap (di belakang badan) */}
           <ellipse className="owi-sayap owi-sayap-kiri" cx="22" cy="72" rx="10" ry="22" fill="#92400e" />
           <ellipse className="owi-sayap owi-sayap-kanan" cx="98" cy="72" rx="10" ry="22" fill="#92400e" />
@@ -53,6 +68,7 @@ export function Owi({ suasana = 'senang', ukuran = 96 }: { suasana?: Suasana; uk
           <ellipse cx="60" cy="80" rx="26" ry="26" fill="#fde68a" />
           {/* motif bulu dada */}
           <path d="M48 78 q4 4 8 0 M64 78 q4 4 8 0 M56 90 q4 4 8 0" stroke="#d97706" strokeWidth="2.5" fill="none" strokeLinecap="round" />
+          {badan && KOSTUM_BADAN[badan]}
           <g className="owi-kepala">
             {/* jambul telinga */}
             <path className="owi-jambul owi-jambul-kiri" d="M28 30 L22 8 L44 22 Z" fill="#92400e" />
@@ -88,6 +104,8 @@ export function Owi({ suasana = 'senang', ukuran = 96 }: { suasana?: Suasana; uk
             {/* pipi */}
             <circle className="owi-pipi" cx="30" cy="62" r="5" fill="#fb7185" opacity="0.5" />
             <circle className="owi-pipi" cx="90" cy="62" r="5" fill="#fb7185" opacity="0.5" />
+            {mata && KOSTUM_MATA[mata]}
+            {kepala && KOSTUM_KEPALA[kepala]}
           </g>
           {/* kaki */}
           <path d="M48 108 l-4 6 M52 108 v7 M56 108 l4 6" stroke="#f97316" strokeWidth="3" strokeLinecap="round" />
