@@ -30,14 +30,26 @@ function nada(frekuensi: number, mulai: number, durasi: number, tipe: Oscillator
 
 export type JenisBunyi = 'benar' | 'salah' | 'selesai' | 'sempurna' | 'klik' | 'owi'
 
-export function bunyi(jenis: JenisBunyi) {
-  if (!suaraAktif()) return
+function siapBunyi() {
+  if (!suaraAktif()) return false
   try {
     ctx ??= new AudioContext()
     if (ctx.state === 'suspended') void ctx.resume()
+    return true
   } catch {
-    return
+    return false
   }
+}
+
+// Jawaban benar beruntun: nadanya naik sedikit demi sedikit (berhenti naik di kombo 8).
+export function bunyiKombo(kombo: number) {
+  if (!siapBunyi()) return
+  const naik = 2 ** (Math.min(kombo, 8) / 12)
+  ;[784, 988, 1175].forEach((f, i) => nada(f * naik, i * 0.08, 0.2, 'triangle'))
+}
+
+export function bunyi(jenis: JenisBunyi) {
+  if (!siapBunyi()) return
   switch (jenis) {
     case 'klik':
       nada(660, 0, 0.06, 'triangle', 0.05)

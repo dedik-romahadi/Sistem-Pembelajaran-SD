@@ -1,0 +1,531 @@
+/* ===== Tampilan permainan: peta petualangan ===== */
+.papan-kemajuan {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  max-width: 600px;
+  margin: 1rem auto 0.75rem;
+  padding: 0.55rem 1.1rem;
+  background: #fff;
+  border-radius: 999px;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.08);
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.papan-bilah {
+  flex: 1;
+  height: 14px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  overflow: hidden;
+}
+
+.papan-bilah span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #facc15, #f59e0b);
+}
+
+.peta {
+  position: relative;
+  max-width: 600px;
+  margin: 0 auto;
+  border-radius: 30px;
+  overflow: hidden;
+  border: 6px solid #fff;
+  box-shadow: 0 8px 0 rgba(0, 0, 0, 0.08);
+}
+
+.peta-jalan {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.peta-jalan path {
+  fill: none;
+  stroke-linecap: round;
+}
+
+.jalan-tepi {
+  stroke: #c9a15f;
+  stroke-width: 42px;
+}
+
+.jalan-badan {
+  stroke: #fef3c7;
+  stroke-width: 34px;
+}
+
+.jalan-badan.lewat {
+  stroke: #fbbf24;
+}
+
+.jalan-garis {
+  stroke: #d6b36a;
+  stroke-width: 5px;
+  stroke-dasharray: 1 16;
+}
+
+.jalan-garis.lewat {
+  stroke: #fff;
+}
+
+.wilayah {
+  position: relative;
+  background: linear-gradient(180deg, var(--atas), var(--bawah));
+}
+
+/* Bukit di batas atas wilayah */
+.wilayah + .wilayah::before,
+.istana::before {
+  content: '';
+  position: absolute;
+  left: -10%;
+  right: -10%;
+  top: -34px;
+  height: 70px;
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+  background: var(--atas);
+}
+
+.papan-wilayah {
+  position: absolute;
+  z-index: 2;
+  top: 24px;
+  left: 50%;
+  translate: -50% 0;
+  margin: 0;
+  padding: 0.3rem 1.2rem 0.4rem;
+  white-space: nowrap;
+  font-size: 1.15rem;
+  color: #fff;
+  background: #92400e;
+  border: 4px solid #fbbf24;
+  border-radius: 16px;
+  box-shadow: 0 5px 0 #78350f;
+}
+
+.wilayah ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.hiasan-baris {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  translate: 0 -50%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.hiasan .daun {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: daun-goyang 4s ease-in-out infinite;
+}
+
+.nyala-lentera {
+  animation: kelip 2.2s ease-in-out infinite;
+}
+
+@keyframes daun-goyang {
+  50% {
+    transform: rotate(4deg);
+  }
+}
+
+@keyframes kelip {
+  50% {
+    opacity: 0.55;
+  }
+}
+
+.pos {
+  position: absolute;
+  z-index: 3;
+  left: var(--x);
+  width: 0;
+  height: 0;
+}
+
+.pos a {
+  text-decoration: none;
+  color: var(--teks);
+}
+
+.pos-bulat {
+  position: absolute;
+  left: -39px;
+  top: -39px;
+  display: grid;
+  place-items: center;
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  font-size: 2.1rem;
+  line-height: 1;
+  background: #fff;
+  border: 6px solid var(--warna);
+  box-shadow: 0 7px 0 color-mix(in srgb, var(--warna) 60%, #000);
+  transition:
+    transform 0.12s,
+    box-shadow 0.12s;
+}
+
+.pos.selesai .pos-bulat {
+  background: #fef9c3;
+  border-color: #facc15;
+  box-shadow: 0 7px 0 #a16207;
+}
+
+.pos.saran .pos-bulat {
+  animation: pos-denyut 1.6s ease-in-out infinite;
+}
+
+@keyframes pos-denyut {
+  50% {
+    transform: scale(1.08);
+    outline: 10px solid rgba(255, 255, 255, 0.65);
+  }
+}
+
+.pos a:hover .pos-bulat {
+  transform: translateY(-3px);
+}
+
+.pos a:active .pos-bulat {
+  transform: translateY(5px);
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.4);
+}
+
+/* Tautan berukuran nol: cincin fokus digambar pada bulatannya. */
+.pos a:focus-visible {
+  outline: none;
+}
+
+.pos a:focus-visible .pos-bulat {
+  animation: none;
+  outline: 4px solid #2563eb;
+  outline-offset: 4px;
+}
+
+.pos-bulat b {
+  position: absolute;
+  right: -10px;
+  bottom: -8px;
+  display: grid;
+  place-items: center;
+  min-width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  border: 3px solid #fff;
+  background: var(--warna);
+  color: #fff;
+  font-size: 0.85rem;
+}
+
+.pos.selesai .pos-bulat b {
+  background: var(--hijau);
+}
+
+.pos-papan {
+  position: absolute;
+  top: 0;
+  translate: 0 -50%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: max-content;
+  max-width: min(46vw, 250px);
+  padding: 0.4rem 0.8rem 0.5rem;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.12);
+  line-height: 1.3;
+}
+
+.pos-kiri .pos-papan {
+  left: 54px;
+}
+
+.pos-kanan .pos-papan {
+  right: 54px;
+}
+
+.pos-papan strong {
+  font-weight: 900;
+}
+
+.pos-papan small {
+  color: #475569;
+  font-weight: 700;
+}
+
+.pos-papan em {
+  font-style: normal;
+  font-weight: 900;
+  font-size: 0.8rem;
+  color: #fff;
+  background: #c2410c;
+  border-radius: 999px;
+  padding: 0.05rem 0.6rem;
+}
+
+.pos-owi {
+  position: absolute;
+  left: -32px;
+  bottom: 30px;
+}
+
+.pos-owi .owi {
+  display: block;
+}
+
+.istana {
+  --atas: #ddd6fe;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  background: linear-gradient(180deg, var(--atas), #f5d0fe);
+}
+
+.istana > * {
+  position: relative;
+  z-index: 2;
+}
+
+.istana p {
+  margin: 0.4rem 0.5rem 1rem;
+  padding: 0.25rem 1rem;
+  border-radius: 999px;
+  background: #fff;
+  font-weight: 800;
+  text-align: center;
+}
+
+.istana .menyala .bintang-istana {
+  animation: kelip 1s ease-in-out infinite;
+}
+
+/* ===== Misi: jalur, babak, kombo, peti ===== */
+.misi-jalur {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  margin-left: 22px;
+  padding-top: 46px;
+}
+
+.misi-jalur .peti {
+  flex-shrink: 0;
+}
+
+.misi-petak {
+  flex: 1;
+  display: flex;
+  gap: 2px;
+  padding-bottom: 4px;
+}
+
+.misi-petak i {
+  flex: 1;
+  height: 16px;
+  border-radius: 5px;
+  background: #e2e8f0;
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.misi-petak .ujung:not(:last-child) {
+  margin-right: 8px;
+}
+
+.misi-petak .benar {
+  background: #22c55e;
+}
+
+.misi-petak .belum {
+  background: #fdba74;
+}
+
+.misi-owi {
+  position: absolute;
+  top: 0;
+  width: 44px;
+  margin-left: -22px;
+  transition: left 0.6s cubic-bezier(0.34, 1.3, 0.64, 1);
+}
+
+.misi-owi span {
+  display: block;
+  animation: owi-maju 0.6s ease-out;
+}
+
+@keyframes owi-maju {
+  40% {
+    transform: translateY(-14px) rotate(6deg);
+  }
+}
+
+.misi-info {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2rem;
+  margin: 0.35rem 0 0.6rem;
+  font-weight: 800;
+}
+
+.nama-babak {
+  white-space: nowrap;
+  color: #475569;
+  font-size: 0.95rem;
+}
+
+.lencana-kombo {
+  margin-left: auto;
+  padding: 0.15rem 0.8rem;
+  border-radius: 999px;
+  color: #fff;
+  background: linear-gradient(90deg, #c2410c, #dc2626);
+  box-shadow: 0 3px 0 #7f1d1d;
+  white-space: nowrap;
+  animation: pop-kombo 0.45s cubic-bezier(0.34, 1.8, 0.64, 1) both;
+}
+
+@keyframes pop-kombo {
+  from {
+    transform: scale(0.4) rotate(-12deg);
+  }
+}
+
+.jeda-babak,
+.peti-harta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.5rem;
+  padding: 1rem 0.5rem 1.5rem;
+}
+
+.jeda-babak h2,
+.peti-harta h2 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.jeda-babak p {
+  margin: 0 0 0.5rem;
+}
+
+.koin-babak {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.koin-babak span {
+  display: grid;
+  place-items: center;
+  width: 2.7rem;
+  height: 2.7rem;
+  border-radius: 50%;
+  font-size: 1.4rem;
+  color: #cbd5e1;
+  background: #f1f5f9;
+  animation: pop-bintang 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.koin-babak .nyala {
+  color: #fff;
+  background: #f59e0b;
+  box-shadow: inset 0 -4px 0 #b45309;
+}
+
+.peti-harta button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 2rem 2rem 1rem;
+  border: 0;
+  border-radius: var(--radius);
+  background: none;
+  color: var(--utama-gelap);
+  font: inherit;
+  font-weight: 900;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.peti-harta .peti {
+  overflow: visible;
+  animation: peti-goyang 1.6s ease-in-out infinite;
+}
+
+.peti-harta .dibuka .peti {
+  animation: none;
+}
+
+@keyframes peti-goyang {
+  0%,
+  60%,
+  100% {
+    transform: none;
+  }
+  70% {
+    transform: rotate(-5deg) translateY(-6px);
+  }
+  80% {
+    transform: rotate(5deg) translateY(-6px);
+  }
+  90% {
+    transform: rotate(-3deg);
+  }
+}
+
+.isi-peti {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: isi-terbang 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+@keyframes isi-terbang {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.3);
+  }
+}
+
+@media (max-width: 600px) {
+  .pos-papan {
+    padding: 0.35rem 0.65rem 0.45rem;
+    font-size: 0.92rem;
+  }
+}
+
+.umpan-balik .lencana-kombo {
+  align-self: flex-start;
+  margin-left: 0;
+  font-weight: 800;
+}
+
+@media (max-width: 600px) {
+  .misi .kata-kombo {
+    display: none;
+  }
+
+  .kuis-main {
+    scroll-margin-top: 125px;
+  }
+}

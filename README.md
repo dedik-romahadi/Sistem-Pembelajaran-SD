@@ -40,6 +40,8 @@ Dibangun dengan Vite + React + TypeScript, data akun dan nilai di Firebase, disa
   perangkat (mode demo: hanya di perangkat itu). Soal yang sudah benar keluar dari daftar;
   latihan ulang tidak mengubah nilai rapor.
 - **Bacakan teks**: materi dan soal bisa dibacakan dalam bahasa Indonesia (Web Speech API bawaan peramban).
+- **Tampilan permainan** (percobaan: Bahasa Arab kelas 2): peta petualangan, misi 4 babak, kombo, dan peti harta.
+  Mapel lain diaktifkan dengan menambah wilayahnya di `src/lib/dunia.ts`.
 - **Gamifikasi**: 1–3 bintang per modul (nilai terbaik disimpan), lencana, dan streak hari belajar.
 - **Maskot Owi** (SVG buatan sendiri), tema ceria dengan animasi; menghormati pengaturan *kurangi gerakan*.
 - **Akun tiga peran**: siswa, guru, orang tua (orang tua bisa menghubungkan beberapa anak).

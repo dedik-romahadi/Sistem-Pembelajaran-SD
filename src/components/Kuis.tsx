@@ -9,9 +9,11 @@ import type {
   SoalPilihan,
 } from '../data/kurikulum'
 import { hitungBintang } from '../lib/nilai'
-import { bunyi, hentikanBacaan } from '../lib/suara'
+import { SOAL_PER_BABAK } from '../lib/dunia'
+import { bunyi, bunyiKombo, hentikanBacaan } from '../lib/suara'
 import { Bintang } from './Bintang'
 import { OwiBicara } from './Maskot'
+import { JalurMisi, JedaBabak, PetiHarta } from './Misi'
 import { TombolBaca } from './TombolBaca'
 import { Teks } from './Teks'
 import { acakPosisiJawaban, ingatPosisiJawaban } from '../lib/posisi'
@@ -134,9 +136,11 @@ type Props = {
   labelKembali?: string
   // Bila ada, "Latihan Lagi" mengambil paket soal baru (bank soal besar) alih-alih mengulang soal yang sama.
   ambilSoalBaru?: () => Soal[]
+  // Tampilan permainan: jalur misi, jeda tiap babak, kombo, dan peti harta (tidak untuk latihan ulang).
+  misi?: boolean
 }
 
-export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚 Pilih Modul Lain', ambilSoalBaru }: Props) {
+export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚 Pilih Modul Lain', ambilSoalBaru, misi = false }: Props) {
   const [daftar, setDaftar] = useState(() => acakPosisiJawaban(soal))
   const [modeUlang, setModeUlang] = useState(!onSelesai)
   const [indeks, setIndeks] = useState(0)
@@ -147,10 +151,16 @@ export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚
   const [selesai, setSelesai] = useState(false)
   const [pesanSimpan, setPesanSimpan] = useState('')
   const [umpan, setUmpan] = useState('')
+  const [riwayat, setRiwayat] = useState<boolean[]>([])
+  const [kombo, setKombo] = useState(0)
+  const [komboTerbaik, setKomboTerbaik] = useState(0)
+  const [jeda, setJeda] = useState(false)
+  const [petiTerbuka, setPetiTerbuka] = useState(false)
   const tombolLanjut = useRef<HTMLButtonElement>(null)
   const wadah = useRef<HTMLDivElement>(null)
 
   const s = daftar[indeks]
+  const bermisi = misi && !modeUlang
   const kemajuan = ((indeks + (terjawab ? 1 : 0)) / daftar.length) * 100
 
   // Ingat posisi jawaban yang tampil, agar latihan berikutnya memindahkannya.
@@ -163,17 +173,22 @@ export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚
   // Gulir agar soal (atau layar hasil) terlihat penuh setiap berganti.
   useEffect(() => {
     wadah.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-  }, [indeks, selesai, daftar])
+  }, [indeks, selesai, daftar, jeda, petiTerbuka])
 
   function nilai(ok: boolean) {
     hentikanBacaan()
     setTerjawab(true)
     setTepat(ok)
     onJawab?.(s, ok)
+    setRiwayat((r) => [...r, ok])
+    const beruntun = ok ? kombo + 1 : 0
+    setKombo(beruntun)
+    setKomboTerbaik((k) => Math.max(k, beruntun))
     if (ok) {
       setBenar((b) => b + 1)
       setUmpan(acak(PUJIAN))
-      bunyi('benar')
+      if (bermisi && beruntun >= 2) bunyiKombo(beruntun)
+      else bunyi('benar')
     } else {
       setSalahRun((l) => [...l, s])
       setUmpan(acak(SEMANGAT))
@@ -191,12 +206,17 @@ export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚
     if (indeks + 1 < daftar.length) {
       setIndeks(indeks + 1)
       bersihkanJawaban()
+      if (bermisi && (indeks + 1) % SOAL_PER_BABAK === 0) {
+        setJeda(true)
+        bunyi('selesai')
+      }
       return
     }
     setSelesai(true)
     const sempurna = benar === daftar.length
-    bunyi(sempurna ? 'sempurna' : 'selesai')
-    if (sempurna) void konfeti()
+    // Pada misi, perayaan menunggu peti harta dibuka.
+    bunyi(sempurna && !bermisi ? 'sempurna' : 'selesai')
+    if (sempurna && !bermisi) void konfeti()
     if (modeUlang || !onSelesai) {
       setPesanSimpan('Latihan ulang tidak mengubah nilai di rapor. Soal yang sudah benar keluar dari daftar ulang.')
       return
@@ -214,6 +234,40 @@ export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚
     setSalahRun([])
     setSelesai(false)
     setPesanSimpan('')
+    setRiwayat([])
+    setKombo(0)
+    setKomboTerbaik(0)
+    setJeda(false)
+    setPetiTerbuka(false)
+  }
+
+  if (selesai && bermisi && benar > 0 && !petiTerbuka) {
+    return (
+      <div className="kuis-main" ref={wadah}>
+        <PetiHarta
+          onTerbuka={() => {
+            setPetiTerbuka(true)
+            void konfeti()
+          }}
+        />
+      </div>
+    )
+  }
+
+  if (jeda) {
+    return (
+      <div className="kuis-main" ref={wadah}>
+        <JedaBabak
+          babak={indeks / SOAL_PER_BABAK}
+          jumlahBabak={Math.ceil(daftar.length / SOAL_PER_BABAK)}
+          riwayat={riwayat.slice(-SOAL_PER_BABAK)}
+          onLanjut={() => {
+            bunyi('klik')
+            setJeda(false)
+          }}
+        />
+      </div>
+    )
   }
 
   if (selesai) {
@@ -234,6 +288,9 @@ export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚
         <p className="skor-besar">
           {benar} <span>dari {daftar.length} benar</span>
         </p>
+        {bermisi && komboTerbaik >= 2 && (
+          <p className="catatan">🔥 Kombo terpanjang: {komboTerbaik} jawaban benar beruntun</p>
+        )}
         {pesanSimpan && <p className="catatan">{pesanSimpan}</p>}
 
         {salahRun.length > 0 && (
@@ -275,19 +332,32 @@ export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚
   return (
     <div className="kuis-main" ref={wadah}>
       {modeUlang && <p className="pita-ulang">🔁 Latihan ulang soal yang salah</p>}
-      <div
-        className="kemajuan"
-        role="progressbar"
-        aria-valuemin={0}
-        aria-valuemax={daftar.length}
-        aria-valuenow={indeks + (terjawab ? 1 : 0)}
-        aria-label="Kemajuan latihan"
-      >
-        <div className="kemajuan-isi" style={{ width: `${kemajuan}%` }} />
-      </div>
-      <p className="nomor-soal">
-        Soal {indeks + 1} dari {daftar.length}
-      </p>
+      {bermisi ? (
+        <JalurMisi
+          total={daftar.length}
+          riwayat={riwayat}
+          // Benar: Owi langsung maju. Belum tepat: Owi menunggu sampai pembahasannya dibaca.
+          posisi={indeks + (terjawab && tepat ? 1 : 0)}
+          nomor={indeks + 1}
+          kombo={kombo}
+        />
+      ) : (
+        <>
+          <div
+            className="kemajuan"
+            role="progressbar"
+            aria-valuemin={0}
+            aria-valuemax={daftar.length}
+            aria-valuenow={indeks + (terjawab ? 1 : 0)}
+            aria-label="Kemajuan latihan"
+          >
+            <div className="kemajuan-isi" style={{ width: `${kemajuan}%` }} />
+          </div>
+          <p className="nomor-soal">
+            Soal {indeks + 1} dari {daftar.length}
+          </p>
+        </>
+      )}
 
       <div key={`${indeks}-${s.id}`} className="kartu-soal muncul-geser">
         <span className={`label-jenis jenis-${jenisSoal(s)}`}>{LABEL_JENIS[jenisSoal(s)]}</span>
@@ -303,6 +373,7 @@ export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚
         {terjawab && (
           <div className={`umpan-balik ${tepat ? 'benar' : 'salah'}`} role="status">
             <strong>{umpan}</strong>
+            {bermisi && kombo >= 2 && <span className="lencana-kombo">🔥 Kombo {kombo}!</span>}
             {!tepat && (
               <span>
                 Jawaban yang benar: <b><Teks>{teksJawaban(s)}</Teks></b>

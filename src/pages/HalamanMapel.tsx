@@ -2,9 +2,11 @@ import type { CSSProperties } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { Bintang } from '../components/Bintang'
 import { OwiBicara } from '../components/Maskot'
+import { PetaPetualangan } from '../components/PetaPetualangan'
 import { PilihAnak } from '../components/PilihAnak'
 import { DAFTAR_MAPEL, MODUL } from '../data/kurikulum'
 import { useAuth } from '../lib/auth'
+import { duniaMapel } from '../lib/dunia'
 import { modulBerpaket, SOAL_PER_LATIHAN } from '../lib/paket'
 import { useProgres } from '../lib/progres'
 import { useSoalSalah } from '../lib/ulang'
@@ -16,6 +18,7 @@ export default function HalamanMapel() {
   const ortu = profil?.peran === 'ortu'
   const info = DAFTAR_MAPEL.find((m) => m.id === mapel)
   const daftar = MODUL[`${kelas}-${mapel}`] ?? []
+  const dunia = duniaMapel(kelas, mapel)
   const idSalah = useSoalSalah()
   const jumlahSalah = daftar.reduce((n, m) => n + m.kuis.filter((s) => s.id && idSalah.includes(s.id)).length, 0)
 
@@ -46,6 +49,9 @@ export default function HalamanMapel() {
             <span className="tombol kecil-isi">Mulai</span>
           </Link>
         )}
+        {dunia ? (
+          <PetaPetualangan modul={daftar} wilayah={dunia} />
+        ) : (
         <ol className="jalur-modul">
           {daftar.map((m, i) => {
             const b = bintangModul(m.id)
@@ -79,6 +85,7 @@ export default function HalamanMapel() {
             )
           })}
         </ol>
+        )}
         </>
       )}
     </div>

@@ -12,6 +12,7 @@ import { cariModul } from '../data/kurikulum'
 import { catatJawaban, useSoalSalah } from '../lib/ulang'
 import { catatPaket, modulBerpaket, pilihPaket, SOAL_PER_LATIHAN } from '../lib/paket'
 import { useAuth } from '../lib/auth'
+import { duniaMapel, SOAL_PER_BABAK } from '../lib/dunia'
 import { useProgres } from '../lib/progres'
 import { bunyi } from '../lib/suara'
 
@@ -32,6 +33,7 @@ export default function HalamanModul() {
   const nilai = nilaiModul(modul.id)
   const soalSalah = modul.kuis.filter((s) => s.id && idSalah.includes(s.id))
   const berpaket = modulBerpaket(modul)
+  const permainan = duniaMapel(kelas, mapel.id) !== null
   const jumlahSoal = Math.min(modul.kuis.length, SOAL_PER_LATIHAN)
 
   // Ambil paket soal baru (berbeda dari latihan sebelumnya) dan catat agar tidak terulang berikutnya.
@@ -91,14 +93,18 @@ export default function HalamanModul() {
             ambilSoalBaru={mulai === 'penuh' && berpaket ? paketBaru : undefined}
             onSelesai={mulai === 'penuh' ? simpan : undefined}
             onJawab={(s, benar) => s.id && catatJawaban(profil?.uid, s.id, benar)}
+            misi={permainan}
+            labelKembali={permainan ? '🗺️ Kembali ke Peta' : undefined}
             onKembali={() => navigasi(`/kelas/${kelas}/${mapel.id}`)}
           />
         ) : (
           <div className="ajak-kuis">
             <OwiBicara suasana="semangat" ukuran={90}>
-              <h2>✏️ Latihan</h2>
+              <h2>{permainan ? '🗺️ Misi Peti Harta' : '✏️ Latihan'}</h2>
               <p>
-                {berpaket
+                {permainan
+                  ? `Bantu Owi mencapai peti harta! Ada ${Math.ceil(jumlahSoal / SOAL_PER_BABAK)} babak, tiap babak ${SOAL_PER_BABAK} soal. Kalau mengulang, soalnya berganti.`
+                  : berpaket
                   ? `Setiap latihan berisi ${jumlahSoal} soal yang dipilih acak dari ${modul.kuis.length} soal. Kalau mengulang, soalnya berganti!`
                   : `Ada ${modul.kuis.length} soal. Jawab satu per satu, ya!`}
               </p>
@@ -120,7 +126,8 @@ export default function HalamanModul() {
                   setMulai('penuh')
                 }}
               >
-                {ortu ? 'Coba Latihan 🚀' : nilai ? 'Ulangi Latihan 🔄' : 'Mulai Latihan 🚀'}
+                {ortu ? 'Coba' : nilai ? 'Ulangi' : 'Mulai'} {permainan ? 'Misi' : 'Latihan'}{' '}
+                {nilai && !ortu ? '🔄' : '🚀'}
               </button>
               {soalSalah.length > 0 && (
                 <button
