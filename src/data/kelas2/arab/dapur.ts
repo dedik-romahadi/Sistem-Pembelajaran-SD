@@ -8,12 +8,12 @@ export const MODUL_INI: Modul = {
   ringkasan: 'Peralatan dapur, makanan dan minuman, pertanyaan مَاذَا تَطْبُخُ / تَطْبُخِيْنَ؟ dan jawaban أَنَا أَطْبُخُ ..., serta percakapan di dapur.',
   materi: [
     'Dapur dalam bahasa Arab adalah مَطْبَخٌ. Di dapur, ibu dan ayah memasak makanan untuk keluarga. Ayo kita kenali benda-benda dan makanan yang ada di sana!',
-    'Peralatan dapur yang berjenis mudzakkar (laki-laki): كُوبٌ (gelas), صَحْنٌ (piring), سِكِّيْنٌ (pisau), تِرْمُوْسٌ (termos), مَوْقِدٌ (kompor), غَازٌ (tabung gas), dan طَبَّاخُ الْأَرُزِّ (penanak nasi). Bahan dapur مِلْحٌ (garam) dan سُكَّرٌ (gula) juga mudzakkar.',
+    'Peralatan dapur yang berjenis mudzakkar (laki-laki): كُوْبٌ (gelas), صَحْنٌ (piring), سِكِّيْنٌ (pisau), تِرْمُوْسٌ (termos), مَوْقِدٌ (kompor), غَازٌ (tabung gas), dan طَبَّاخُ الْأَرُزِّ (penanak nasi). Bahan dapur مِلْحٌ (garam) dan سُكَّرٌ (gula) juga mudzakkar.',
     'Peralatan dapur yang berjenis muannats (perempuan): مِصْفَاةٌ (penyaring), مَقْلَاةٌ (wajan), مِلْعَقَةٌ (sendok), شَوْكَةٌ (garpu), مِغْسَلَةٌ (wastafel), ثَلَّاجَةٌ (kulkas), dan مَزْبَلَةٌ (tempat sampah).',
     'Makanan dan minuman mudzakkar: سَمَكٌ (ikan), رُزٌّ (nasi), لَحْمٌ (daging), خُبْزٌ (roti), كَعْكٌ (kue), عَسَلٌ (madu), شَايٌ (teh), حَلِيْبٌ (susu), dan عَصِيْرٌ (jus). Makanan dan minuman muannats: شَعِيْرِيَّةٌ (mie), عَصِيْدَةٌ (bubur), بَيْضَةٌ (telur), مَعْكَرُوْنَةٌ (pasta), فَاكِهَةٌ (buah), dan قَهْوَةٌ (kopi).',
     'Untuk bertanya kepada orang yang sedang memasak, kita berkata مَاذَا تَطْبُخُ؟ kepada laki-laki dan مَاذَا تَطْبُخِيْنَ؟ kepada perempuan. Artinya "Apa yang sedang kamu masak?". Kata مَاذَا berarti apa.',
     'Cara menjawabnya: أَنَا أَطْبُخُ ... artinya "Saya sedang masak ...". Isi titik-titik dengan nama masakan. Tambahkan ال di depan kata masakan dan ubah harakat akhirnya menjadi fathah. Contoh: أَنَا أَطْبُخُ اللَّحْمَ (Saya sedang masak daging) dan أَنَا أَطْبُخُ الشَّعِيْرِيَّةَ (Saya sedang masak mie).',
-    'Dalam percakapan di dapur kita juga memakai هَلْ (apakah), أَيْنَ (di mana), يَا أُمِّيْ (wahai ibuku), يَا أَبِيْ (wahai ayahku), dan طَيِّبْ (baiklah). Contohnya أَيْنَ الصَّحْنُ؟ dijawab الصَّحْنُ فِي الرَّفِّ (Piringnya di rak). Saat makanan terasa nikmat, kita berkata مَا شَاءَ اللّٰهُ، لَذِيْذٌ! Setelah dibantu, ucapkan شُكْرًا dan jawabannya عَفْوًا.',
+    'Dalam percakapan di dapur kita juga memakai هَلْ (apakah), أَيْنَ (di mana), يَا أُمِّيْ (wahai ibuku), يَا أَبِيْ (wahai ayahku), dan طَيِّبٌ (baiklah). Contohnya أَيْنَ الصَّحْنُ؟ dijawab الصَّحْنُ فِي الرَّفِّ (Piringnya di rak). Orang tua memanggil anaknya dengan يَا بِنْتِيْ (wahai putriku) atau يَا اِبْنِيْ (wahai putraku), dan kata رَفٌّ berarti rak. Saat makanan terasa nikmat, kita berkata مَا شَاءَ اللّٰهُ! اللَّحْمُ لَذِيْذٌ! Untuk makanan muannats, لَذِيْذٌ menjadi لَذِيْذَةٌ, misalnya الشَّعِيْرِيَّةُ لَذِيْذَةٌ. Setelah dibantu, ucapkan شُكْرًا dan jawabannya عَفْوًا.',
   ],
   kuis: [
     {
@@ -51,7 +51,7 @@ export const MODUL_INI: Modul = {
       gambar: "👂",
       pertanyaan: "Bahasa Arab untuk \"ikan\" adalah ...",
       pilihan: [
-        "كُوبٌ",
+        "كُوْبٌ",
         "رُزٌّ",
         "سُكَّرٌ",
         "سَمَكٌ"
@@ -424,7 +424,7 @@ export const MODUL_INI: Modul = {
       pertanyaan: "Kata yang BUKAN alat dapur adalah ...",
       pilihan: [
         "صَحْنٌ",
-        "كُوبٌ",
+        "كُوْبٌ",
         "خُبْزٌ",
         "مِلْعَقَةٌ"
       ],
@@ -457,7 +457,7 @@ export const MODUL_INI: Modul = {
       langkah: [
         "اِبْنٌ: أَيْنَ الْمِصْفَاةُ؟",
         "أَبٌ: الْمِصْفَاةُ فِي الرَّفِّ.",
-        "اِبْنٌ: طَيِّبْ، هٰذِهِ مِصْفَاتُكَ يَا أَبِيْ.",
+        "اِبْنٌ: طَيِّبٌ، هٰذِهِ مِصْفَاتُكَ يَا أَبِيْ.",
         "أَبٌ: شُكْرًا."
       ]
     },
@@ -515,7 +515,7 @@ export const MODUL_INI: Modul = {
         "بِنْتٌ: أَيْنَ الصَّحْنُ؟",
         "أُمٌّ: الصَّحْنُ فِي الرَّفِّ."
       ],
-      pembahasan: "Pertanyaan datang lebih dulu, lalu jawabannya."
+      pembahasan: "Ibu meminta tolong lebih dulu, lalu putri bertanya di mana piringnya, dan ibu menjawabnya."
     },
     {
       jenis: "benarSalah",
@@ -577,7 +577,7 @@ export const MODUL_INI: Modul = {
           "Sama-sama"
         ],
         [
-          "طَيِّبْ",
+          "طَيِّبٌ",
           "Baiklah"
         ],
         [
@@ -621,9 +621,9 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: "📝",
-      pertanyaan: "Pasangan kata yang sama-sama bahan untuk memberi rasa adalah ...",
+      pertanyaan: "Pasangan kata yang sama-sama penambah rasa pada masakan adalah ...",
       pilihan: [
-        "صَحْنٌ dan كُوبٌ",
+        "صَحْنٌ dan كُوْبٌ",
         "مِلْحٌ dan سُكَّرٌ",
         "ثَلَّاجَةٌ dan مَوْقِدٌ",
         "لَحْمٌ dan سَمَكٌ"
@@ -741,7 +741,7 @@ export const MODUL_INI: Modul = {
         "أُمٌّ: هَلْ تَأْخُذِيْنَ بَيْضَةً لِيْ؟",
         "بِنْتٌ: أَيْنَ الْبَيْضَةُ؟",
         "أُمٌّ: الْبَيْضَةُ فِي الثَّلَّاجَةِ.",
-        "بِنْتٌ: طَيِّبْ يَا أُمِّيْ."
+        "بِنْتٌ: طَيِّبٌ يَا أُمِّيْ."
       ]
     },
     {
@@ -801,7 +801,7 @@ export const MODUL_INI: Modul = {
       pertanyaan: "Bahasa Arab untuk \"susu\" adalah ...",
       pilihan: [
         "سُكَّرٌ",
-        "كُوبٌ",
+        "كُوْبٌ",
         "عَصِيْرٌ",
         "حَلِيْبٌ"
       ],
@@ -900,7 +900,7 @@ export const MODUL_INI: Modul = {
           "Jus"
         ],
         [
-          "كُوبٌ",
+          "كُوْبٌ",
           "Gelas"
         ],
         [
@@ -934,7 +934,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: "🧠",
-      pertanyaan: "Kata طَيِّبْ pada percakapan artinya ...",
+      pertanyaan: "Kata طَيِّبٌ pada percakapan artinya ...",
       pilihan: [
         "lezat",
         "sama-sama",
@@ -1178,7 +1178,7 @@ export const MODUL_INI: Modul = {
       gambar: "❓",
       pertanyaan: "Susunlah percakapan ayah dan putra di dapur berikut dengan urutan yang benar!",
       langkah: [
-        "اِبْنٌ: طَيِّبْ، هٰذِهِ مِصْفَاتُكَ يَا أَبِيْ.",
+        "اِبْنٌ: طَيِّبٌ، هٰذِهِ مِصْفَاتُكَ يَا أَبِيْ.",
         "أَبٌ: شُكْرًا.",
         "اِبْنٌ: عَفْوًا."
       ]
@@ -1234,7 +1234,7 @@ export const MODUL_INI: Modul = {
       gambar: "🎯",
       pertanyaan: "Ayah memotong daging dengan ...",
       pilihan: [
-        "كُوبٌ",
+        "كُوْبٌ",
         "مِلْعَقَةٌ",
         "سِكِّيْنٌ",
         "شَوْكَةٌ"
@@ -1319,7 +1319,7 @@ export const MODUL_INI: Modul = {
     {
       jenis: "isian",
       gambar: "⌨️",
-      pertanyaan: "Kata كُوبٌ termasuk mudzakkar atau muannats? ....",
+      pertanyaan: "Kata كُوْبٌ termasuk mudzakkar atau muannats? ....",
       jawaban: [
         "mudzakkar",
         "mudzakar",
@@ -1329,7 +1329,7 @@ export const MODUL_INI: Modul = {
         "laki-laki"
       ],
       petunjuk: "Ketik mudzakkar atau muannats",
-      pembahasan: "كُوبٌ termasuk mudzakkar."
+      pembahasan: "كُوْبٌ termasuk mudzakkar."
     },
     {
       gambar: "📖",
@@ -1589,10 +1589,10 @@ export const MODUL_INI: Modul = {
       gambar: "💬",
       pertanyaan: "Urutkan percakapan berikut agar menjadi percakapan yang runtut!",
       langkah: [
-        "أُمٌّ: هَلْ تَأْخُذِيْنَ كُوبًا لِيْ؟",
-        "بِنْتٌ: أَيْنَ الْكُوبُ؟",
-        "أُمٌّ: الْكُوبُ فِي الرَّفِّ.",
-        "بِنْتٌ: طَيِّبْ يَا أُمِّيْ."
+        "أُمٌّ: هَلْ تَأْخُذِيْنَ كُوْبًا لِيْ؟",
+        "بِنْتٌ: أَيْنَ الْكُوْبُ؟",
+        "أُمٌّ: الْكُوْبُ فِي الرَّفِّ.",
+        "بِنْتٌ: طَيِّبٌ يَا أُمِّيْ."
       ]
     },
     {
@@ -1637,7 +1637,7 @@ export const MODUL_INI: Modul = {
         "أَبٌ: هَلْ تَأْخُذُ سُكَّرًا لِيْ؟",
         "اِبْنٌ: أَيْنَ السُّكَّرُ؟",
         "أَبٌ: السُّكَّرُ فِي الرَّفِّ.",
-        "اِبْنٌ: طَيِّبْ يَا أَبِيْ.",
+        "اِبْنٌ: طَيِّبٌ يَا أَبِيْ.",
         "أَبٌ: شُكْرًا."
       ]
     },
@@ -1663,7 +1663,7 @@ export const MODUL_INI: Modul = {
         ],
         [
           "Gelas",
-          "كُوبٌ"
+          "كُوْبٌ"
         ],
         [
           "Garpu",
@@ -1686,7 +1686,7 @@ export const MODUL_INI: Modul = {
         "بِنْتٌ: أَيْنَ الصَّحْنُ؟",
         "أُمٌّ: الصَّحْنُ فِي الرَّفِّ."
       ],
-      pembahasan: "Ibu bercerita dulu, putri memuji, lalu ibu meminta tolong. Pertanyaan datang lebih dulu, baru jawabannya."
+      pembahasan: "Ibu menyebut masakannya, putri memuji, lalu ibu meminta tolong. Putri bertanya di mana piringnya, baru ibu menjawab."
     },
     {
       jenis: "isian",
@@ -1799,7 +1799,7 @@ export const MODUL_INI: Modul = {
         ],
         [
           "Gelas",
-          "كُوبٌ"
+          "كُوْبٌ"
         ],
         [
           "Kue",
@@ -1867,9 +1867,9 @@ export const MODUL_INI: Modul = {
     {
       jenis: "benarSalah",
       gambar: "🤔",
-      pertanyaan: "Kata كُوبٌ termasuk مُؤَنَّثٌ (perempuan).",
+      pertanyaan: "Kata كُوْبٌ termasuk مُؤَنَّثٌ (perempuan).",
       jawaban: false,
-      pembahasan: "كُوبٌ termasuk mudzakkar."
+      pembahasan: "كُوْبٌ termasuk mudzakkar."
     },
     {
       gambar: "🖼️❓",
@@ -2133,7 +2133,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: "📚",
-      pertanyaan: "Kata كُوبٌ artinya ...",
+      pertanyaan: "Kata كُوْبٌ artinya ...",
       pilihan: [
         "gelas",
         "gula",
@@ -2141,7 +2141,7 @@ export const MODUL_INI: Modul = {
         "kompor"
       ],
       jawaban: 0,
-      pembahasan: "كُوبٌ artinya gelas."
+      pembahasan: "كُوْبٌ artinya gelas."
     },
     {
       gambar: "🤔",
@@ -2161,10 +2161,10 @@ export const MODUL_INI: Modul = {
         "قَهْوَةٌ",
         "ثَلَّاجَةٌ",
         "عَصِيْدَةٌ",
-        "كُوبٌ"
+        "كُوْبٌ"
       ],
       jawaban: 3,
-      pembahasan: "كُوبٌ termasuk mudzakkar (arti: gelas)."
+      pembahasan: "كُوْبٌ termasuk mudzakkar (arti: gelas)."
     },
     {
       jenis: "pasangkan",
@@ -2632,11 +2632,11 @@ export const MODUL_INI: Modul = {
       pertanyaan: "Susunlah percakapan ibu dan putri di dapur berikut dengan urutan yang benar!",
       langkah: [
         "أُمٌّ: الصَّحْنُ فِي الرَّفِّ.",
-        "بِنْتٌ: طَيِّبْ، هٰذَا صَحْنُكِ يَا أُمِّيْ.",
+        "بِنْتٌ: طَيِّبٌ، هٰذَا صَحْنُكِ يَا أُمِّيْ.",
         "أُمٌّ: شُكْرًا.",
         "بِنْتٌ: عَفْوًا."
       ],
-      pembahasan: "Pertanyaan datang lebih dulu, lalu jawabannya."
+      pembahasan: "Ibu menjawab tempat piring, putri menyerahkan piringnya, ibu berterima kasih, lalu putri menjawab sama-sama."
     },
     {
       jenis: "benarSalah",

@@ -3,11 +3,11 @@ import type { Modul } from '../../kurikulum'
 // Bahasa Arab kelas 2: Di Halaman Sekolah. Cakupan mengikuti buku pegangan sekolah; semua materi dan soal ditulis sendiri.
 
 const HIWAR_YUSUF = [
-  'يُوسُفُ: الْمَطَرُ نَازِلٌ.',
+  'يُوْسُفُ: الْمَطَرُ نَازِلٌ.',
   'خَالِدٌ: اَللّٰهُمَّ صَيِّبًا نَافِعًا.',
-  'يُوسُفُ: كَيْفَ تَرْجِعُ يَا خَالِدُ؟',
+  'يُوْسُفُ: كَيْفَ تَرْجِعُ يَا خَالِدُ؟',
   'خَالِدٌ: أَرْجِعُ بِالْمِظَلَّةِ.',
-  'يُوسُفُ: مَا شَاءَ اللّٰهُ، جَيِّدٌ!',
+  'يُوْسُفُ: مَا شَاءَ اللّٰهُ، جَيِّدٌ!',
 ].join('\n')
 
 const HIWAR_AHMAD = [
@@ -36,8 +36,8 @@ export const MODUL_INI: Modul = {
     'Benda mudzakkar (kata benda laki-laki): مَطَرٌ (hujan), سَحَابٌ (awan), مَشْيٌ (jalan kaki), سُوْرٌ (pagar), حَجَرٌ (batu), حَارِسٌ (satpam), تُرَابٌ (tanah), مَوْقِفٌ (tempat parkir), dan مِعْطَفُ الْمَطَرِ (jas hujan).',
     'Kalimat sederhana dalam bahasa Arab tersusun dari mubtada dan khabar. Mubtada adalah isim di awal kalimat. Khabar adalah penjelasnya. Pada الْمَطَرُ نَازِلٌ, mubtada-nya الْمَطَرُ (hujan) dan khabar-nya نَازِلٌ (turun). Contoh lain: السَّمَاءُ جَمِيْلَةٌ, artinya "Langit itu indah". Karena السَّمَاءُ muannats, khabarnya memakai ة.',
     'Khabar sering berupa kata sifat. Kata sifat punya lawan kata: ضَعِيْفٌ (lemah) >< قَوِيٌّ (kuat), ضَيِّقٌ (sempit) >< وَاسِعٌ (luas), خَفِيْفٌ (ringan) >< ثَقِيْلٌ (berat), قَبِيْحٌ (jelek) >< جَمِيْلٌ (indah), بَارِدٌ (dingin) >< حَارٌّ (panas), صَاعِدٌ (naik) >< نَازِلٌ (turun), قَذِرٌ (kotor) >< نَظِيْفٌ (bersih), صَغِيْرٌ (kecil) >< كَبِيْرٌ (besar), قَلِيْلٌ (sedikit) >< كَثِيْرٌ (banyak), dan قَصِيْرٌ (pendek) >< طَوِيْلٌ (panjang).',
-    'Untuk bertanya cara pulang, kita berkata كَيْفَ تَرْجِعُ؟ (Bagaimana kamu akan pulang?) kepada laki-laki, dan كَيْفَ تَرْجِعِيْنَ؟ kepada perempuan. Jawabannya أَرْجِعُ ... (Saya pulang ...). Huruf بِـ berarti "dengan", misalnya أَرْجِعُ بِالسَّيَّارَةِ (Saya pulang dengan mobil) dan أَرْجِعُ بِالدَّرَّاجَةِ (Saya pulang dengan sepeda).',
-    'Saat hujan turun, kita bersyukur dengan اَلْحَمْدُ لِلّٰهِ dan berdoa اَللّٰهُمَّ صَيِّبًا نَافِعًا (Ya Allah, turunkanlah hujan yang bermanfaat). Jika kagum, ucapkan مَا شَاءَ اللّٰهُ.',
+    'Untuk bertanya cara pulang, kita berkata كَيْفَ تَرْجِعُ؟ (Bagaimana kamu akan pulang?) kepada laki-laki, dan كَيْفَ تَرْجِعِيْنَ؟ kepada perempuan. Jawabannya أَرْجِعُ ... (Saya pulang ...). Untuk balik bertanya, tambahkan وَ (dan): وَكَيْفَ تَرْجِعُ؟ (Dan kamu bagaimana pulang?). Kata يَا dipakai untuk memanggil nama, misalnya يَا خَالِدُ. Huruf بِـ berarti "dengan", misalnya أَرْجِعُ بِالسَّيَّارَةِ (Saya pulang dengan mobil) dan أَرْجِعُ بِالدَّرَّاجَةِ (Saya pulang dengan sepeda).',
+    'Saat hujan turun, kita bersyukur dengan اَلْحَمْدُ لِلّٰهِ dan berdoa اَللّٰهُمَّ صَيِّبًا نَافِعًا (Ya Allah, turunkanlah hujan yang bermanfaat). Jika kagum, ucapkan مَا شَاءَ اللّٰهُ atau اَللّٰهُ أَكْبَرُ (Allah Maha Besar). Untuk memuji yang baik, katakan جَيِّدٌ (baik).',
   ],
   kuis: [
     // ───────── Pilihan ganda ─────────
@@ -472,7 +472,7 @@ export const MODUL_INI: Modul = {
       gambar: '🧠',
       bacaan: HIWAR_YUSUF,
       pertanyaan: 'Siapa yang pulang dengan payung?',
-      pilihan: ['يُوسُفُ', 'الْمَطَرُ', 'الْحَارِسُ', 'خَالِدٌ'],
+      pilihan: ['يُوْسُفُ', 'الْمَطَرُ', 'الْحَارِسُ', 'خَالِدٌ'],
       jawaban: 3,
       pembahasan: 'خَالِدٌ berkata أَرْجِعُ بِالْمِظَلَّةِ.',
     },
@@ -606,35 +606,35 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '🧩',
-      pertanyaan: 'Manakah gambar untuk kalimat أَرْجِعُ بِالسَّيَّارَةِ؟',
+      pertanyaan: 'Manakah gambar untuk kalimat أَرْجِعُ بِالسَّيَّارَةِ?',
       pilihan: ['Sepeda', 'Motor', 'Payung', 'Mobil'],
       ikonPilihan: ['🚲', '🏍️', '☂️', '🚗'],
       jawaban: 3,
     },
     {
       gambar: '⭐',
-      pertanyaan: 'Manakah gambar untuk kalimat أَرْجِعُ بِالدَّرَّاجَةِ؟',
+      pertanyaan: 'Manakah gambar untuk kalimat أَرْجِعُ بِالدَّرَّاجَةِ?',
       pilihan: ['Sepeda', 'Mobil', 'Motor', 'Bus'],
       ikonPilihan: ['🚲', '🚗', '🏍️', '🚌'],
       jawaban: 0,
     },
     {
       gambar: '📚',
-      pertanyaan: 'Manakah gambar untuk kalimat أَرْجِعُ بِالدَّرَّاجَةِ النَّارِيَّةِ؟',
+      pertanyaan: 'Manakah gambar untuk kalimat أَرْجِعُ بِالدَّرَّاجَةِ النَّارِيَّةِ?',
       pilihan: ['Sepeda', 'Motor', 'Mobil', 'Kereta'],
       ikonPilihan: ['🚲', '🏍️', '🚗', '🚆'],
       jawaban: 1,
     },
     {
       gambar: '🤔',
-      pertanyaan: 'Manakah gambar untuk kalimat أَرْجِعُ بِالْمِظَلَّةِ؟',
+      pertanyaan: 'Manakah gambar untuk kalimat أَرْجِعُ بِالْمِظَلَّةِ?',
       pilihan: ['Payung', 'Mobil', 'Sepeda', 'Motor'],
       ikonPilihan: ['☂️', '🚗', '🚲', '🏍️'],
       jawaban: 0,
     },
     {
       gambar: '👂',
-      pertanyaan: 'Manakah gambar yang cocok dengan kalimat الْمَطَرُ نَازِلٌ؟',
+      pertanyaan: 'Manakah gambar yang cocok dengan kalimat الْمَطَرُ نَازِلٌ?',
       pilihan: ['Cuaca cerah', 'Pelangi', 'Hujan turun', 'Petir'],
       ikonPilihan: ['☀️', '🌈', '🌧️', '⚡'],
       jawaban: 2,
@@ -793,7 +793,7 @@ export const MODUL_INI: Modul = {
       gambar: '🔎',
       pertanyaan: 'Kalimat أَرْجِعُ بِالسَّيَّارَةِ artinya "Saya pulang dengan motor".',
       jawaban: false,
-      pembahasan: 'بِالسَّيَّارَةِ berarti dengan mobil. Motor adalah الدَّرَّاجَةُ النَّارِيَّةُ.',
+      pembahasan: 'بِالسَّيَّارَةِ berarti dengan mobil. Motor adalah دَرَّاجَةٌ نَارِيَّةٌ.',
     },
     {
       jenis: 'benarSalah',
@@ -1064,7 +1064,7 @@ export const MODUL_INI: Modul = {
       jenis: 'isian',
       gambar: '📖',
       pertanyaan: 'Kata اَللّٰهُ أَكْبَرُ artinya "Allah Maha ...."',
-      jawaban: ['besar'],
+      jawaban: ['besar', 'agung'],
       petunjuk: 'Ketik satu kata',
     },
     // ───────── Urutkan ─────────
@@ -1072,7 +1072,7 @@ export const MODUL_INI: Modul = {
       jenis: 'urutkan',
       gambar: '📝',
       pertanyaan: 'Susunlah percakapan Yusuf dan Khalid berikut dengan urutan yang benar.',
-      langkah: ['يُوسُفُ: الْمَطَرُ نَازِلٌ.', 'خَالِدٌ: اَللّٰهُمَّ صَيِّبًا نَافِعًا.', 'يُوسُفُ: كَيْفَ تَرْجِعُ يَا خَالِدُ؟', 'خَالِدٌ: أَرْجِعُ بِالْمِظَلَّةِ.', 'يُوسُفُ: مَا شَاءَ اللّٰهُ، جَيِّدٌ!'],
+      langkah: ['يُوْسُفُ: الْمَطَرُ نَازِلٌ.', 'خَالِدٌ: اَللّٰهُمَّ صَيِّبًا نَافِعًا.', 'يُوْسُفُ: كَيْفَ تَرْجِعُ يَا خَالِدُ؟', 'خَالِدٌ: أَرْجِعُ بِالْمِظَلَّةِ.', 'يُوْسُفُ: مَا شَاءَ اللّٰهُ، جَيِّدٌ!'],
       pembahasan: 'Hujan disebut dulu, lalu doanya, kemudian pertanyaan, jawaban, dan pujian.',
     },
     {
@@ -1097,7 +1097,7 @@ export const MODUL_INI: Modul = {
       jenis: 'urutkan',
       gambar: '✏️',
       pertanyaan: 'Susunlah percakapan Umar dan Yusuf dengan urutan yang benar.',
-      langkah: ['عُمَرُ: كَيْفَ تَرْجِعُ يَا يُوسُفُ؟', 'يُوسُفُ: أَرْجِعُ بِالْمِظَلَّةِ. وَكَيْفَ تَرْجِعُ يَا عُمَرُ؟', 'عُمَرُ: أَرْجِعُ بِالسَّيَّارَةِ.', 'يُوسُفُ: جَيِّدٌ!'],
+      langkah: ['عُمَرُ: كَيْفَ تَرْجِعُ يَا يُوْسُفُ؟', 'يُوْسُفُ: أَرْجِعُ بِالْمِظَلَّةِ. وَكَيْفَ تَرْجِعُ يَا عُمَرُ؟', 'عُمَرُ: أَرْجِعُ بِالسَّيَّارَةِ.', 'يُوْسُفُ: جَيِّدٌ!'],
     },
     {
       jenis: 'urutkan',
@@ -1115,7 +1115,7 @@ export const MODUL_INI: Modul = {
       jenis: 'urutkan',
       gambar: '🧩',
       pertanyaan: 'Susunlah percakapan Fatimah dan Khadijah dengan urutan yang benar.',
-      langkah: ['فَاطِمَةُ: السَّمَاءُ جَمِيْلَةٌ يَا خَدِيجَةُ.', 'خَدِيجَةُ: اَلْحَمْدُ لِلّٰهِ.', 'فَاطِمَةُ: كَيْفَ تَرْجِعِيْنَ؟', 'خَدِيجَةُ: أَرْجِعُ بِالدَّرَّاجَةِ.'],
+      langkah: ['فَاطِمَةُ: الْمَطَرُ نَازِلٌ يَا خَدِيْجَةُ.', 'خَدِيْجَةُ: اَلْحَمْدُ لِلّٰهِ.', 'فَاطِمَةُ: كَيْفَ تَرْجِعِيْنَ؟', 'خَدِيْجَةُ: أَرْجِعُ بِالدَّرَّاجَةِ.'],
     },
     {
       jenis: 'urutkan',
@@ -1127,7 +1127,7 @@ export const MODUL_INI: Modul = {
       jenis: 'urutkan',
       gambar: '📚',
       pertanyaan: 'Urutkan kegiatan Hana saat pulang sekolah ketika hujan.',
-      langkah: ['Bel pulang berbunyi', 'Hana membuka payung', 'Hana berjalan melewati gerbang', 'Hana sampai di rumah'],
+      langkah: ['Bel pulang berbunyi', 'Hana membuka payung di depan pintu kelas', 'Hana berjalan melewati gerbang', 'Hana sampai di rumah'],
     },
     {
       jenis: 'urutkan',

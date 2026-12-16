@@ -11,9 +11,9 @@ export const MODUL_INI: Modul = {
     'Benda muannats di kantor: خَرِيْطَةٌ (peta), شَاشَةٌ (monitor), dan طَابِعَةٌ (printer). Kepala sekolah perempuan disebut رَئِيْسَةُ الْمَدْرَسَةِ.',
     'Benda mudzakkar: تَقْوِيْمٌ (kalender), جَدْوَلٌ (jadwal atau agenda), مُقَرَّرٌ (modul), مَلَفٌّ (berkas), جِهَازُ الْعَرْضِ (proyektor), شَاحِنٌ (casan), جَوَّالٌ (telepon genggam), حَاسُوْبٌ (komputer), dan قِرْطَاسٌ (kertas). Kepala sekolah laki-laki disebut رَئِيْسُ الْمَدْرَسَةِ.',
     'Kalau kita ingin sesuatu, kita berkata أَنَا أُرِيْدُ ... (Saya ingin ...). Nama bendanya berakhir dengan bunyi "an", misalnya أَنَا أُرِيْدُ مُقَرَّرًا (Saya ingin modul) dan أَنَا أُرِيْدُ طَابِعَةً (Saya ingin printer).',
-    'Percakapan di ruang kepala sekolah dimulai dengan salam: اَلسَّلَامُ عَلَيْكُمْ. Kepala sekolah menjawab وَعَلَيْكُمُ السَّلَامُ lalu bertanya لِمَاذَا، يَا طَالِبُ؟ (Kenapa, wahai siswa?). Untuk siswa perempuan: يَا طَالِبَةُ.',
+    'Percakapan di ruang kepala sekolah dimulai dengan salam: اَلسَّلَامُ عَلَيْكُمْ. Kepala sekolah menjawab وَعَلَيْكُمُ السَّلَامُ lalu bertanya لِمَاذَا، يَا طَالِبُ؟ (Kenapa, wahai siswa?). Untuk siswi: لِمَاذَا، يَا طَالِبَةُ؟ (Kenapa, wahai siswi?).',
     'Siswa menjawab dengan sopan: عَفْوًا، يَا أُسْتَاذُ (Maaf, Ustaz). Kepada guru perempuan kita berkata يَا أُسْتَاذَةُ. Kepala sekolah bertanya أَيَّ مُقَرَّرٍ تُرِيْدُ؟ (Modul apa yang kamu inginkan?), dan siswa menjawab أَنَا أُرِيْدُ اللُّغَةَ الْعَرَبِيَّةَ.',
-    'Kepala sekolah berkata طَيِّبٌ. هٰذَا هُوَ الْمُقَرَّرُ (Baiklah, ini modulnya). Setelah menerima sesuatu, kita berdoa: جَزَاكَ اللّٰهُ خَيْرًا (Semoga Allah membalasmu dengan kebaikan). Untuk perempuan: جَزَاكِ اللّٰهُ خَيْرًا.',
+    'Kepala sekolah berkata طَيِّبٌ. هٰذَا هُوَ الْمُقَرَّرُ (Baiklah, ini modulnya). Setelah menerima sesuatu, kita berdoa: جَزَاكَ اللّٰهُ خَيْرًا (Semoga Allah membalasmu dengan kebaikan). Untuk perempuan: جَزَاكِ اللّٰهُ خَيْرًا. Kepala sekolah perempuan bertanya kepada siswi dengan أَيَّ مُقَرَّرٍ تُرِيْدِيْنَ؟ (Modul apa yang kamu inginkan?).',
     'Doa itu dijawab dengan وَجَزَاكَ اللّٰهُ خَيْرًا (Dan semoga Allah membalasmu dengan kebaikan). Mari berlatih berbicara dengan sopan di kantor sekolah!',
   ],
   kuis: [
@@ -302,7 +302,7 @@ export const MODUL_INI: Modul = {
       pertanyaan: 'Untuk tahu kegiatan hari ini jam berapa, kita membaca ...',
       pilihan: ['جَدْوَلٌ', 'شَاحِنٌ', 'شَاشَةٌ', 'خَرِيْطَةٌ'],
       jawaban: 0,
-      pembahasan: 'Benda itu disebut جَدْوَلٌ (jadwal (agenda)).',
+      pembahasan: 'Benda itu disebut جَدْوَلٌ (jadwal atau agenda).',
     },
     {
       gambar: '🎯',
@@ -330,7 +330,7 @@ export const MODUL_INI: Modul = {
       pertanyaan: 'Baterai sudah habis, jadi kita memakai ...',
       pilihan: ['حَاسُوْبٌ', 'جَدْوَلٌ', 'شَاحِنٌ', 'تَقْوِيْمٌ'],
       jawaban: 2,
-      pembahasan: 'Benda itu disebut شَاحِنٌ (casan (pengisi daya)).',
+      pembahasan: 'Benda itu disebut شَاحِنٌ (casan atau pengisi daya).',
     },
     {
       gambar: '⭐',
@@ -827,7 +827,7 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'benarSalah',
       gambar: '📖',
-      pertanyaan: 'Siswa laki-laki memanggil kepala sekolah dengan يَا أُسْتَاذُ.',
+      pertanyaan: 'Siswa laki-laki memanggil kepala sekolah laki-laki dengan يَا أُسْتَاذُ.',
       jawaban: true,
     },
     {

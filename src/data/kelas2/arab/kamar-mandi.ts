@@ -11,7 +11,7 @@ export const MODUL_INI: Modul = {
     'Kata benda dalam bahasa Arab ada dua kelompok. Kelompok pertama disebut مُذَكَّرٌ (mudzakkar). Contohnya صَابُوْنٌ (sabun), مِنْدِيْلٌ (tisu), مِرْحَاضٌ (kloset), دُشٌّ (pancuran), صُنْبُوْرٌ (keran), شُبَّاكٌ (ventilasi), مِعْلَاقٌ (gantungan), حَوْضٌ (bak), شَامْبُو (sampo), dan مَعْجُوْنُ الْأَسْنَانِ (pasta gigi).',
     'Kelompok kedua disebut مُؤَنَّثٌ (muannats). Contohnya مِنْشَفَةٌ (handuk), فُرْشَةٌ (sikat), فُرْشَةُ الْأَسْنَانِ (sikat gigi), لِيْفَةٌ (alat gosok atau spons), مِغْرَفَةٌ (gayung), دَلْوٌ (ember), dan غَسَّالَةٌ (mesin cuci). Banyak kata muannats berakhir dengan huruf ة, tetapi tidak semuanya. Buku kita menaruh دَلْوٌ di halaman muannats, jadi untuk soal jenis kata kita ikuti buku.',
     'Di sekolah, kadang kita perlu ke kamar kecil saat pelajaran. Kita harus minta izin dengan sopan. Mulailah dengan يَا أُسْتَاذُ، عَفْوًا (Wahai Ustaz, maaf) kepada guru laki-laki. Kepada guru perempuan, katakan يَا أُسْتَاذَةُ، عَفْوًا.',
-    'Guru akan bertanya لِمَاذَا؟ (kenapa?). Kita menjawab dengan sopan, misalnya بَطْنِي مَرِيضٌ (perutku sakit) atau عَيْنِي مَرِيضَةٌ (mataku sakit), lalu minta izin. Guru menjawab طَيِّبٌ. تَفَضَّلْ. (Baiklah, silakan.). Guru perempuan berkata تَفَضَّلِي kepada siswi.',
+    'Guru akan bertanya لِمَاذَا؟ (kenapa?). Kita menjawab dengan sopan, misalnya بَطْنِي مَرِيضٌ (perutku sakit) atau عَيْنِي مَرِيضَةٌ (mataku sakit), lalu minta izin. Guru menjawab طَيِّبٌ. تَفَضَّلْ. (Baiklah, silakan). Guru perempuan berkata تَفَضَّلِي kepada siswi.',
     'Sesudah diizinkan, jangan lupa berterima kasih: شُكْرًا. Guru menjawab عَفْوًا, artinya kembali atau sama-sama. Hati-hati, kata عَفْوًا juga dipakai di awal percakapan untuk berkata maaf. Artinya bergantung pada keadaannya.',
     'Pola untuk minta izin adalah أَسْتَأْذِنُ إِلَى ... (Saya minta izin ke ...). Isi titik-titik dengan nama tempat. Tambahkan الْ di depan nama tempat, lalu ubah harakat dhammatain di akhir kata menjadi kasrah. Contoh: أَسْتَأْذِنُ إِلَى الْحَمَّامِ (ke kamar kecil), الْمَطْبَخِ (ke dapur), الْفَصْلِ (ke kelas), الْبَيْتِ (ke rumah), dan الْمَدْرَسَةِ (ke sekolah).',
   ],
@@ -225,7 +225,7 @@ export const MODUL_INI: Modul = {
       pertanyaan: 'Kata yang kelompoknya sama dengan مِنْشَفَةٌ (muannats) adalah ...',
       pilihan: ['مَعْجُوْنُ الْأَسْنَانِ', 'صُنْبُوْرٌ', 'لِيْفَةٌ', 'مِنْدِيْلٌ'],
       jawaban: 2,
-      pembahasan: 'لِيْفَةٌ (alat gosok (spons)) ada di kelompok muannats, sama seperti مِنْشَفَةٌ.',
+      pembahasan: 'لِيْفَةٌ (alat gosok atau spons) ada di kelompok muannats, sama seperti مِنْشَفَةٌ.',
     },
     {
       gambar: '🎯',
@@ -904,7 +904,7 @@ export const MODUL_INI: Modul = {
       jenis: 'isian',
       gambar: '✏️',
       pertanyaan: 'Kata لِيْفَةٌ dalam bahasa Indonesia artinya ....',
-      jawaban: ['alat gosok', 'spons', 'alat gosok spons', 'alat gosok/spons'],
+      jawaban: ['alat gosok', 'spons', 'alat gosok spons', 'alat gosok/spons', 'alat gosok (spons)', 'alat gosok atau spons'],
       petunjuk: 'Ketik artinya',
     },
     {
@@ -1098,13 +1098,13 @@ export const MODUL_INI: Modul = {
       jenis: 'urutkan',
       gambar: '💬',
       pertanyaan: 'Urutkan langkah Dika saat ingin ke kamar kecil di sekolah!',
-      langkah: ['Dika menyela guru dengan sopan: يَا أُسْتَاذُ، عَفْوًا.', 'Guru bertanya kenapa.', 'Dika menyebut keluhannya dan minta izin: أَسْتَأْذِنُ إِلَى الْحَمَّامِ.', 'Guru berkata طَيِّبٌ. تَفَضَّلْ.', 'Dika berterima kasih: شُكْرًا.'],
+      langkah: ['Dika menyela guru dengan sopan: يَا أُسْتَاذُ، عَفْوًا.', 'Guru bertanya kenapa.', 'Dika minta izin ke kamar kecil: أَسْتَأْذِنُ إِلَى الْحَمَّامِ.', 'Guru berkata طَيِّبٌ. تَفَضَّلْ.', 'Dika berterima kasih: شُكْرًا.'],
     },
     {
       jenis: 'urutkan',
       gambar: '💬',
       pertanyaan: 'Urutkan langkah menyusun kalimat minta izin!',
-      langkah: ['Ucapkan أَسْتَأْذِنُ.', 'Ucapkan إِلَى.', 'Tulis nama tempat yang dituju, misalnya حَمَّامٌ.', 'Tambahkan الْ di depan kata tempat.', 'Ubah harakat dhammatain menjadi kasrah.'],
+      langkah: ['Ucapkan أَسْتَأْذِنُ.', 'Ucapkan إِلَى.', 'Tulis nama tempat yang dituju setelah إِلَى, misalnya حَمَّامٌ.', 'Tambahkan الْ di depan kata tempat.', 'Ubah harakat dhammatain pada kata tempat yang sudah diberi الْ menjadi kasrah.'],
     },
     {
       jenis: 'pasangkan',
@@ -1295,7 +1295,7 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'pasangkan',
       gambar: '🧩',
-      pertanyaan: 'Pasangkan kalimat keluhan dengan artinya!',
+      pertanyaan: 'Pasangkan kalimat dan kata ini dengan artinya!',
       pasangan: [['بَطْنِي مَرِيضٌ', 'Perutku sakit.'], ['عَيْنِي مَرِيضَةٌ', 'Mataku sakit.'], ['أَسْتَأْذِنُ', 'Saya minta izin'], ['إِلَى', 'ke']],
     },
     {

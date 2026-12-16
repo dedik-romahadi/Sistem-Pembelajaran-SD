@@ -27,7 +27,7 @@ export const MODUL_INI: Modul = {
   ringkasan: 'Kosakata bagian kepala dan wajah serta anggota badan lain, kata tunjuk هٰذَا dan هٰذِهِ, pertanyaan مَا هٰذَا؟, serta percakapan sederhana.',
   materi: [
     'Ayo mengenal anggota badan dalam bahasa Arab! Anggota badan disebut أَعْضَاءُ الْجِسْمِ. Mari kita mulai dari bagian kepala dan wajah, lalu anggota badan yang lain.',
-    'Bagian kepala dan wajah: رَأْسٌ (kepala), وَجْهٌ (wajah), شَعْرٌ (rambut), جَبْهَةٌ (kening), حَاجِبٌ (alis), عَيْنٌ (mata), رَمْشٌ (bulu mata), أَنْفٌ (hidung), أُذُنٌ (telinga), خَدٌّ (pipi), فَمٌ (mulut), شَفَةٌ (bibir), سِنٌّ (gigi), لِسَانٌ (lidah), ذَقْنٌ (dagu), شَارِبٌ (kumis), لِحْيَةٌ (jenggot), dan عُنُقٌ (leher).',
+    'Bagian kepala dan wajah: رَأْسٌ (kepala), وَجْهٌ (wajah), شَعْرٌ (rambut), جَبْهَةٌ (kening), حَاجِبٌ (alis), عَيْنٌ (mata), رَمْشٌ (bulu mata), أَنْفٌ (hidung), أُذُنٌ (telinga), خَدٌّ (pipi), فَمٌ (mulut), شَفَةٌ (bibir), سِنٌّ (gigi), لِسَانٌ (lidah), ذَقَنٌ (dagu), شَارِبٌ (kumis), لِحْيَةٌ (jenggot), dan عُنُقٌ (leher).',
     'Anggota badan yang lain: صَدْرٌ (dada), مَنْكِبٌ (pundak), إِبْطٌ (ketiak), بَطْنٌ (perut), جِلْدٌ (kulit), ظَهْرٌ (punggung), خَصْرٌ (pinggang), ظُفْرٌ (kuku), يَدٌ (tangan), كَفٌّ (telapak tangan), أُصْبُعٌ (jari), فَخِذٌ (paha), سَاقٌ (betis), رِجْلٌ (kaki), dan قَدَمٌ (telapak kaki).',
     'Untuk menunjuk, kita memakai kata هٰذَا dan هٰذِهِ. Keduanya berarti "ini". Kata هٰذَا dipakai untuk mudzakkar (laki-laki), misalnya هٰذَا أَنْفٌ (Ini hidung). Kata هٰذِهِ dipakai untuk muannats (perempuan), misalnya هٰذِهِ عَيْنٌ (Ini mata).',
     'Di bab ini, setiap kata mengikuti halaman bukunya. Contohnya رَأْسٌ, فَمٌ, بَطْنٌ, dan ظَهْرٌ dipakai dengan هٰذَا. Adapun عَيْنٌ, أُذُنٌ, سِنٌّ, يَدٌ, dan رِجْلٌ dipakai dengan هٰذِهِ. Ingat kata-katanya bersama kata tunjuknya, ya.',
@@ -90,10 +90,10 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '🎯',
-      pertanyaan: 'Kata ذَقْنٌ artinya ...',
+      pertanyaan: 'Kata ذَقَنٌ artinya ...',
       pilihan: ['hidung', 'dagu', 'jenggot', 'kepala'],
       jawaban: 1,
-      pembahasan: 'ذَقْنٌ artinya dagu. Kata ini dipakai dengan هٰذَا.',
+      pembahasan: 'ذَقَنٌ artinya dagu. Kata ini dipakai dengan هٰذَا.',
     },
     {
       gambar: '🧩',
@@ -253,7 +253,7 @@ export const MODUL_INI: Modul = {
     {
       gambar: '💬',
       pertanyaan: 'Bahasa Arab untuk "jenggot" adalah ...',
-      pilihan: ['شَعْرٌ', 'ذَقْنٌ', 'خَدٌّ', 'لِحْيَةٌ'],
+      pilihan: ['شَعْرٌ', 'ذَقَنٌ', 'خَدٌّ', 'لِحْيَةٌ'],
       jawaban: 3,
       pembahasan: '"jenggot" dalam bahasa Arab adalah لِحْيَةٌ.',
     },
@@ -266,9 +266,9 @@ export const MODUL_INI: Modul = {
     {
       gambar: '🧠',
       pertanyaan: 'Kata "dagu" dalam bahasa Arab ditulis ...',
-      pilihan: ['عَيْنٌ', 'شَفَةٌ', 'ذَقْنٌ', 'وَجْهٌ'],
+      pilihan: ['عَيْنٌ', 'شَفَةٌ', 'ذَقَنٌ', 'وَجْهٌ'],
       jawaban: 2,
-      pembahasan: '"dagu" dalam bahasa Arab adalah ذَقْنٌ.',
+      pembahasan: '"dagu" dalam bahasa Arab adalah ذَقَنٌ.',
     },
     {
       gambar: '✏️',
@@ -331,10 +331,10 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '🔤',
-      pertanyaan: 'Untuk menunjuk لِسَانٌ, kita berkata ... لِسَانٌ.',
+      pertanyaan: 'Di bab ini, untuk menunjuk لِسَانٌ, kita berkata ... لِسَانٌ.',
       pilihan: ['هٰذِهِ', 'مَا', 'هٰذَا'],
       jawaban: 2,
-      pembahasan: 'لِسَانٌ (lidah) termasuk mudzakkar (laki-laki), jadi dipakai dengan هٰذَا.',
+      pembahasan: 'Di bab ini, لِسَانٌ (lidah) dipakai dengan هٰذَا, jadi diperlakukan sebagai mudzakkar (laki-laki).',
     },
     {
       gambar: '📖',
@@ -390,7 +390,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '🧩',
-      pertanyaan: 'Lengkapi kalimat Arab ini: .... ذَقْنٌ. Artinya "Ini dagu."',
+      pertanyaan: 'Lengkapi kalimat Arab ini: .... ذَقَنٌ. Artinya "Ini dagu."',
       pilihan: ['هٰذِهِ', 'مَا', 'هٰذَا'],
       jawaban: 2,
     },
@@ -833,7 +833,7 @@ export const MODUL_INI: Modul = {
       gambar: '🧠',
       pertanyaan: 'Kalimat هٰذِهِ أُذُنٌ artinya "Ini mata."',
       jawaban: false,
-      pembahasan: 'أُذُنٌ artinya telinga, jadi artinya "Ini telinga." Mata adalah عَيْنٌ.',
+      pembahasan: 'أُذُنٌ artinya telinga, jadi هٰذِهِ أُذُنٌ artinya "Ini telinga." Mata adalah عَيْنٌ.',
     },
     {
       jenis: 'benarSalah',
@@ -885,7 +885,7 @@ export const MODUL_INI: Modul = {
       gambar: '❓',
       pertanyaan: 'Kata خَدٌّ artinya dagu.',
       jawaban: false,
-      pembahasan: 'خَدٌّ artinya pipi. Dagu adalah ذَقْنٌ.',
+      pembahasan: 'خَدٌّ artinya pipi. Dagu adalah ذَقَنٌ.',
     },
     {
       jenis: 'benarSalah',
@@ -903,7 +903,7 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'benarSalah',
       gambar: '🎯',
-      pertanyaan: 'Kalimat أَهٰذَا ذَقْنٌ؟ artinya "Apakah ini dagu?"',
+      pertanyaan: 'Kalimat أَهٰذَا ذَقَنٌ؟ artinya "Apakah ini dagu?"',
       jawaban: true,
     },
     {
@@ -1073,7 +1073,7 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'isian',
       gambar: '⭐',
-      pertanyaan: 'Kata أَهْلًا dipakai untuk menyambut teman. Artinya ....',
+      pertanyaan: 'Dalam bahasa Indonesia, أَهْلًا artinya ....',
       jawaban: ['selamat datang', 'halo'],
       petunjuk: 'Ketik artinya',
     },
@@ -1120,7 +1120,7 @@ export const MODUL_INI: Modul = {
       jenis: 'urutkan',
       gambar: '📝',
       pertanyaan: 'Urutkan percakapan سَلْمَانُ dan أَحْمَدُ!',
-      langkah: ['سَلْمَانُ: أَهْلًا، يَا أَحْمَدُ!', 'أَحْمَدُ: أَهْلًا بِكَ، يَا سَلْمَانُ.', 'سَلْمَانُ: أَهٰذَا ذَقْنٌ؟', 'أَحْمَدُ: لَا، هٰذَا خَدٌّ.'],
+      langkah: ['سَلْمَانُ: أَهْلًا، يَا أَحْمَدُ!', 'أَحْمَدُ: أَهْلًا بِكَ، يَا سَلْمَانُ.', 'سَلْمَانُ: أَهٰذَا ذَقَنٌ؟', 'أَحْمَدُ: لَا، هٰذَا خَدٌّ.'],
       pembahasan: 'Teman saling menyapa dulu, lalu bertanya, lalu menjawab.',
     },
     {
@@ -1166,7 +1166,7 @@ export const MODUL_INI: Modul = {
       jenis: 'urutkan',
       gambar: '🎯',
       pertanyaan: 'Urutkan bagian wajah dari atas ke bawah: kening, mata, hidung, mulut, dagu!',
-      langkah: ['جَبْهَةٌ', 'عَيْنٌ', 'أَنْفٌ', 'فَمٌ', 'ذَقْنٌ'],
+      langkah: ['جَبْهَةٌ', 'عَيْنٌ', 'أَنْفٌ', 'فَمٌ', 'ذَقَنٌ'],
     },
     {
       jenis: 'pasangkan',
@@ -1184,7 +1184,7 @@ export const MODUL_INI: Modul = {
       jenis: 'pasangkan',
       gambar: '🎯',
       pertanyaan: 'Pasangkan bagian kepala dengan artinya!',
-      pasangan: [['ذَقْنٌ', 'dagu'], ['جَبْهَةٌ', 'kening'], ['لِسَانٌ', 'lidah'], ['خَدٌّ', 'pipi']],
+      pasangan: [['ذَقَنٌ', 'dagu'], ['جَبْهَةٌ', 'kening'], ['لِسَانٌ', 'lidah'], ['خَدٌّ', 'pipi']],
     },
     {
       jenis: 'pasangkan',
@@ -1196,7 +1196,7 @@ export const MODUL_INI: Modul = {
       jenis: 'pasangkan',
       gambar: '🧩',
       pertanyaan: 'Pasangkan bagian kepala dengan artinya!',
-      pasangan: [['شَفَةٌ', 'bibir'], ['ذَقْنٌ', 'dagu'], ['شَارِبٌ', 'kumis'], ['أُذُنٌ', 'telinga']],
+      pasangan: [['شَفَةٌ', 'bibir'], ['ذَقَنٌ', 'dagu'], ['شَارِبٌ', 'kumis'], ['أُذُنٌ', 'telinga']],
     },
     {
       jenis: 'pasangkan',
@@ -1268,19 +1268,19 @@ export const MODUL_INI: Modul = {
       jenis: 'pasangkan',
       gambar: '🧩',
       pertanyaan: 'Pasangkan kata Arab dengan artinya!',
-      pasangan: [['ذَقْنٌ', 'dagu'], ['أَنْفٌ', 'hidung'], ['عُنُقٌ', 'leher'], ['عَيْنٌ', 'mata'], ['فَخِذٌ', 'paha']],
+      pasangan: [['ذَقَنٌ', 'dagu'], ['أَنْفٌ', 'hidung'], ['عُنُقٌ', 'leher'], ['عَيْنٌ', 'mata'], ['فَخِذٌ', 'paha']],
     },
     {
       jenis: 'pasangkan',
       gambar: '🔗',
       pertanyaan: 'Pasangkan kata Arab dengan artinya!',
-      pasangan: [['سَاقٌ', 'betis'], ['ذَقْنٌ', 'dagu'], ['أَنْفٌ', 'hidung'], ['جِلْدٌ', 'kulit'], ['عُنُقٌ', 'leher']],
+      pasangan: [['سَاقٌ', 'betis'], ['ذَقَنٌ', 'dagu'], ['أَنْفٌ', 'hidung'], ['جِلْدٌ', 'kulit'], ['عُنُقٌ', 'leher']],
     },
     {
       jenis: 'pasangkan',
       gambar: '🎯',
       pertanyaan: 'Pasangkan kata Arab dengan artinya!',
-      pasangan: [['ذَقْنٌ', 'dagu'], ['جَبْهَةٌ', 'kening'], ['رَأْسٌ', 'kepala'], ['لِسَانٌ', 'lidah'], ['كَفٌّ', 'telapak tangan']],
+      pasangan: [['ذَقَنٌ', 'dagu'], ['جَبْهَةٌ', 'kening'], ['رَأْسٌ', 'kepala'], ['لِسَانٌ', 'lidah'], ['كَفٌّ', 'telapak tangan']],
     },
     {
       jenis: 'pasangkan',
@@ -1292,7 +1292,7 @@ export const MODUL_INI: Modul = {
       jenis: 'pasangkan',
       gambar: '🧩',
       pertanyaan: 'Pasangkan arti dengan kata Arabnya!',
-      pasangan: [['bibir', 'شَفَةٌ'], ['dagu', 'ذَقْنٌ'], ['mata', 'عَيْنٌ'], ['pipi', 'خَدٌّ']],
+      pasangan: [['bibir', 'شَفَةٌ'], ['dagu', 'ذَقَنٌ'], ['mata', 'عَيْنٌ'], ['pipi', 'خَدٌّ']],
     },
     {
       jenis: 'pasangkan',

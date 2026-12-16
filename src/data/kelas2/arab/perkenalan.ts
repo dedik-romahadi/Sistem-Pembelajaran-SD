@@ -13,7 +13,7 @@ export const MODUL_INI: Modul = {
     'Untuk menanyakan umur, kita bertanya كَمْ عُمْرُكَ؟ (Berapa umurmu?). Jawabannya عُمْرِي ... سَنَوَاتٍ. Angkanya: سَبْعُ سَنَوَاتٍ (7 tahun), ثَمَانِي سَنَوَاتٍ (8 tahun), تِسْعُ سَنَوَاتٍ (9 tahun), عَشْرُ سَنَوَاتٍ (10 tahun), dan إِحْدَى عَشْرَةَ سَنَةً (11 tahun).',
     'Untuk menanyakan hobi, kita bertanya مَا هِوَايَتُكَ؟ (Apa hobimu?). Jawabannya هِوَايَتِي ... (Hobiku ...). Hobi olahraga memakai kata كُرَةٌ (bola): كُرَةُ الْقَدَمِ (sepak bola), كُرَةُ السَّلَّةِ (bola basket), كُرَةُ الطَّاوِلَةِ (tenis meja), كُرَةُ الرِّيشَةِ (bulu tangkis), كُرَةُ الطَّائِرَةِ (bola voli), dan كُرَةُ الصَّالَاتِ (futsal).',
     'Hobi lainnya: الْأَكْلُ (makan), الْقِرَاءَةُ (membaca), الْكِتَابَةُ (menulis), حِفْظُ الْقُرْآنِ (menghafal Al-Qur\'an), الطَّبْخُ (memasak), الرِّحْلَةُ (jalan-jalan), التَّصْوِيْرُ (memotret), رُكُوْبُ الدَّرَّاجَةِ (naik sepeda), رُكُوْبُ الْفَرَسِ (berkuda), صَيْدُ السَّمَكِ (memancing), رِمَايَةُ السِّهَامِ (memanah), dan السِّبَاحَةُ (berenang).',
-    'Guru laki-laki disebut مُدَرِّسٌ dan guru perempuan مُدَرِّسَةٌ. Saat bertanya kepada anak perempuan, bunyinya sedikit berbeda: مَا اسْمُكِ؟ dan أَيْنَ تَسْكُنِيْنَ؟. Di akhir pertemuan, kita bilang أَنَا سَعِيْدٌ بِلِقَائِكَ (Saya senang berjumpa denganmu; perempuan: سَعِيْدَةٌ بِلِقَائِكِ), dijawab أَنَا سَعِيْدٌ أَيْضًا. Kita berpisah dengan إِلَى اللِّقَاءِ (sampai jumpa) dan مَعَ السَّلَامَةِ (semoga selamat).',
+    'Guru laki-laki disebut مُدَرِّسٌ dan guru perempuan مُدَرِّسَةٌ. Kata untuk laki-laki disebut mudzakkar, sedangkan kata untuk perempuan disebut muannats; jadi مُدَرِّسٌ termasuk mudzakkar dan مُدَرِّسَةٌ termasuk muannats. Saat bertanya kepada anak perempuan, bunyinya sedikit berbeda: مَا اسْمُكِ؟ dan أَيْنَ تَسْكُنِيْنَ؟. Di akhir pertemuan, kita mengucapkan أَنَا سَعِيْدٌ بِلِقَائِكَ (Saya senang berjumpa denganmu; perempuan: سَعِيْدَةٌ بِلِقَائِكِ), dijawab أَنَا سَعِيْدٌ أَيْضًا. Kita berpisah dengan إِلَى اللِّقَاءِ (sampai jumpa) dan مَعَ السَّلَامَةِ (semoga selamat).',
   ],
   kuis: [
     {
@@ -572,7 +572,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '🤔',
-      pertanyaan: 'يُوسُفُ berkata, "هِوَايَتِي كُرَةُ الرِّيشَةِ." Gambar mana yang menunjukkan hobinya?',
+      pertanyaan: 'يُوْسُفُ berkata, "هِوَايَتِي كُرَةُ الرِّيشَةِ." Gambar mana yang menunjukkan hobinya?',
       pilihan: ['Gambar A', 'Gambar B', 'Gambar C', 'Gambar D'],
       jawaban: 3,
       ikonPilihan: ['📚', '📷', '🏊', '🏸'],
@@ -589,7 +589,7 @@ export const MODUL_INI: Modul = {
       pertanyaan: 'زَيْنَبُ berkata, "هِوَايَتِي الْأَكْلُ." Gambar mana yang menunjukkan hobinya?',
       pilihan: ['Gambar A', 'Gambar B', 'Gambar C', 'Gambar D'],
       jawaban: 1,
-      ikonPilihan: ['🍳', '🍽️', '🐎', '🏀'],
+      ikonPilihan: ['🚲', '🍽️', '🐎', '🏀'],
     },
     {
       gambar: '🔤',
@@ -621,14 +621,14 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '🗣️',
-      pertanyaan: 'خَدِيجَةُ berkata, "هِوَايَتِي التَّصْوِيْرُ." Gambar mana yang menunjukkan hobinya?',
+      pertanyaan: 'خَدِيْجَةُ berkata, "هِوَايَتِي التَّصْوِيْرُ." Gambar mana yang menunjukkan hobinya?',
       pilihan: ['Gambar A', 'Gambar B', 'Gambar C', 'Gambar D'],
       jawaban: 2,
       ikonPilihan: ['🎣', '🏀', '📷', '📚'],
     },
     {
       gambar: '🧠',
-      pertanyaan: 'إِبْرَاهِيمُ berkata, "هِوَايَتِي رُكُوْبُ الدَّرَّاجَةِ." Gambar mana yang menunjukkan hobinya?',
+      pertanyaan: 'إِبْرَاهِيْمُ berkata, "هِوَايَتِي رُكُوْبُ الدَّرَّاجَةِ." Gambar mana yang menunjukkan hobinya?',
       pilihan: ['Gambar A', 'Gambar B', 'Gambar C', 'Gambar D'],
       jawaban: 3,
       ikonPilihan: ['🏹', '🏓', '✏️', '🚲'],
@@ -649,7 +649,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '🎯',
-      pertanyaan: 'أَمِينَةُ berkata, "هِوَايَتِي رِمَايَةُ السِّهَامِ." Gambar mana yang menunjukkan hobinya?',
+      pertanyaan: 'أَمِيْنَةُ berkata, "هِوَايَتِي رِمَايَةُ السِّهَامِ." Gambar mana yang menunjukkan hobinya?',
       pilihan: ['Gambar A', 'Gambar B', 'Gambar C', 'Gambar D'],
       jawaban: 2,
       ikonPilihan: ['🏀', '🍽️', '🏹', '📷'],
@@ -909,7 +909,7 @@ export const MODUL_INI: Modul = {
       jenis: 'isian',
       gambar: '⌨️',
       pertanyaan: 'Kata صَيْدُ السَّمَكِ dalam bahasa Indonesia artinya ....',
-      jawaban: ['memancing', 'mancing'],
+      jawaban: ['memancing', 'mancing', 'memancing ikan'],
       petunjuk: 'Ketik satu kata',
     },
     {
@@ -930,7 +930,7 @@ export const MODUL_INI: Modul = {
       jenis: 'isian',
       gambar: '⌨️',
       pertanyaan: 'Kata رُكُوْبُ الْفَرَسِ dalam bahasa Indonesia artinya ....',
-      jawaban: ['berkuda'],
+      jawaban: ['berkuda', 'naik kuda', 'menunggang kuda'],
       petunjuk: 'Ketik satu kata',
     },
     {
@@ -1023,7 +1023,7 @@ export const MODUL_INI: Modul = {
       jenis: 'urutkan',
       gambar: '📚',
       pertanyaan: 'Urutkan percakapan tentang nama!',
-      langkah: ['مُدَرِّسٌ: مَا اسْمُكَ؟', 'عُمَرُ: اِسْمِي عُمَرُ.', 'مُدَرِّسٌ: مَا اسْمُكَ الْكَامِلُ؟', 'عُمَرُ: اِسْمِي الْكَامِلُ عُمَرُ الْفَارُوقُ.'],
+      langkah: ['مُدَرِّسٌ: مَا اسْمُكَ؟', 'عُمَرُ: اِسْمِي عُمَرُ.', 'مُدَرِّسٌ: مَا اسْمُكَ الْكَامِلُ؟', 'عُمَرُ: اِسْمِي الْكَامِلُ عُمَرُ الْفَارُوْقُ.'],
     },
     {
       jenis: 'urutkan',
@@ -1035,7 +1035,7 @@ export const MODUL_INI: Modul = {
       jenis: 'urutkan',
       gambar: '👂',
       pertanyaan: 'Urutkan percakapan tentang tempat lahir dan tempat tinggal!',
-      langkah: ['مُدَرِّسٌ: أَيْنَ وُلِدْتَ؟', 'يُوسُفُ: وُلِدْتُ فِي جَاكَرْتَا.', 'مُدَرِّسٌ: أَيْنَ تَسْكُنُ؟', 'يُوسُفُ: أَسْكُنُ فِي بُوجُور.'],
+      langkah: ['مُدَرِّسٌ: أَيْنَ وُلِدْتَ؟', 'يُوْسُفُ: وُلِدْتُ فِي جَاكَرْتَا.', 'مُدَرِّسٌ: أَيْنَ تَسْكُنُ؟', 'يُوْسُفُ: أَسْكُنُ فِي بُوجُور.'],
     },
     {
       jenis: 'urutkan',
@@ -1067,39 +1067,39 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'urutkan',
       gambar: '💬',
-      pertanyaan: 'Urutkan percakapan Umar dan Nadia tentang hobi!',
-      langkah: ['عُمَرُ: مَا هِوَايَتُكِ يَا نَادِيَةُ؟', 'نَادِيَةُ: هِوَايَتِي الطَّبْخُ.', 'نَادِيَةُ: مَا هِوَايَتُكَ يَا عُمَرُ؟', 'عُمَرُ: هِوَايَتِي كُرَةُ الْقَدَمِ.'],
+      pertanyaan: 'Umar bertanya lebih dulu kepada Nadia tentang hobi. Urutkan percakapannya!',
+      langkah: ['عُمَرُ: مَا هِوَايَتُكِ؟', 'نَادِيَةُ: هِوَايَتِي الطَّبْخُ.', 'نَادِيَةُ: مَا هِوَايَتُكَ؟', 'عُمَرُ: هِوَايَتِي كُرَةُ الْقَدَمِ.'],
       pembahasan: 'Umar bertanya dulu dan Nadia menjawab. Setelah itu Nadia bertanya balik dan Umar menjawab.',
     },
     {
       jenis: 'urutkan',
       gambar: '🗣️',
       pertanyaan: 'Urutkan percakapan Ibrahim dan Maryam di sekolah!',
-      langkah: ['إِبْرَاهِيمُ: اَلسَّلَامُ عَلَيْكُمْ.', 'مَرْيَمُ: وَعَلَيْكُمُ السَّلَامُ.', 'إِبْرَاهِيمُ: مَا اسْمُكِ؟', 'مَرْيَمُ: اِسْمِي مَرْيَمُ.', 'إِبْرَاهِيمُ: أَنَا سَعِيْدٌ بِلِقَائِكِ.'],
+      langkah: ['إِبْرَاهِيْمُ: اَلسَّلَامُ عَلَيْكُمْ.', 'مَرْيَمُ: وَعَلَيْكُمُ السَّلَامُ.', 'إِبْرَاهِيْمُ: مَا اسْمُكِ؟', 'مَرْيَمُ: اِسْمِي مَرْيَمُ.', 'إِبْرَاهِيْمُ: أَنَا سَعِيْدٌ بِلِقَائِكِ.'],
     },
     {
       jenis: 'urutkan',
       gambar: '🧠',
-      pertanyaan: 'Urutkan percakapan Ali dan Hasan!',
-      langkah: ['عَلِيٌّ: كَيْفَ حَالُكَ؟', 'حَسَنٌ: أَنَا بِخَيْرٍ، شُكْرًا.', 'عَلِيٌّ: كَمْ عُمْرُكَ؟', 'حَسَنٌ: عُمْرِي عَشْرُ سَنَوَاتٍ.'],
+      pertanyaan: 'Ali menanyakan kabar lebih dulu kepada Hasan. Urutkan percakapannya!',
+      langkah: ['عَلِيٌّ: كَيْفَ حَالُكَ؟', 'حَسَنٌ: اَلْحَمْدُ لِلّٰهِ، أَنَا بِخَيْرٍ.', 'عَلِيٌّ: كَمْ عُمْرُكَ؟', 'حَسَنٌ: عُمْرِي عَشْرُ سَنَوَاتٍ.'],
     },
     {
       jenis: 'urutkan',
       gambar: '✏️',
       pertanyaan: 'Urutkan percakapan Khadijah dan gurunya!',
-      langkah: ['خَدِيجَةُ: اَلسَّلَامُ عَلَيْكُمْ يَا مُدَرِّسَةُ.', 'مُدَرِّسَةٌ: وَعَلَيْكُمُ السَّلَامُ.', 'مُدَرِّسَةٌ: أَيْنَ تَسْكُنِيْنَ؟', 'خَدِيجَةُ: أَسْكُنُ فِي بِيكَاسِي.'],
+      langkah: ['خَدِيْجَةُ: اَلسَّلَامُ عَلَيْكُمْ.', 'مُدَرِّسَةٌ: وَعَلَيْكُمُ السَّلَامُ.', 'مُدَرِّسَةٌ: أَيْنَ تَسْكُنِيْنَ؟', 'خَدِيْجَةُ: أَسْكُنُ فِي بِيكَاسِي.'],
     },
     {
       jenis: 'urutkan',
       gambar: '🔎',
       pertanyaan: 'Urutkan percakapan Amina saat berkenalan!',
-      langkah: ['أَمِينَةُ: اِسْمِي أَمِينَةُ.', 'زَيْدٌ: أَنَا سَعِيْدٌ بِلِقَائِكِ.', 'أَمِينَةُ: أَنَا سَعِيْدَةٌ أَيْضًا.', 'زَيْدٌ: إِلَى اللِّقَاءِ.'],
+      langkah: ['أَمِيْنَةُ: اِسْمِي أَمِيْنَةُ.', 'زَيْدٌ: أَنَا سَعِيْدٌ بِلِقَائِكِ.', 'أَمِيْنَةُ: أَنَا سَعِيْدَةٌ أَيْضًا.', 'زَيْدٌ: إِلَى اللِّقَاءِ.'],
     },
     {
       jenis: 'urutkan',
       gambar: '🎯',
-      pertanyaan: 'Urutkan percakapan Yusuf dan temannya tentang tempat!',
-      langkah: ['أَحْمَدُ: أَيْنَ وُلِدْتَ؟', 'يُوسُفُ: وُلِدْتُ فِي بُوجُور.', 'يُوسُفُ: أَيْنَ تَسْكُنُ؟', 'أَحْمَدُ: أَسْكُنُ فِي جَاكَرْتَا.'],
+      pertanyaan: 'Ahmad bertanya lebih dulu kepada Yusuf tentang tempat lahir dan tempat tinggal. Urutkan percakapannya!',
+      langkah: ['أَحْمَدُ: أَيْنَ وُلِدْتَ؟', 'يُوْسُفُ: وُلِدْتُ فِي بُوجُور.', 'يُوْسُفُ: أَيْنَ تَسْكُنُ؟', 'أَحْمَدُ: أَسْكُنُ فِي جَاكَرْتَا.'],
     },
     {
       jenis: 'pasangkan',

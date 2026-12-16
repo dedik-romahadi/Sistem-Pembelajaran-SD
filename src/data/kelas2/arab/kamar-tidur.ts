@@ -7,14 +7,14 @@ export const MODUL_INI: Modul = {
   gambar: '🛏️',
   ringkasan: 'Kosakata perabot kamar tidur, kata tanya مَا هٰذَا؟ dan مَا هٰذِهِ؟, serta kata tunjuk هٰذَا / هٰذِهِ (dekat) dan ذٰلِكَ / تِلْكَ (jauh).',
   materi: [
-    'Di kamar tidur (فِيْ غُرْفَةِ النَّوْمِ) ada banyak benda yang kita pakai setiap hari. Kata غُرْفَةٌ artinya kamar. Saat temanmu datang, kamu bisa berkata أَهْلًا فِيْ غُرْفَتِيْ، يَا صَدِيْقِيْ! Artinya "Selamat datang di kamarku, wahai temanku!"',
-    'Benda mudzakkar di kamar tidur: سَرِيْرٌ (ranjang), فِرَاشٌ (kasur), لِحَافٌ (selimut), غِطَاءُ السَّرِيْرِ (seprei), مِشْطٌ (sisir), مِقْلَامٌ (gunting kuku), مِقْبَسٌ (soket listrik), مِعْلَاقٌ (hanger), مِشْجَبٌ (cantelan pakaian), dan سَقْفٌ (atap).',
+    'Di kamar tidur (فِيْ غُرْفَةِ النَّوْمِ) ada banyak benda yang kita pakai setiap hari. Kata غُرْفَةٌ artinya kamar. Saat temanmu datang, kamu bisa berkata أَهْلًا فِيْ غُرْفَتِيْ، يَا صَدِيْقِيْ! Artinya "Selamat datang di kamarku, wahai temanku!" Kata يَا صَدِيْقِيْ dipakai untuk teman laki-laki, sedangkan untuk teman perempuan kita berkata يَا صَدِيْقَتِيْ.',
+    'Benda mudzakkar di kamar tidur: سَرِيْرٌ (ranjang), فِرَاشٌ (kasur), لِحَافٌ (selimut), غِطَاءُ السَّرِيْرِ (seprei), مُشْطٌ (sisir), مِقْلَامٌ (gunting kuku), مِقْبَسٌ (soket listrik), مِعْلَاقٌ (hanger), مِشْجَبٌ (cantelan pakaian), dan سَقْفٌ (atap).',
     'Benda muannats di kamar tidur: خِزَانَةٌ (lemari), مِرْآةٌ (cermin), دُمْيَةٌ (boneka), وِسَادَةٌ (bantal), وِسَادَةٌ طَوِيْلَةٌ (guling), قَارُوْرَةٌ (botol), dan حَقِيْبَةٌ (tas). Perhatikan bahwa kata-kata ini berakhiran ة. Ciri ini membantu kita mengenali benda muannats.',
-    'Untuk menunjuk benda yang dekat, kita memakai هٰذَا (ini) untuk benda mudzakkar dan هٰذِهِ (ini) untuk benda muannats. Contoh: هٰذَا مِشْطٌ (Ini sisir) dan هٰذِهِ وِسَادَةٌ (Ini bantal).',
+    'Untuk menunjuk benda yang dekat, kita memakai هٰذَا (ini) untuk benda mudzakkar dan هٰذِهِ (ini) untuk benda muannats. Contoh: هٰذَا مُشْطٌ (Ini sisir) dan هٰذِهِ وِسَادَةٌ (Ini bantal).',
     'Untuk menunjuk benda yang jauh, kita memakai ذٰلِكَ (itu) untuk benda mudzakkar dan تِلْكَ (itu) untuk benda muannats. Contoh: ذٰلِكَ مِشْجَبٌ (Itu cantelan pakaian) dan تِلْكَ دُمْيَةٌ (Itu boneka).',
     'Cara memilih kata tunjuk ada dua langkah. Pertama, lihat jaraknya: dekat atau jauh? Kedua, lihat jenis bendanya: mudzakkar atau muannats? Dekat dan mudzakkar memakai هٰذَا, dekat dan muannats memakai هٰذِهِ, jauh dan mudzakkar memakai ذٰلِكَ, jauh dan muannats memakai تِلْكَ.',
     'Untuk bertanya, tambahkan kata مَا (apa) di depan kata tunjuk: مَا هٰذَا؟ (Apa ini?), مَا هٰذِهِ؟ (Apa ini?), مَا ذٰلِكَ؟ (Apa itu?), dan مَا تِلْكَ؟ (Apa itu?). Kata وَ artinya dan, jadi وَمَا ذٰلِكَ؟ artinya "Dan apa itu?".',
-    'Contoh percakapan di kamar. يُوْسُفُ: مَا شَاءَ اللّٰهُ! مَا هٰذَا؟ أَحْمَدُ: هٰذَا سَرِيْرٌ. يُوْسُفُ: وَمَا تِلْكَ؟ أَحْمَدُ: تِلْكَ مِرْآةٌ. Kata نَعَمْ artinya ya, dan مَا شَاءَ اللّٰهُ dipakai untuk memuji dengan kagum.',
+    'Contoh percakapan di kamar. يُوْسُفُ: مَا شَاءَ اللّٰهُ! مَا هٰذَا؟ أَحْمَدُ: هٰذَا سَرِيْرٌ. يُوْسُفُ: وَمَا تِلْكَ؟ أَحْمَدُ: تِلْكَ مِرْآةٌ. Kata نَعَمْ artinya ya, dan مَا شَاءَ اللّٰهُ dipakai untuk memuji dengan kagum. Kata غُرْفَتِيْ artinya kamarku dan غُرْفَتُكَ artinya kamarmu, jadi أَهٰذِهِ غُرْفَتُكَ؟ artinya "Apakah ini kamarmu?" dan jawabannya نَعَمْ، هٰذِهِ غُرْفَتِيْ (Ya, ini kamarku).',
   ],
   kuis: [
     {
@@ -58,7 +58,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '✏️',
-      pertanyaan: 'Apa arti مِشْطٌ?',
+      pertanyaan: 'Apa arti مُشْطٌ?',
       pilihan: ['ranjang', 'selimut', 'sisir', 'kasur'],
       jawaban: 2,
     },
@@ -125,7 +125,7 @@ export const MODUL_INI: Modul = {
     {
       gambar: '📝',
       pertanyaan: 'Bahasa Arabnya "ranjang" adalah ...',
-      pilihan: ['مِشْطٌ', 'سَرِيْرٌ', 'وِسَادَةٌ طَوِيْلَةٌ', 'مِقْلَامٌ'],
+      pilihan: ['مُشْطٌ', 'سَرِيْرٌ', 'وِسَادَةٌ طَوِيْلَةٌ', 'مِقْلَامٌ'],
       jawaban: 1,
     },
     {
@@ -143,7 +143,7 @@ export const MODUL_INI: Modul = {
     {
       gambar: '🧠',
       pertanyaan: 'Pilih kata Arab yang artinya "seprei"!',
-      pilihan: ['غِطَاءُ السَّرِيْرِ', 'مِشْطٌ', 'وِسَادَةٌ طَوِيْلَةٌ', 'مِقْلَامٌ'],
+      pilihan: ['غِطَاءُ السَّرِيْرِ', 'مُشْطٌ', 'وِسَادَةٌ طَوِيْلَةٌ', 'مِقْلَامٌ'],
       jawaban: 0,
     },
     {
@@ -161,7 +161,7 @@ export const MODUL_INI: Modul = {
     {
       gambar: '🎯',
       pertanyaan: 'Yang artinya "sisir" adalah kata ...',
-      pilihan: ['غِطَاءُ السَّرِيْرِ', 'وِسَادَةٌ طَوِيْلَةٌ', 'وِسَادَةٌ', 'مِشْطٌ'],
+      pilihan: ['غِطَاءُ السَّرِيْرِ', 'وِسَادَةٌ طَوِيْلَةٌ', 'وِسَادَةٌ', 'مُشْطٌ'],
       jawaban: 3,
     },
     {
@@ -203,7 +203,7 @@ export const MODUL_INI: Modul = {
     {
       gambar: '🔤',
       pertanyaan: 'Kata untuk "cermin" dalam bahasa Arab adalah ...',
-      pilihan: ['وِسَادَةٌ', 'وِسَادَةٌ طَوِيْلَةٌ', 'مِرْآةٌ', 'مِشْطٌ'],
+      pilihan: ['وِسَادَةٌ', 'وِسَادَةٌ طَوِيْلَةٌ', 'مِرْآةٌ', 'مُشْطٌ'],
       jawaban: 2,
     },
     {
@@ -226,7 +226,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '🗣️',
-      pertanyaan: 'Lengkapi kalimat! .... مِشْطٌ. (Ini sisir.)',
+      pertanyaan: 'Lengkapi kalimat! .... مُشْطٌ. (Ini sisir.)',
       pilihan: ['تِلْكَ', 'ذٰلِكَ', 'هٰذَا', 'هٰذِهِ'],
       jawaban: 2,
       pembahasan: 'Sisir dalam bahasa Arab mudzakkar, dan benda itu dekat, jadi memakai هٰذَا.',
@@ -388,14 +388,14 @@ export const MODUL_INI: Modul = {
     {
       gambar: '🤔',
       pertanyaan: 'Kata mana yang tidak sejenis dengan tiga kata muannats lainnya?',
-      pilihan: ['مِرْآةٌ', 'مِشْطٌ', 'وِسَادَةٌ طَوِيْلَةٌ', 'وِسَادَةٌ'],
+      pilihan: ['مِرْآةٌ', 'مُشْطٌ', 'وِسَادَةٌ طَوِيْلَةٌ', 'وِسَادَةٌ'],
       jawaban: 1,
-      pembahasan: 'مِشْطٌ bersifat mudzakkar, sedangkan tiga kata lain muannats.',
+      pembahasan: 'مُشْطٌ bersifat mudzakkar, sedangkan tiga kata lain muannats.',
     },
     {
       gambar: '👂',
       pertanyaan: 'Tiga dari empat kata ini mudzakkar. Pilih satu kata yang jenisnya lain!',
-      pilihan: ['مِشْطٌ', 'مِقْبَسٌ', 'دُمْيَةٌ', 'مِقْلَامٌ'],
+      pilihan: ['مُشْطٌ', 'مِقْبَسٌ', 'دُمْيَةٌ', 'مِقْلَامٌ'],
       jawaban: 2,
       pembahasan: 'دُمْيَةٌ bersifat muannats, sedangkan tiga kata lain mudzakkar.',
     },
@@ -475,7 +475,7 @@ export const MODUL_INI: Modul = {
     {
       gambar: '⭐',
       pertanyaan: 'Ketika ditanya "أَهٰذِهِ غُرْفَتُكَ؟" Dika membenarkan. Jawaban yang tepat adalah ...',
-      pilihan: ['نَعَمْ، ذٰلِكَ مِشْطٌ', 'مَا هٰذَا؟', 'نَعَمْ، هٰذِهِ غُرْفَتِيْ', 'لَا، هٰذِهِ غُرْفَتُكَ'],
+      pilihan: ['نَعَمْ، ذٰلِكَ مُشْطٌ', 'مَا هٰذَا؟', 'نَعَمْ، هٰذِهِ غُرْفَتِيْ', 'لَا، هٰذِهِ غُرْفَتُكَ'],
       jawaban: 2,
       pembahasan: 'نَعَمْ artinya ya, غُرْفَتِيْ artinya kamarku.',
     },
@@ -730,9 +730,9 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'benarSalah',
       gambar: '🔤',
-      pertanyaan: 'مِشْطٌ adalah benda yang bersifat muannats.',
+      pertanyaan: 'مُشْطٌ adalah benda yang bersifat muannats.',
       jawaban: false,
-      pembahasan: 'مِشْطٌ (sisir) bersifat mudzakkar.',
+      pembahasan: 'مُشْطٌ (sisir) bersifat mudzakkar.',
     },
     {
       jenis: 'benarSalah',
@@ -823,7 +823,7 @@ export const MODUL_INI: Modul = {
       gambar: '❓',
       pertanyaan: 'Kata مِقْبَسٌ artinya sisir.',
       jawaban: false,
-      pembahasan: 'مِقْبَسٌ artinya soket listrik. Sisir adalah مِشْطٌ.',
+      pembahasan: 'مِقْبَسٌ artinya soket listrik. Sisir adalah مُشْطٌ.',
     },
     {
       jenis: 'benarSalah',
@@ -867,13 +867,13 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'benarSalah',
       gambar: '✏️',
-      pertanyaan: 'Jawaban yang tepat untuk مَا هٰذَا؟ sambil menunjuk sisir yang dekat adalah هٰذَا مِشْطٌ.',
+      pertanyaan: 'Jawaban yang tepat untuk مَا هٰذَا؟ sambil menunjuk sisir yang dekat adalah هٰذَا مُشْطٌ.',
       jawaban: true,
     },
     {
       jenis: 'benarSalah',
       gambar: '🔎',
-      pertanyaan: 'Jawaban yang tepat untuk مَا ذٰلِكَ؟ adalah هٰذَا مِشْطٌ.',
+      pertanyaan: 'Jawaban yang tepat untuk مَا ذٰلِكَ؟ adalah هٰذَا مُشْطٌ.',
       jawaban: false,
       pembahasan: 'Pertanyaan tentang benda jauh dijawab dengan ذٰلِكَ, bukan هٰذَا.',
     },
@@ -906,7 +906,7 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'isian',
       gambar: '🤔',
-      pertanyaan: 'Dalam bahasa Indonesia, مِشْطٌ artinya ....',
+      pertanyaan: 'Dalam bahasa Indonesia, مُشْطٌ artinya ....',
       jawaban: ['sisir'],
       petunjuk: 'Ketik satu kata',
     },
@@ -1067,7 +1067,7 @@ export const MODUL_INI: Modul = {
       jenis: 'urutkan',
       gambar: '🗣️',
       pertanyaan: 'Urutkan percakapan dua anak laki-laki di kamar tidur!',
-      langkah: ['أَحْمَدُ: أَهْلًا فِيْ غُرْفَتِيْ، يَا صَدِيْقِيْ!', 'يُوْسُفُ: مَا شَاءَ اللّٰهُ! مَا هٰذَا؟', 'أَحْمَدُ: هٰذَا مِشْطٌ.', 'يُوْسُفُ: وَمَا ذٰلِكَ؟', 'أَحْمَدُ: ذٰلِكَ مِشْجَبٌ.'],
+      langkah: ['أَحْمَدُ: أَهْلًا فِيْ غُرْفَتِيْ، يَا صَدِيْقِيْ!', 'يُوْسُفُ: مَا شَاءَ اللّٰهُ! مَا هٰذَا؟', 'أَحْمَدُ: هٰذَا مُشْطٌ.', 'يُوْسُفُ: وَمَا ذٰلِكَ؟', 'أَحْمَدُ: ذٰلِكَ مِشْجَبٌ.'],
       pembahasan: 'Tuan rumah menyambut tamu, tamu bertanya tentang benda dekat, lalu bertanya tentang benda jauh dengan وَمَا.',
     },
     {
@@ -1167,7 +1167,7 @@ export const MODUL_INI: Modul = {
       pertanyaan: 'Pasangkan kata Arab dengan artinya!',
       pasangan: [
         ['سَرِيْرٌ', 'ranjang'],
-        ['مِشْطٌ', 'sisir'],
+        ['مُشْطٌ', 'sisir'],
         ['مِرْآةٌ', 'cermin'],
         ['قَارُوْرَةٌ', 'botol'],
       ],
@@ -1202,7 +1202,7 @@ export const MODUL_INI: Modul = {
         ['غِطَاءُ السَّرِيْرِ', 'seprei'],
         ['مِعْلَاقٌ', 'hanger'],
         ['سَقْفٌ', 'atap'],
-        ['مِشْطٌ', 'sisir'],
+        ['مُشْطٌ', 'sisir'],
       ],
     },
     {
@@ -1256,7 +1256,7 @@ export const MODUL_INI: Modul = {
       pasangan: [
         ['مِشْجَبٌ', 'cantelan pakaian'],
         ['وِسَادَةٌ طَوِيْلَةٌ', 'guling'],
-        ['مِشْطٌ', 'sisir'],
+        ['مُشْطٌ', 'sisir'],
         ['مِرْآةٌ', 'cermin'],
       ],
     },
@@ -1309,7 +1309,7 @@ export const MODUL_INI: Modul = {
       gambar: '📖',
       pertanyaan: 'Cocokkan kata bahasa Indonesia dengan kata Arabnya!',
       pasangan: [
-        ['sisir', 'مِشْطٌ'],
+        ['sisir', 'مُشْطٌ'],
         ['ranjang', 'سَرِيْرٌ'],
         ['soket listrik', 'مِقْبَسٌ'],
         ['atap', 'سَقْفٌ'],
@@ -1365,7 +1365,7 @@ export const MODUL_INI: Modul = {
       gambar: '✏️',
       pertanyaan: 'Pasangkan kalimat bahasa Indonesia dengan kalimat Arabnya!',
       pasangan: [
-        ['Ini sisir.', 'هٰذَا مِشْطٌ'],
+        ['Ini sisir.', 'هٰذَا مُشْطٌ'],
         ['Ini boneka.', 'هٰذِهِ دُمْيَةٌ'],
         ['Itu ranjang.', 'ذٰلِكَ سَرِيْرٌ'],
         ['Itu cermin.', 'تِلْكَ مِرْآةٌ'],
@@ -1423,7 +1423,7 @@ export const MODUL_INI: Modul = {
         ['Ini ranjang.', 'هٰذَا سَرِيْرٌ'],
         ['Ini cermin.', 'هٰذِهِ مِرْآةٌ'],
         ['Ini botol.', 'هٰذِهِ قَارُوْرَةٌ'],
-        ['Itu sisir.', 'ذٰلِكَ مِشْطٌ'],
+        ['Itu sisir.', 'ذٰلِكَ مُشْطٌ'],
       ],
     },
     {
@@ -1508,7 +1508,7 @@ export const MODUL_INI: Modul = {
       gambar: '🗣️',
       pertanyaan: 'Pasangkan pertanyaan dengan jawabannya!',
       pasangan: [
-        ['مَا هٰذَا؟', 'هٰذَا مِشْطٌ.'],
+        ['مَا هٰذَا؟', 'هٰذَا مُشْطٌ.'],
         ['مَا هٰذِهِ؟', 'هٰذِهِ وِسَادَةٌ.'],
         ['وَمَا ذٰلِكَ؟', 'ذٰلِكَ مِشْجَبٌ.'],
         ['وَمَا تِلْكَ؟', 'تِلْكَ دُمْيَةٌ.'],

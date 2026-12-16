@@ -8,12 +8,12 @@ export const MODUL_INI: Modul = {
   ringkasan: 'Anggota keluarga, kata ganti kepemilikan -ِي (ku) dan -َكَ/-ِكِ (mu), serta percakapan memperkenalkan anggota keluarga.',
   materi: [
     "Keluarga dalam bahasa Arab disebut أُسْرَةٌ. Di dalam keluarga ada ayah, ibu, dan anak-anak. Ayah disebut أَبٌ dan ibu disebut أُمٌّ. Anak laki-laki disebut اِبْنٌ dan anak perempuan disebut بِنْتٌ.",
-    "Ada juga saudara. Saudara laki-laki disebut أَخٌ dan saudari (saudara perempuan) disebut أُخْتٌ. Orang tua ayah atau ibu adalah جَدٌّ (kakek) dan جَدَّةٌ (nenek). Anak dari anak kita adalah حَفِيْدٌ (cucu laki-laki) dan حَفِيْدَةٌ (cucu perempuan).",
+    "Ada juga saudara. Saudara laki-laki disebut أَخٌ dan saudari (saudara perempuan) disebut أُخْتٌ. Orang tua dari ayah atau ibu kita adalah جَدٌّ (kakek) dan جَدَّةٌ (nenek). Anak dari anak kita adalah حَفِيْدٌ (cucu laki-laki) dan حَفِيْدَةٌ (cucu perempuan).",
     "Saudara orang tua punya nama sendiri. Saudara ayah: عَمٌّ (paman dari ayah) dan عَمَّةٌ (bibi dari ayah). Saudara ibu: خَالٌ (paman dari ibu) dan خَالَةٌ (bibi dari ibu). Ingat, pihak ayah dan pihak ibu punya kata yang berbeda.",
     "Untuk mengatakan \"-ku\", tambahkan huruf ي di akhir kata. Contoh: أُسْرَةٌ menjadi أُسْرَتِي (keluargaku), أَبٌ menjadi أَبِي (ayahku), أُمٌّ menjadi أُمِّي (ibuku), جَدٌّ menjadi جَدِّي (kakekku), dan جَدَّةٌ menjadi جَدَّتِي (nenekku). Begitu juga أُخْتِي (saudariku) dan أَخِي (saudaraku).",
     "Untuk mengatakan \"-mu\", tambahkan ــكَ saat berbicara kepada anak laki-laki, dan ــكِ saat berbicara kepada anak perempuan. Contoh: أُسْرَتُكَ / أُسْرَتُكِ (keluargamu), أُمُّكَ / أُمُّكِ (ibumu), جَدُّكَ / جَدُّكِ (kakekmu), جَدَّتُكَ / جَدَّتُكِ (nenekmu), dan أُخْتُكَ / أُخْتُكِ (saudarimu).",
     "Saat memperkenalkan keluarga, kita memakai هُوَ (dia laki-laki) dan هِيَ (dia perempuan). Contoh: هُوَ أَخِي (Dia saudaraku) dan هِيَ أُخْتِي (Dia saudariku). Untuk bertanya, ucapkan مَنْ هُوَ؟ atau مَنْ هِيَ؟ (Siapa dia?).",
-    "Dalam percakapan, kita mulai dengan salam: اَلسَّلَامُ عَلَيْكُمْ, dijawab وَعَلَيْكُمُ السَّلَامُ. Lalu sambut teman dengan أَهْلًا، يَا ... ! (Selamat datang, wahai ...!). Setelah memperkenalkan keluarga, tanyakan nama dengan مَا اسْمُهُ؟ (untuk laki-laki) atau مَا اسْمُهَا؟ (untuk perempuan)."
+    "Dalam percakapan, kita mulai dengan salam: اَلسَّلَامُ عَلَيْكُمْ, dijawab وَعَلَيْكُمُ السَّلَامُ. Lalu sambut teman dengan أَهْلًا، يَا ... ! (Selamat datang, wahai ...!). Kepada teman laki-laki kita berkata أَهْلًا بِكَ، يَا ... ! dan kepada teman perempuan أَهْلًا بِكِ، يَا ... ! Setelah memperkenalkan keluarga, tanyakan nama dengan مَا اسْمُهُ؟ (untuk laki-laki) atau مَا اسْمُهَا؟ (untuk perempuan), dan jawab dengan اِسْمُهُ ... atau اِسْمُهَا ... Ungkapan مَا شَاءَ اللّٰهُ berarti \"Masya Allah\" dan خَيْرًا berarti \"baiklah\"."
   ],
   kuis: [
     {
@@ -1768,10 +1768,10 @@ export const MODUL_INI: Modul = {
         "مُحَمَّدٌ: اَلسَّلَامُ عَلَيْكُمْ.",
         "عَامِرٌ: وَعَلَيْكُمُ السَّلَامُ. أَهْلًا، يَا مُحَمَّدُ! مَنْ هُوَ؟",
         "مُحَمَّدٌ: هُوَ جَدِّي.",
-        "عَامِرٌ: مَا شَاءَ اللهُ، مَا اسْمُهُ؟",
+        "عَامِرٌ: مَا شَاءَ اللّٰهُ، مَا اسْمُهُ؟",
         "مُحَمَّدٌ: اِسْمُهُ عُمَرُ."
       ],
-      "pembahasan": "Salam dijawab dulu, lalu ada pertanyaan \"siapa dia\", jawaban, pertanyaan nama, dan nama."
+      "pembahasan": "Percakapan dimulai dengan salam. Setelah salam dijawab, teman bertanya \"siapa dia\", lalu ada jawaban, pertanyaan nama, dan nama."
     },
     {
       "jenis": "urutkan",
@@ -1781,10 +1781,10 @@ export const MODUL_INI: Modul = {
         "مَرْيَمُ: اَلسَّلَامُ عَلَيْكُمْ.",
         "خَنْسَاءُ: وَعَلَيْكُمُ السَّلَامُ. أَهْلًا، يَا مَرْيَمُ! مَنْ هِيَ؟",
         "مَرْيَمُ: هِيَ جَدَّتِي.",
-        "خَنْسَاءُ: مَا شَاءَ اللهُ، مَا اسْمُهَا؟",
+        "خَنْسَاءُ: مَا شَاءَ اللّٰهُ، مَا اسْمُهَا؟",
         "مَرْيَمُ: اِسْمُهَا فَاطِمَةُ."
       ],
-      "pembahasan": "Salam dijawab dulu, lalu ada pertanyaan \"siapa dia\", jawaban, pertanyaan nama, dan nama."
+      "pembahasan": "Percakapan dimulai dengan salam. Setelah salam dijawab, teman bertanya \"siapa dia\", lalu ada jawaban, pertanyaan nama, dan nama."
     },
     {
       "jenis": "urutkan",
@@ -1794,10 +1794,10 @@ export const MODUL_INI: Modul = {
         "عَامِرٌ: اَلسَّلَامُ عَلَيْكُمْ.",
         "مُحَمَّدٌ: وَعَلَيْكُمُ السَّلَامُ. أَهْلًا، يَا عَامِرُ! مَنْ هِيَ؟",
         "عَامِرٌ: هِيَ أُمِّي.",
-        "مُحَمَّدٌ: مَا شَاءَ اللهُ، مَا اسْمُهَا؟",
+        "مُحَمَّدٌ: مَا شَاءَ اللّٰهُ، مَا اسْمُهَا؟",
         "عَامِرٌ: اِسْمُهَا عَائِشَةُ."
       ],
-      "pembahasan": "Salam dijawab dulu, lalu ada pertanyaan \"siapa dia\", jawaban, pertanyaan nama, dan nama."
+      "pembahasan": "Percakapan dimulai dengan salam. Setelah salam dijawab, teman bertanya \"siapa dia\", lalu ada jawaban, pertanyaan nama, dan nama."
     },
     {
       "jenis": "urutkan",
@@ -1807,10 +1807,10 @@ export const MODUL_INI: Modul = {
         "خَنْسَاءُ: اَلسَّلَامُ عَلَيْكُمْ.",
         "مَرْيَمُ: وَعَلَيْكُمُ السَّلَامُ. أَهْلًا، يَا خَنْسَاءُ! مَنْ هُوَ؟",
         "خَنْسَاءُ: هُوَ أَبِي.",
-        "مَرْيَمُ: مَا شَاءَ اللهُ، مَا اسْمُهُ؟",
+        "مَرْيَمُ: مَا شَاءَ اللّٰهُ، مَا اسْمُهُ؟",
         "خَنْسَاءُ: اِسْمُهُ أَحْمَدُ."
       ],
-      "pembahasan": "Salam dijawab dulu, lalu ada pertanyaan \"siapa dia\", jawaban, pertanyaan nama, dan nama."
+      "pembahasan": "Percakapan dimulai dengan salam. Setelah salam dijawab, teman bertanya \"siapa dia\", lalu ada jawaban, pertanyaan nama, dan nama."
     },
     {
       "jenis": "urutkan",
@@ -1820,10 +1820,10 @@ export const MODUL_INI: Modul = {
         "مُحَمَّدٌ: اَلسَّلَامُ عَلَيْكُمْ.",
         "عَامِرٌ: وَعَلَيْكُمُ السَّلَامُ. أَهْلًا، يَا مُحَمَّدُ! مَنْ هُوَ؟",
         "مُحَمَّدٌ: هُوَ أَخِي.",
-        "عَامِرٌ: مَا شَاءَ اللهُ، مَا اسْمُهُ؟",
-        "مُحَمَّدٌ: اِسْمُهُ يُوسُفُ."
+        "عَامِرٌ: مَا شَاءَ اللّٰهُ، مَا اسْمُهُ؟",
+        "مُحَمَّدٌ: اِسْمُهُ يُوْسُفُ."
       ],
-      "pembahasan": "Salam dijawab dulu, lalu ada pertanyaan \"siapa dia\", jawaban, pertanyaan nama, dan nama."
+      "pembahasan": "Percakapan dimulai dengan salam. Setelah salam dijawab, teman bertanya \"siapa dia\", lalu ada jawaban, pertanyaan nama, dan nama."
     },
     {
       "jenis": "urutkan",
@@ -1833,10 +1833,10 @@ export const MODUL_INI: Modul = {
         "مَرْيَمُ: اَلسَّلَامُ عَلَيْكُمْ.",
         "خَنْسَاءُ: وَعَلَيْكُمُ السَّلَامُ. أَهْلًا، يَا مَرْيَمُ! مَنْ هِيَ؟",
         "مَرْيَمُ: هِيَ أُخْتِي.",
-        "خَنْسَاءُ: مَا شَاءَ اللهُ، مَا اسْمُهَا؟",
+        "خَنْسَاءُ: مَا شَاءَ اللّٰهُ، مَا اسْمُهَا؟",
         "مَرْيَمُ: اِسْمُهَا زَيْنَبُ."
       ],
-      "pembahasan": "Salam dijawab dulu, lalu ada pertanyaan \"siapa dia\", jawaban, pertanyaan nama, dan nama."
+      "pembahasan": "Percakapan dimulai dengan salam. Setelah salam dijawab, teman bertanya \"siapa dia\", lalu ada jawaban, pertanyaan nama, dan nama."
     },
     {
       "jenis": "urutkan",
@@ -1846,10 +1846,10 @@ export const MODUL_INI: Modul = {
         "عَامِرٌ: اَلسَّلَامُ عَلَيْكُمْ.",
         "مُحَمَّدٌ: وَعَلَيْكُمُ السَّلَامُ. أَهْلًا، يَا عَامِرُ! مَنْ هُوَ؟",
         "عَامِرٌ: هُوَ أَخِي.",
-        "مُحَمَّدٌ: مَا شَاءَ اللهُ، مَا اسْمُهُ؟",
+        "مُحَمَّدٌ: مَا شَاءَ اللّٰهُ، مَا اسْمُهُ؟",
         "عَامِرٌ: اِسْمُهُ عَلِيٌّ."
       ],
-      "pembahasan": "Salam dijawab dulu, lalu ada pertanyaan \"siapa dia\", jawaban, pertanyaan nama, dan nama."
+      "pembahasan": "Percakapan dimulai dengan salam. Setelah salam dijawab, teman bertanya \"siapa dia\", lalu ada jawaban, pertanyaan nama, dan nama."
     },
     {
       "jenis": "urutkan",
@@ -1859,10 +1859,10 @@ export const MODUL_INI: Modul = {
         "خَنْسَاءُ: اَلسَّلَامُ عَلَيْكُمْ.",
         "مَرْيَمُ: وَعَلَيْكُمُ السَّلَامُ. أَهْلًا، يَا خَنْسَاءُ! مَنْ هِيَ؟",
         "خَنْسَاءُ: هِيَ أُخْتِي.",
-        "مَرْيَمُ: مَا شَاءَ اللهُ، مَا اسْمُهَا؟",
+        "مَرْيَمُ: مَا شَاءَ اللّٰهُ، مَا اسْمُهَا؟",
         "خَنْسَاءُ: اِسْمُهَا سَلْمَى."
       ],
-      "pembahasan": "Salam dijawab dulu, lalu ada pertanyaan \"siapa dia\", jawaban, pertanyaan nama, dan nama."
+      "pembahasan": "Percakapan dimulai dengan salam. Setelah salam dijawab, teman bertanya \"siapa dia\", lalu ada jawaban, pertanyaan nama, dan nama."
     },
     {
       "jenis": "urutkan",
@@ -2547,7 +2547,7 @@ export const MODUL_INI: Modul = {
           "Wahai"
         ],
         [
-          "مَا شَاءَ اللهُ",
+          "مَا شَاءَ اللّٰهُ",
           "Masya Allah"
         ]
       ]

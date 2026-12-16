@@ -9,11 +9,11 @@ export const MODUL_INI: Modul = {
   materi: [
     'Ruang keluarga disebut غُرْفَةُ الْجُلُوْسِ. Di sinilah keluarga duduk santai, mengobrol, dan menonton bersama. Ada banyak benda di sana, dan kita belajar menyebut namanya dalam bahasa Arab.',
     'Beberapa benda di ruang keluarga: حَائِطٌ (dinding), مُكَيِّفٌ (AC), مِذْيَاعٌ (radio), هَاتِفٌ (telepon), مِصْبَاحٌ (lampu), تِلْفَازٌ (televisi), رِيْمُوْتٌ (remot), رَفٌّ (rak), سُلَّمٌ (tangga), مَكْتَبٌ (meja), dan بِسَاطٌ (karpet). Kata-kata ini termasuk benda mudzakkar.',
-    'Benda lain di ruang keluarga: سَاعَةُ الْحَائِطِ (jam dinding), صُوْرَةٌ (lukisan), سِتَارَةٌ (gorden), نَافِذَةٌ (jendela), أَرِيْكَةٌ (sofa), مِزْهَرِيَّةٌ (vas bunga), جَرِيْدَةٌ (koran), dan مِرْوَحَةٌ (kipas angin). Kata-kata ini termasuk benda muannats.',
+    'Benda lain di ruang keluarga: سَاعَةُ الْحَائِطِ (jam dinding), صُوْرَةٌ (lukisan), سِتَارَةٌ (gorden), نَافِذَةٌ (jendela), أَرِيْكَةٌ (sofa), مَزْهَرِيَّةٌ (vas bunga), جَرِيْدَةٌ (koran), dan مِرْوَحَةٌ (kipas angin). Kata-kata ini termasuk benda muannats.',
     'Untuk menunjuk benda yang jauh, kita memakai kata tunjuk. Benda mudzakkar ditunjuk dengan ذٰلِكَ, misalnya ذٰلِكَ مَكْتَبٌ (Itu meja). Benda muannats ditunjuk dengan تِلْكَ, misalnya تِلْكَ أَرِيْكَةٌ (Itu sofa).',
     'Untuk bertanya, tambahkan kata مَا (apa) di depannya. Kita bertanya مَا ذٰلِكَ؟ untuk benda mudzakkar, dan مَا تِلْكَ؟ untuk benda muannats. Jawabannya, misalnya, ذٰلِكَ تِلْفَازٌ atau تِلْكَ مِرْوَحَةٌ.',
     'Kita juga bisa bertanya dengan huruf أَ di awal kalimat, misalnya أَذٰلِكَ هَاتِفٌ؟ (Apakah itu telepon?). Jika benar, jawab نَعَمْ (ya). Jika bukan, jawab لَا (bukan), lalu sebutkan benda yang benar. Gunakan وَمَا ذٰلِكَ؟ untuk bertanya lagi tentang benda lain.',
-    'Contoh percakapan. ابْنٌ: يَا أَبِيْ، مَا ذٰلِكَ؟ أَبٌ: ذٰلِكَ مَكْتَبٌ يَا بُنَيَّ. Lalu بِنْتٌ: يَا أُمِّيْ، مَا تِلْكَ؟ أُمٌّ: تِلْكَ أَرِيْكَةٌ يَا بِنْتِيْ. Ayo berlatih menyebut benda di rumahmu dengan ذٰلِكَ dan تِلْكَ!',
+    'Contoh percakapan. اِبْنٌ: يَا أَبِيْ، مَا ذٰلِكَ؟ أَبٌ: ذٰلِكَ مَكْتَبٌ يَا بُنَيَّ. Lalu بِنْتٌ: يَا أُمِّيْ، مَا تِلْكَ؟ أُمٌّ: تِلْكَ أَرِيْكَةٌ يَا بِنْتِيْ. Ayo berlatih menyebut benda di rumahmu dengan ذٰلِكَ dan تِلْكَ!',
   ],
   kuis: [
     {
@@ -96,10 +96,10 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '🤔',
-      pertanyaan: 'Kata مِزْهَرِيَّةٌ artinya ...',
+      pertanyaan: 'Kata مَزْهَرِيَّةٌ artinya ...',
       pilihan: ['vas bunga', 'gorden', 'sofa', 'dinding'],
       jawaban: 0,
-      pembahasan: 'Kata مِزْهَرِيَّةٌ artinya vas bunga.',
+      pembahasan: 'Kata مَزْهَرِيَّةٌ artinya vas bunga.',
     },
     {
       gambar: '👂',
@@ -186,7 +186,7 @@ export const MODUL_INI: Modul = {
     {
       gambar: '📚',
       pertanyaan: 'Bahasa Arab untuk "vas bunga" adalah ...',
-      pilihan: ['سَاعَةُ الْحَائِطِ', 'رِيْمُوْتٌ', 'مِزْهَرِيَّةٌ', 'رَفٌّ'],
+      pilihan: ['سَاعَةُ الْحَائِطِ', 'رِيْمُوْتٌ', 'مَزْهَرِيَّةٌ', 'رَفٌّ'],
       jawaban: 2,
     },
     {
@@ -261,10 +261,10 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '🔎',
-      pertanyaan: 'Lengkapi untuk benda yang jauh! ....... مِزْهَرِيَّةٌ (Itu vas bunga.)',
+      pertanyaan: 'Lengkapi untuk benda yang jauh! ....... مَزْهَرِيَّةٌ (Itu vas bunga.)',
       pilihan: ['ذٰلِكَ', 'تِلْكَ', 'مَا', 'نَعَمْ'],
       jawaban: 1,
-      pembahasan: 'مِزْهَرِيَّةٌ termasuk muannats, jadi dipakai تِلْكَ.',
+      pembahasan: 'مَزْهَرِيَّةٌ termasuk muannats, jadi dipakai تِلْكَ.',
     },
     {
       gambar: '🎯',
@@ -360,7 +360,7 @@ export const MODUL_INI: Modul = {
     {
       gambar: '✏️',
       pertanyaan: 'Ibu menunjuk jendela di kejauhan. Anak perempuan bertanya: مَا تِلْكَ؟ Jawaban yang tepat adalah ...',
-      pilihan: ['ذٰلِكَ نَافِذَةٌ.', 'تِلْكَ جَرِيْدَةٌ.', 'تِلْكَ مِزْهَرِيَّةٌ.', 'تِلْكَ نَافِذَةٌ.'],
+      pilihan: ['ذٰلِكَ نَافِذَةٌ.', 'تِلْكَ جَرِيْدَةٌ.', 'تِلْكَ مَزْهَرِيَّةٌ.', 'تِلْكَ نَافِذَةٌ.'],
       jawaban: 3,
       pembahasan: 'Kata نَافِذَةٌ muannats, jadi dipakai تِلْكَ dan jawabannya تِلْكَ نَافِذَةٌ.',
     },
@@ -374,9 +374,9 @@ export const MODUL_INI: Modul = {
     {
       gambar: '🎯',
       pertanyaan: 'Ibu menunjuk vas bunga di kejauhan. Anak perempuan bertanya: مَا تِلْكَ؟ Jawaban yang tepat adalah ...',
-      pilihan: ['ذٰلِكَ مِزْهَرِيَّةٌ.', 'تِلْكَ مِزْهَرِيَّةٌ.', 'تِلْكَ جَرِيْدَةٌ.', 'تِلْكَ أَرِيْكَةٌ.'],
+      pilihan: ['ذٰلِكَ مَزْهَرِيَّةٌ.', 'تِلْكَ مَزْهَرِيَّةٌ.', 'تِلْكَ جَرِيْدَةٌ.', 'تِلْكَ أَرِيْكَةٌ.'],
       jawaban: 1,
-      pembahasan: 'Kata مِزْهَرِيَّةٌ muannats, jadi dipakai تِلْكَ dan jawabannya تِلْكَ مِزْهَرِيَّةٌ.',
+      pembahasan: 'Kata مَزْهَرِيَّةٌ muannats, jadi dipakai تِلْكَ dan jawabannya تِلْكَ مَزْهَرِيَّةٌ.',
     },
     {
       gambar: '🧩',
@@ -409,7 +409,7 @@ export const MODUL_INI: Modul = {
     {
       gambar: '👂',
       pertanyaan: 'Kita melihat waktu pada ...',
-      pilihan: ['مِزْهَرِيَّةٌ', 'أَرِيْكَةٌ', 'سَاعَةُ الْحَائِطِ', 'سِتَارَةٌ'],
+      pilihan: ['مَزْهَرِيَّةٌ', 'أَرِيْكَةٌ', 'سَاعَةُ الْحَائِطِ', 'سِتَارَةٌ'],
       jawaban: 2,
       pembahasan: 'Jawaban yang tepat adalah سَاعَةُ الْحَائِطِ, artinya jam dinding.',
     },
@@ -444,9 +444,9 @@ export const MODUL_INI: Modul = {
     {
       gambar: '💬',
       pertanyaan: 'Bunga cantik ditaruh di dalam ...',
-      pilihan: ['مِصْبَاحٌ', 'جَرِيْدَةٌ', 'سُلَّمٌ', 'مِزْهَرِيَّةٌ'],
+      pilihan: ['مِصْبَاحٌ', 'جَرِيْدَةٌ', 'سُلَّمٌ', 'مَزْهَرِيَّةٌ'],
       jawaban: 3,
-      pembahasan: 'Jawaban yang tepat adalah مِزْهَرِيَّةٌ, artinya vas bunga.',
+      pembahasan: 'Jawaban yang tepat adalah مَزْهَرِيَّةٌ, artinya vas bunga.',
     },
     {
       gambar: '🗣️',
@@ -458,7 +458,7 @@ export const MODUL_INI: Modul = {
     {
       gambar: '🧠',
       pertanyaan: 'Kita naik ke lantai atas lewat ...',
-      pilihan: ['مِزْهَرِيَّةٌ', 'سُلَّمٌ', 'تِلْفَازٌ', 'أَرِيْكَةٌ'],
+      pilihan: ['مَزْهَرِيَّةٌ', 'سُلَّمٌ', 'تِلْفَازٌ', 'أَرِيْكَةٌ'],
       jawaban: 1,
       pembahasan: 'Jawaban yang tepat adalah سُلَّمٌ, artinya tangga.',
     },
@@ -500,7 +500,7 @@ export const MODUL_INI: Modul = {
     {
       gambar: '📚',
       pertanyaan: 'Satu kata tidak cocok dengan tiga kata lainnya karena jenisnya berbeda. Kata apakah itu?',
-      pilihan: ['جَرِيْدَةٌ', 'مِزْهَرِيَّةٌ', 'نَافِذَةٌ', 'رَفٌّ'],
+      pilihan: ['جَرِيْدَةٌ', 'مَزْهَرِيَّةٌ', 'نَافِذَةٌ', 'رَفٌّ'],
       jawaban: 3,
       pembahasan: 'Tiga kata lain muannats. رَفٌّ mudzakkar.',
     },
@@ -583,7 +583,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '🧩',
-      pertanyaan: 'Pilih gambar untuk kata مِزْهَرِيَّةٌ!',
+      pertanyaan: 'Pilih gambar untuk kata مَزْهَرِيَّةٌ!',
       pilihan: ['Dinding', 'Televisi', 'Tangga', 'Vas bunga'],
       ikonPilihan: ['🧱', '📺', '🪜', '💐'],
       jawaban: 3,
@@ -633,7 +633,7 @@ export const MODUL_INI: Modul = {
       pilihan: ['Lampu', 'Vas bunga', 'AC', 'Radio'],
       ikonPilihan: ['💡', '💐', '❄️', '📻'],
       jawaban: 1,
-      pembahasan: 'مِزْهَرِيَّةٌ muannats, jadi ditunjuk dengan تِلْكَ.',
+      pembahasan: 'مَزْهَرِيَّةٌ muannats, jadi ditunjuk dengan تِلْكَ.',
     },
     {
       gambar: '🔎',
@@ -852,14 +852,14 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'benarSalah',
       gambar: '📖',
-      pertanyaan: 'Kita melihat waktu pada مِزْهَرِيَّةٌ.',
+      pertanyaan: 'Kita melihat waktu pada مَزْهَرِيَّةٌ.',
       jawaban: false,
-      pembahasan: 'Waktu dilihat pada سَاعَةُ الْحَائِطِ (jam dinding). مِزْهَرِيَّةٌ adalah vas bunga.',
+      pembahasan: 'Waktu dilihat pada سَاعَةُ الْحَائِطِ (jam dinding). مَزْهَرِيَّةٌ adalah vas bunga.',
     },
     {
       jenis: 'benarSalah',
       gambar: '📝',
-      pertanyaan: 'Kalimat تِلْكَ مِزْهَرِيَّةٌ berarti "Itu vas bunga".',
+      pertanyaan: 'Kalimat تِلْكَ مَزْهَرِيَّةٌ berarti "Itu vas bunga".',
       jawaban: true,
     },
     {
@@ -1011,10 +1011,10 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'isian',
       gambar: '🧩',
-      pertanyaan: 'Kata مِزْهَرِيَّةٌ termasuk benda yang ....',
+      pertanyaan: 'Kata مَزْهَرِيَّةٌ termasuk benda yang ....',
       jawaban: ['muannats', 'muanats', 'muannat', 'muannast'],
       petunjuk: 'Ketik mudzakkar atau muannats',
-      pembahasan: 'مِزْهَرِيَّةٌ muannats.',
+      pembahasan: 'مَزْهَرِيَّةٌ muannats.',
     },
     {
       jenis: 'isian',
@@ -1084,95 +1084,95 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'urutkan',
       gambar: '👦👨',
-      pertanyaan: 'Urutkan percakapan anak laki-laki dan ayah di ruang keluarga!',
+      pertanyaan: 'Urutkan percakapan anak laki-laki dan ayah di ruang keluarga! Ingat, وَمَا dipakai untuk bertanya lagi setelah pertanyaan pertama.',
       langkah: [
-        'ابْنٌ: أَذٰلِكَ مِصْبَاحٌ يَا أَبِيْ؟',
+        'اِبْنٌ: أَذٰلِكَ مِصْبَاحٌ يَا أَبِيْ؟',
         'أَبٌ: نَعَمْ، ذٰلِكَ مِصْبَاحٌ.',
-        'ابْنٌ: وَمَا ذٰلِكَ؟',
+        'اِبْنٌ: وَمَا ذٰلِكَ؟',
         'أَبٌ: ذٰلِكَ تِلْفَازٌ يَا بُنَيَّ.',
       ],
     },
     {
       jenis: 'urutkan',
       gambar: '👦👨',
-      pertanyaan: 'Urutkan percakapan anak laki-laki dan ayah di ruang keluarga!',
+      pertanyaan: 'Urutkan percakapan anak laki-laki dan ayah di ruang keluarga! Ingat, وَمَا dipakai untuk bertanya lagi setelah pertanyaan pertama.',
       langkah: [
-        'ابْنٌ: أَذٰلِكَ هَاتِفٌ يَا أَبِيْ؟',
+        'اِبْنٌ: أَذٰلِكَ هَاتِفٌ يَا أَبِيْ؟',
         'أَبٌ: لَا، ذٰلِكَ مِذْيَاعٌ.',
-        'ابْنٌ: وَمَا ذٰلِكَ؟',
+        'اِبْنٌ: وَمَا ذٰلِكَ؟',
         'أَبٌ: ذٰلِكَ رَفٌّ يَا بُنَيَّ.',
       ],
     },
     {
       jenis: 'urutkan',
       gambar: '👦👨',
-      pertanyaan: 'Urutkan percakapan anak laki-laki dan ayah di ruang keluarga!',
+      pertanyaan: 'Urutkan percakapan anak laki-laki dan ayah di ruang keluarga! Ingat, وَمَا dipakai untuk bertanya lagi setelah pertanyaan pertama.',
       langkah: [
-        'ابْنٌ: أَذٰلِكَ سُلَّمٌ يَا أَبِيْ؟',
+        'اِبْنٌ: أَذٰلِكَ سُلَّمٌ يَا أَبِيْ؟',
         'أَبٌ: نَعَمْ، ذٰلِكَ سُلَّمٌ.',
-        'ابْنٌ: وَمَا ذٰلِكَ؟',
+        'اِبْنٌ: وَمَا ذٰلِكَ؟',
         'أَبٌ: ذٰلِكَ حَائِطٌ يَا بُنَيَّ.',
       ],
     },
     {
       jenis: 'urutkan',
       gambar: '👦👨',
-      pertanyaan: 'Urutkan percakapan anak laki-laki dan ayah di ruang keluarga!',
+      pertanyaan: 'Urutkan percakapan anak laki-laki dan ayah di ruang keluarga! Ingat, وَمَا dipakai untuk bertanya lagi setelah pertanyaan pertama.',
       langkah: [
-        'ابْنٌ: أَذٰلِكَ مُكَيِّفٌ يَا أَبِيْ؟',
+        'اِبْنٌ: أَذٰلِكَ مُكَيِّفٌ يَا أَبِيْ؟',
         'أَبٌ: لَا، ذٰلِكَ مِصْبَاحٌ.',
-        'ابْنٌ: وَمَا ذٰلِكَ؟',
+        'اِبْنٌ: وَمَا ذٰلِكَ؟',
         'أَبٌ: ذٰلِكَ رِيْمُوْتٌ يَا بُنَيَّ.',
       ],
     },
     {
       jenis: 'urutkan',
       gambar: '👦👨',
-      pertanyaan: 'Urutkan percakapan anak laki-laki dan ayah di ruang keluarga!',
+      pertanyaan: 'Urutkan percakapan anak laki-laki dan ayah di ruang keluarga! Ingat, وَمَا dipakai untuk bertanya lagi setelah pertanyaan pertama.',
       langkah: [
-        'ابْنٌ: أَذٰلِكَ بِسَاطٌ يَا أَبِيْ؟',
+        'اِبْنٌ: أَذٰلِكَ بِسَاطٌ يَا أَبِيْ؟',
         'أَبٌ: نَعَمْ، ذٰلِكَ بِسَاطٌ.',
-        'ابْنٌ: وَمَا ذٰلِكَ؟',
+        'اِبْنٌ: وَمَا ذٰلِكَ؟',
         'أَبٌ: ذٰلِكَ مَكْتَبٌ يَا بُنَيَّ.',
       ],
     },
     {
       jenis: 'urutkan',
       gambar: '👦👨',
-      pertanyaan: 'Urutkan percakapan anak laki-laki dan ayah di ruang keluarga!',
+      pertanyaan: 'Urutkan percakapan anak laki-laki dan ayah di ruang keluarga! Ingat, وَمَا dipakai untuk bertanya lagi setelah pertanyaan pertama.',
       langkah: [
-        'ابْنٌ: أَذٰلِكَ تِلْفَازٌ يَا أَبِيْ؟',
+        'اِبْنٌ: أَذٰلِكَ تِلْفَازٌ يَا أَبِيْ؟',
         'أَبٌ: لَا، ذٰلِكَ رِيْمُوْتٌ.',
-        'ابْنٌ: وَمَا ذٰلِكَ؟',
+        'اِبْنٌ: وَمَا ذٰلِكَ؟',
         'أَبٌ: ذٰلِكَ رَفٌّ يَا بُنَيَّ.',
       ],
     },
     {
       jenis: 'urutkan',
       gambar: '👦👨',
-      pertanyaan: 'Urutkan percakapan anak laki-laki dan ayah di ruang keluarga!',
+      pertanyaan: 'Urutkan percakapan anak laki-laki dan ayah di ruang keluarga! Ingat, وَمَا dipakai untuk bertanya lagi setelah pertanyaan pertama.',
       langkah: [
-        'ابْنٌ: أَذٰلِكَ مِذْيَاعٌ يَا أَبِيْ؟',
+        'اِبْنٌ: أَذٰلِكَ مِذْيَاعٌ يَا أَبِيْ؟',
         'أَبٌ: نَعَمْ، ذٰلِكَ مِذْيَاعٌ.',
-        'ابْنٌ: وَمَا ذٰلِكَ؟',
+        'اِبْنٌ: وَمَا ذٰلِكَ؟',
         'أَبٌ: ذٰلِكَ هَاتِفٌ يَا بُنَيَّ.',
       ],
     },
     {
       jenis: 'urutkan',
       gambar: '👧👩',
-      pertanyaan: 'Urutkan percakapan anak perempuan dan ibu di ruang keluarga!',
+      pertanyaan: 'Urutkan percakapan anak perempuan dan ibu di ruang keluarga! Ingat, وَمَا dipakai untuk bertanya lagi setelah pertanyaan pertama.',
       langkah: [
         'بِنْتٌ: أَتِلْكَ أَرِيْكَةٌ يَا أُمِّيْ؟',
         'أُمٌّ: نَعَمْ، تِلْكَ أَرِيْكَةٌ.',
         'بِنْتٌ: وَمَا تِلْكَ؟',
-        'أُمٌّ: تِلْكَ مِزْهَرِيَّةٌ يَا بِنْتِيْ.',
+        'أُمٌّ: تِلْكَ مَزْهَرِيَّةٌ يَا بِنْتِيْ.',
       ],
     },
     {
       jenis: 'urutkan',
       gambar: '👧👩',
-      pertanyaan: 'Urutkan percakapan anak perempuan dan ibu di ruang keluarga!',
+      pertanyaan: 'Urutkan percakapan anak perempuan dan ibu di ruang keluarga! Ingat, وَمَا dipakai untuk bertanya lagi setelah pertanyaan pertama.',
       langkah: [
         'بِنْتٌ: أَتِلْكَ مِرْوَحَةٌ يَا أُمِّيْ؟',
         'أُمٌّ: لَا، تِلْكَ سِتَارَةٌ.',
@@ -1183,7 +1183,7 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'urutkan',
       gambar: '👧👩',
-      pertanyaan: 'Urutkan percakapan anak perempuan dan ibu di ruang keluarga!',
+      pertanyaan: 'Urutkan percakapan anak perempuan dan ibu di ruang keluarga! Ingat, وَمَا dipakai untuk bertanya lagi setelah pertanyaan pertama.',
       langkah: [
         'بِنْتٌ: أَتِلْكَ صُوْرَةٌ يَا أُمِّيْ؟',
         'أُمٌّ: نَعَمْ، تِلْكَ صُوْرَةٌ.',
@@ -1194,7 +1194,7 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'urutkan',
       gambar: '👧👩',
-      pertanyaan: 'Urutkan percakapan anak perempuan dan ibu di ruang keluarga!',
+      pertanyaan: 'Urutkan percakapan anak perempuan dan ibu di ruang keluarga! Ingat, وَمَا dipakai untuk bertanya lagi setelah pertanyaan pertama.',
       langkah: [
         'بِنْتٌ: أَتِلْكَ سَاعَةُ الْحَائِطِ يَا أُمِّيْ؟',
         'أُمٌّ: لَا، تِلْكَ صُوْرَةٌ.',
@@ -1205,7 +1205,7 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'urutkan',
       gambar: '👧👩',
-      pertanyaan: 'Urutkan percakapan anak perempuan dan ibu di ruang keluarga!',
+      pertanyaan: 'Urutkan percakapan anak perempuan dan ibu di ruang keluarga! Ingat, وَمَا dipakai untuk bertanya lagi setelah pertanyaan pertama.',
       langkah: [
         'بِنْتٌ: أَتِلْكَ نَافِذَةٌ يَا أُمِّيْ؟',
         'أُمٌّ: نَعَمْ، تِلْكَ نَافِذَةٌ.',
@@ -1216,10 +1216,10 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'urutkan',
       gambar: '👧👩',
-      pertanyaan: 'Urutkan percakapan anak perempuan dan ibu di ruang keluarga!',
+      pertanyaan: 'Urutkan percakapan anak perempuan dan ibu di ruang keluarga! Ingat, وَمَا dipakai untuk bertanya lagi setelah pertanyaan pertama.',
       langkah: [
         'بِنْتٌ: أَتِلْكَ جَرِيْدَةٌ يَا أُمِّيْ؟',
-        'أُمٌّ: لَا، تِلْكَ مِزْهَرِيَّةٌ.',
+        'أُمٌّ: لَا، تِلْكَ مَزْهَرِيَّةٌ.',
         'بِنْتٌ: وَمَا تِلْكَ؟',
         'أُمٌّ: تِلْكَ مِرْوَحَةٌ يَا بِنْتِيْ.',
       ],
@@ -1227,7 +1227,7 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'urutkan',
       gambar: '👧👩',
-      pertanyaan: 'Urutkan percakapan anak perempuan dan ibu di ruang keluarga!',
+      pertanyaan: 'Urutkan percakapan anak perempuan dan ibu di ruang keluarga! Ingat, وَمَا dipakai untuk bertanya lagi setelah pertanyaan pertama.',
       langkah: [
         'بِنْتٌ: أَتِلْكَ مِرْوَحَةٌ يَا أُمِّيْ؟',
         'أُمٌّ: نَعَمْ، تِلْكَ مِرْوَحَةٌ.',
@@ -1257,7 +1257,7 @@ export const MODUL_INI: Modul = {
       jenis: 'pasangkan',
       gambar: '🔎',
       pertanyaan: 'Pasangkan kata Arab dengan artinya!',
-      pasangan: [['مُكَيِّفٌ', 'AC'], ['بِسَاطٌ', 'karpet'], ['سُلَّمٌ', 'tangga'], ['مِزْهَرِيَّةٌ', 'vas bunga']],
+      pasangan: [['مُكَيِّفٌ', 'AC'], ['بِسَاطٌ', 'karpet'], ['سُلَّمٌ', 'tangga'], ['مَزْهَرِيَّةٌ', 'vas bunga']],
     },
     {
       jenis: 'pasangkan',
@@ -1269,7 +1269,7 @@ export const MODUL_INI: Modul = {
       jenis: 'pasangkan',
       gambar: '🧩',
       pertanyaan: 'Hubungkan kata Arab dengan artinya!',
-      pasangan: [['مِصْبَاحٌ', 'lampu'], ['سُلَّمٌ', 'tangga'], ['سِتَارَةٌ', 'gorden'], ['مِزْهَرِيَّةٌ', 'vas bunga']],
+      pasangan: [['مِصْبَاحٌ', 'lampu'], ['سُلَّمٌ', 'tangga'], ['سِتَارَةٌ', 'gorden'], ['مَزْهَرِيَّةٌ', 'vas bunga']],
     },
     {
       jenis: 'pasangkan',
@@ -1281,7 +1281,7 @@ export const MODUL_INI: Modul = {
       jenis: 'pasangkan',
       gambar: '📚',
       pertanyaan: 'Pasangkan setiap kata dengan artinya dalam bahasa Indonesia!',
-      pasangan: [['رِيْمُوْتٌ', 'remot'], ['سُلَّمٌ', 'tangga'], ['صُوْرَةٌ', 'lukisan'], ['مِزْهَرِيَّةٌ', 'vas bunga']],
+      pasangan: [['رِيْمُوْتٌ', 'remot'], ['سُلَّمٌ', 'tangga'], ['صُوْرَةٌ', 'lukisan'], ['مَزْهَرِيَّةٌ', 'vas bunga']],
     },
     {
       jenis: 'pasangkan',
@@ -1299,7 +1299,7 @@ export const MODUL_INI: Modul = {
       jenis: 'pasangkan',
       gambar: '❓',
       pertanyaan: 'Pasangkan setiap kata dengan artinya dalam bahasa Indonesia!',
-      pasangan: [['حَائِطٌ', 'dinding'], ['رَفٌّ', 'rak'], ['مِزْهَرِيَّةٌ', 'vas bunga'], ['جَرِيْدَةٌ', 'koran']],
+      pasangan: [['حَائِطٌ', 'dinding'], ['رَفٌّ', 'rak'], ['مَزْهَرِيَّةٌ', 'vas bunga'], ['جَرِيْدَةٌ', 'koran']],
     },
     {
       jenis: 'pasangkan',
@@ -1335,7 +1335,7 @@ export const MODUL_INI: Modul = {
       jenis: 'pasangkan',
       gambar: '🧠',
       pertanyaan: 'Pasangkan setiap kata dengan artinya dalam bahasa Indonesia!',
-      pasangan: [['مِذْيَاعٌ', 'radio'], ['رِيْمُوْتٌ', 'remot'], ['رَفٌّ', 'rak'], ['مَكْتَبٌ', 'meja'], ['مِزْهَرِيَّةٌ', 'vas bunga']],
+      pasangan: [['مِذْيَاعٌ', 'radio'], ['رِيْمُوْتٌ', 'remot'], ['رَفٌّ', 'rak'], ['مَكْتَبٌ', 'meja'], ['مَزْهَرِيَّةٌ', 'vas bunga']],
     },
     {
       jenis: 'pasangkan',
@@ -1371,7 +1371,7 @@ export const MODUL_INI: Modul = {
       jenis: 'pasangkan',
       gambar: '📚',
       pertanyaan: 'Pasangkan arti dalam bahasa Indonesia dengan kata Arabnya!',
-      pasangan: [['AC', 'مُكَيِّفٌ'], ['lampu', 'مِصْبَاحٌ'], ['gorden', 'سِتَارَةٌ'], ['vas bunga', 'مِزْهَرِيَّةٌ']],
+      pasangan: [['AC', 'مُكَيِّفٌ'], ['lampu', 'مِصْبَاحٌ'], ['gorden', 'سِتَارَةٌ'], ['vas bunga', 'مَزْهَرِيَّةٌ']],
     },
     {
       jenis: 'pasangkan',
@@ -1389,7 +1389,7 @@ export const MODUL_INI: Modul = {
       jenis: 'pasangkan',
       gambar: '❓',
       pertanyaan: 'Pasangkan kalimat Arab dengan artinya!',
-      pasangan: [['تِلْكَ مِزْهَرِيَّةٌ', 'Itu vas bunga'], ['ذٰلِكَ مِذْيَاعٌ', 'Itu radio'], ['تِلْكَ صُوْرَةٌ', 'Itu lukisan']],
+      pasangan: [['تِلْكَ مَزْهَرِيَّةٌ', 'Itu vas bunga'], ['ذٰلِكَ مِذْيَاعٌ', 'Itu radio'], ['تِلْكَ صُوْرَةٌ', 'Itu lukisan']],
     },
     {
       jenis: 'pasangkan',

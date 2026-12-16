@@ -8,12 +8,12 @@ export const MODUL_INI: Modul = {
   ringkasan: 'Nama pekerjaan untuk laki-laki (هُوَ) dan perempuan (هِيَ), pertanyaan مَا مِهْنَتُهُ؟ dan مَا مِهْنَتُهَا؟, serta percakapan tentang cita-cita.',
   materi: [
     'Bab ini membahas pekerjaan (اَلْمِهَنُ). Untuk menyebut pekerjaan seorang laki-laki, kita memakai kata هُوَ (dia laki-laki). Contohnya هُوَ طَبِيْبٌ (Dia dokter), هُوَ طَيَّارٌ (Dia pilot), dan هُوَ فَلَّاحٌ (Dia petani).',
-    'Pekerjaan laki-laki yang kita pelajari: مُدَرِّسٌ atau أُسْتَاذٌ (guru), رَئِيْسُ الْجُمْهُوْرِيَّةِ (presiden), طَيَّارٌ (pilot), طَبِيْبٌ (dokter), مُهَنْدِسٌ (insinyur), فَلَّاحٌ (petani), شُرْطِيٌّ (polisi), حَاكِمٌ (hakim), إِطْفَائِيٌّ (pemadam kebakaran), طَبَّاخٌ (koki), سَائِقٌ (supir), تَاجِرٌ (pedagang), مُؤَلِّفٌ (penulis), مُمَرِّضٌ (perawat), جُنْدِيٌّ (tentara), dan حَلَّاقٌ (tukang cukur).',
+    'Pekerjaan laki-laki yang kita pelajari: مُدَرِّسٌ atau أُسْتَاذٌ (guru), رَئِيْسُ الْجُمْهُوْرِيَّةِ (presiden), طَيَّارٌ (pilot), طَبِيْبٌ (dokter), مُهَنْدِسٌ (insinyur), فَلَّاحٌ (petani), شُرْطِيٌّ (polisi), حَاكِمٌ (hakim), إِطْفَائِيٌّ (pemadam kebakaran), طَبَّاخٌ (koki), سَائِقٌ (sopir), تَاجِرٌ (pedagang), مُؤَلِّفٌ (penulis), مُمَرِّضٌ (perawat), جُنْدِيٌّ (tentara), dan حَلَّاقٌ (tukang cukur).',
     'Untuk perempuan kita memakai kata هِيَ (dia perempuan). Nama pekerjaannya biasanya berakhiran ـَةٌ, misalnya هِيَ طَبِيْبَةٌ (Dia dokter perempuan). Pekerjaan perempuan: مُدَرِّسَةٌ atau أُسْتَاذَةٌ (guru), طَبَّاخَةٌ (koki), خَيَّاطَةٌ (penjahit), تَاجِرَةٌ (pedagang), خَبَّازَةٌ (pembuat roti), مُخَطِّطَةٌ (desainer), طَبِيْبَةٌ (dokter), مُشْرِفَةٌ (pembimbing), مُوَظَّفَةٌ (pegawai), dan مُمَرِّضَةٌ (perawat).',
     'Kata benda laki-laki disebut mudzakkar, dan kata benda perempuan disebut muannats. Perhatikan pasangannya: مُدَرِّسٌ menjadi مُدَرِّسَةٌ, طَبِيْبٌ menjadi طَبِيْبَةٌ, تَاجِرٌ menjadi تَاجِرَةٌ, dan مُمَرِّضٌ menjadi مُمَرِّضَةٌ. Jadi, هُوَ dipasangkan dengan kata mudzakkar, sedangkan هِيَ dipasangkan dengan kata muannats.',
     'Untuk bertanya tentang pekerjaan, kita memakai kata مِهْنَةٌ (pekerjaan). Tambahkan ـُهُ untuk laki-laki dan ـُهَا untuk perempuan. Pertanyaannya مَا مِهْنَتُهُ؟ (Apa pekerjaannya, laki-laki?) dan مَا مِهْنَتُهَا؟ (Apa pekerjaannya, perempuan?). Jawabannya, misalnya مِهْنَتُهُ شُرْطِيٌّ (Pekerjaannya polisi) dan مِهْنَتُهَا طَبِيْبَةٌ (Pekerjaannya dokter).',
     'Ayo bercakap-cakap tentang cita-cita! Tanyakan مَا هِمَّتُكَ فِي الْمُسْتَقْبَلِ؟ kepada teman laki-laki atau مَا هِمَّتُكِ فِي الْمُسْتَقْبَلِ؟ kepada teman perempuan. Artinya "Apa cita-citamu di masa depan?". Jawablah dengan أُرِيْدُ أَنْ أَكُوْنَ جُنْدِيًّا (Saya ingin menjadi tentara) atau أُرِيْدُ أَنْ أَكُوْنَ مُمَرِّضَةً (Saya ingin menjadi perawat). Kata sesudah أَكُوْنَ berakhiran tanwin fathah.',
-    'Percakapan sopan diawali dengan salam: صَبَاحُ الْخَيْرِ (selamat pagi) dijawab صَبَاحُ النُّوْرِ. Kita boleh bertanya tentang keluarga, misalnya أَهُوَ أَبُوْكَ؟ (Apakah dia ayahmu?) dijawab نَعَمْ، هُوَ أَبِيْ (Ya, dia ayahku). Saat teman bercerita tentang cita-citanya, ucapkan مَا شَاءَ اللّٰهُ، بَارَكَ اللّٰهُ فِيْكَ, lalu dijawab وَفِيْكَ بَارَكَ اللّٰهُ. Semua pekerjaan yang halal itu mulia!',
+    'Percakapan sopan diawali dengan salam: صَبَاحُ الْخَيْرِ (selamat pagi) dijawab صَبَاحُ النُّوْرِ. Kita boleh bertanya tentang keluarga, misalnya أَهُوَ أَبُوْكَ؟ (Apakah dia ayahmu?) dijawab نَعَمْ، هُوَ أَبِيْ (Ya, dia ayahku). Saat teman bercerita tentang cita-citanya, ucapkan مَا شَاءَ اللّٰهُ، بَارَكَ اللّٰهُ فِيْكَ, lalu dijawab وَفِيْكَ بَارَكَ اللّٰهُ. Kepada teman perempuan, ucapkan بَارَكَ اللّٰهُ فِيْكِ dan jawabannya وَفِيْكِ بَارَكَ اللّٰهُ. Semua pekerjaan yang halal itu mulia!',
   ],
   kuis: [
     {
@@ -381,13 +381,13 @@ export const MODUL_INI: Modul = {
     {
       gambar: '📝',
       pertanyaan: 'Kata هُوَ dipakai untuk menyebut ...',
-      pilihan: ['seorang laki-laki', 'seorang perempuan', 'sebuah pekerjaan', 'sebuah buku'],
+      pilihan: ['seorang laki-laki', 'seorang perempuan', 'seorang ibu', 'seorang nenek'],
       jawaban: 0,
     },
     {
       gambar: '✏️',
       pertanyaan: 'Kata هِيَ dipakai untuk menyebut ...',
-      pilihan: ['sebuah pekerjaan', 'sebuah sekolah', 'seorang perempuan', 'seorang laki-laki'],
+      pilihan: ['seorang bapak', 'seorang laki-laki', 'seorang perempuan', 'seorang paman'],
       jawaban: 2,
     },
     {
@@ -526,14 +526,14 @@ export const MODUL_INI: Modul = {
     {
       gambar: '🖼️',
       pertanyaan: 'Pilih gambar untuk kata طَبَّاخٌ!',
-      pilihan: ['Koki', 'Pedagang', 'Supir', 'Polisi'],
+      pilihan: ['Koki', 'Pedagang', 'Sopir', 'Polisi'],
       ikonPilihan: ['🧑‍🍳', '🏪', '🚗', '👮'],
       jawaban: 0,
     },
     {
       gambar: '🖼️',
       pertanyaan: 'Pilih gambar untuk kata سَائِقٌ!',
-      pilihan: ['Tukang cukur', 'Polisi', 'Pedagang', 'Supir'],
+      pilihan: ['Tukang cukur', 'Polisi', 'Pedagang', 'Sopir'],
       ikonPilihan: ['💈', '👮', '🏪', '🚗'],
       jawaban: 3,
     },
@@ -575,14 +575,14 @@ export const MODUL_INI: Modul = {
     {
       gambar: '🖼️',
       pertanyaan: 'Pilih gambar untuk kata مُدَرِّسٌ!',
-      pilihan: ['Supir', 'Guru', 'Tentara', 'Pemadam kebakaran'],
+      pilihan: ['Sopir', 'Guru', 'Tentara', 'Pemadam kebakaran'],
       ikonPilihan: ['🚗', '👨‍🏫', '💂', '🧑‍🚒'],
       jawaban: 1,
     },
     {
       gambar: '🔤',
       pertanyaan: 'Pilih arti kata رَئِيْسُ الْجُمْهُوْرِيَّةِ!',
-      pilihan: ['Hakim', 'Perawat', 'Presiden', 'Supir'],
+      pilihan: ['Hakim', 'Perawat', 'Presiden', 'Sopir'],
       jawaban: 2,
     },
     {
@@ -710,7 +710,7 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'benarSalah',
       gambar: '🤔',
-      pertanyaan: 'Kata سَائِقٌ artinya supir.',
+      pertanyaan: 'Kata سَائِقٌ artinya sopir.',
       jawaban: true,
     },
     {
@@ -823,7 +823,7 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'benarSalah',
       gambar: '🤔',
-      pertanyaan: 'Jawaban yang tepat untuk مَا هِمَّتُكَ فِي الْمُسْتَقْبَلِ؟ adalah أُرِيْدُ أَنْ أَكُوْنَ طَبِيْبًا.',
+      pertanyaan: 'Salah satu jawaban yang tepat untuk مَا هِمَّتُكَ فِي الْمُسْتَقْبَلِ؟ adalah أُرِيْدُ أَنْ أَكُوْنَ طَبِيْبًا.',
       jawaban: true,
     },
     {
@@ -895,7 +895,7 @@ export const MODUL_INI: Modul = {
       jenis: 'isian',
       gambar: '❓',
       pertanyaan: 'Ketik arti kata جُنْدِيٌّ dalam bahasa Indonesia: ....',
-      jawaban: ['tentara'],
+      jawaban: ['tentara', 'prajurit'],
       petunjuk: 'Ketik artinya',
     },
     {
@@ -1147,7 +1147,7 @@ export const MODUL_INI: Modul = {
       jenis: 'pasangkan',
       gambar: '👔',
       pertanyaan: 'Pasangkan kata dengan artinya!',
-      pasangan: [['سَائِقٌ', 'supir'], ['مُدَرِّسٌ', 'guru'], ['طَبَّاخٌ', 'koki'], ['شُرْطِيٌّ', 'polisi']],
+      pasangan: [['سَائِقٌ', 'sopir'], ['مُدَرِّسٌ', 'guru'], ['طَبَّاخٌ', 'koki'], ['شُرْطِيٌّ', 'polisi']],
     },
     {
       jenis: 'pasangkan',
@@ -1165,7 +1165,7 @@ export const MODUL_INI: Modul = {
       jenis: 'pasangkan',
       gambar: '🔗',
       pertanyaan: 'Pasangkan artinya dengan kata Arab yang tepat!',
-      pasangan: [['polisi', 'شُرْطِيٌّ'], ['koki', 'طَبَّاخٌ'], ['guru', 'مُدَرِّسٌ'], ['supir', 'سَائِقٌ']],
+      pasangan: [['polisi', 'شُرْطِيٌّ'], ['koki', 'طَبَّاخٌ'], ['guru', 'مُدَرِّسٌ'], ['sopir', 'سَائِقٌ']],
     },
     {
       jenis: 'pasangkan',
@@ -1189,7 +1189,7 @@ export const MODUL_INI: Modul = {
       jenis: 'pasangkan',
       gambar: '🎒',
       pertanyaan: 'Pasangkan kata Arab dengan gambarnya!',
-      pasangan: [['فَلَّاحٌ', '🧑‍🌾 petani'], ['إِطْفَائِيٌّ', '🧑‍🚒 pemadam kebakaran'], ['سَائِقٌ', '🚗 supir'], ['حَلَّاقٌ', '💈 tukang cukur']],
+      pasangan: [['فَلَّاحٌ', '🧑‍🌾 petani'], ['إِطْفَائِيٌّ', '🧑‍🚒 pemadam kebakaran'], ['سَائِقٌ', '🚗 sopir'], ['حَلَّاقٌ', '💈 tukang cukur']],
     },
     {
       jenis: 'pasangkan',

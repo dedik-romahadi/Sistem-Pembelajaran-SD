@@ -11,10 +11,10 @@ export const MODUL_INI: Modul = {
     'Benda-benda di kelas ada yang mudzakkar (laki-laki): جَرَسٌ (bel), كَشْفُ الْحُضُورِ (daftar hadir), جَالُوْنٌ (galon), مُبَرِّدُ الْمَاءِ (dispenser), كُرْسِيٌّ (kursi), طَامِسٌ (tipe-x), كِتَابٌ (buku), قَلَمُ الرَّصَاصِ (pensil), قَلَمٌ (pulpen), دَفْتَرٌ (buku tulis), dan مَكْتَبٌ (meja).',
     'Ada juga benda muannats (perempuan): سَبُّورَةٌ (papan tulis), مِنَشَّةٌ (kemoceng), مِجْرَفَةٌ (pengki), مِكْنَسَةٌ (sapu), حَقِيْبَةٌ (tas), مِمْسَحَةٌ (penghapus), dan مِسْطَرَةٌ (penggaris). Biasanya kata muannats berakhiran bulat seperti ـَةٌ.',
     'Untuk menunjuk benda dekat, kita pakai هٰذَا untuk benda mudzakkar dan هٰذِهِ untuk benda muannats. Contoh: هٰذَا كِتَابٌ (ini buku) dan هٰذِهِ حَقِيْبَةٌ (ini tas). Jangan tertukar, ya!',
-    'Ketika masuk kelas, kita memberi salam: اَلسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ. Guru menjawab: وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ. Kalau terlambat, kita berkata عَفْوًا يَا أُسْتَاذُ، أَنَا مُتَأَخِّرٌ. Anak perempuan berkata عَفْوًا يَا أُسْتَاذَةُ، أَنَا مُتَأَخِّرَةٌ. Setelah dipersilakan duduk dengan طَيِّبْ، اِجْلِسْ (untuk perempuan: اِجْلِسِيْ), kita berkata شُكْرًا dan guru menjawab عَفْوًا.',
+    'Ketika masuk kelas, kita memberi salam: اَلسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ. Guru menjawab: وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ. Kalau terlambat, anak laki-laki berkata عَفْوًا يَا أُسْتَاذُ، أَنَا مُتَأَخِّرٌ (Maaf, Ustaz. Saya terlambat). Anak perempuan berkata kepada ustazah: عَفْوًا يَا أُسْتَاذَةُ، أَنَا مُتَأَخِّرَةٌ. Guru mempersilakan duduk dengan طَيِّبٌ (baiklah), اِجْلِسْ (duduklah; untuk perempuan: اِجْلِسِيْ). Kita berkata شُكْرًا (terima kasih) dan guru menjawab عَفْوًا (sama-sama). Jadi عَفْوًا bisa berarti "maaf" atau "sama-sama", tergantung percakapannya.',
     'Guru bisa bertanya مِنْ أَيْنَ أَنْتَ؟ kepada laki-laki atau مِنْ أَيْنَ أَنْتِ؟ kepada perempuan. Artinya "Dari mana kamu?". Kata مِنْ berarti "dari" dan أَيْنَ berarti "di mana". Jawabnya: أَنَا مِنَ الْحَمَّامِ (Saya dari kamar mandi) atau أَنَا مِنْ مَكْتَبِ الْمُدَرِّسَةِ (Saya dari kantor guru).',
     'Untuk bertanya tentang pemilik, kita pakai kata مَنْ (siapa). كِتَابُ مَنْ هٰذَا؟ artinya "Buku siapa ini?". Jawabannya: هٰذَا كِتَابُ مُحَمَّدٍ (Ini buku Muhammad). Benda disebut dulu, lalu nama pemiliknya. Untuk benda muannats: حَقِيْبَةُ مَنْ هٰذِهِ؟ هٰذِهِ حَقِيْبَةُ حَسَنٍ.',
-    'Nama pelajaran: اللُّغَةُ الْعَرَبِيَّةُ (Bahasa Arab), الْقُرْآنُ (Al-Qur\'an), الْعُلُوْمُ الشَّرْعِيَّةُ (PAI), الرِّيَاضِيَّاتُ (Matematika), اللُّغَةُ الْإِنْجِلِيْزِيَّةُ (Bahasa Inggris), dan اللُّغَةُ الْإِنْدُوْنِيْسِيَّةُ (Bahasa Indonesia). Guru bertanya مَا دَرْسُنَا الْآنَ؟ (Apa pelajaran kita sekarang?), lalu kita menjawab دَرْسُنَا الْآنَ الْقُرْآنُ.',
+    'Nama pelajaran: اللُّغَةُ الْعَرَبِيَّةُ (Bahasa Arab), الْقُرْآنُ (Al-Qur\'an), الْعُلُوْمُ الشَّرْعِيَّةُ (PAI), الرِّيَاضِيَّاتُ (Matematika), اللُّغَةُ الْإِنْجِلِيْزِيَّةُ (Bahasa Inggris), dan اللُّغَةُ الْإِنْدُوْنِيْسِيَّةُ (Bahasa Indonesia). Guru bertanya مَا دَرْسُنَا الْآنَ؟ (Apa pelajaran kita sekarang?). Kata دَرْسُنَا berarti "pelajaran kita" dan الْآنَ berarti "sekarang", sehingga kita menjawab دَرْسُنَا الْآنَ الْقُرْآنُ.',
   ],
   kuis: [
     {
@@ -258,7 +258,7 @@ export const MODUL_INI: Modul = {
     {
       gambar: '📝',
       pertanyaan: 'Ustaz bertanya: مِنْ أَيْنَ أَنْتَ؟ Jawaban yang tepat adalah ...',
-      pilihan: ['هٰذَا كِتَابُ مُحَمَّدٍ.', 'طَيِّبْ، اِجْلِسْ.', 'أَنَا مِنَ الْحَمَّامِ.', 'شُكْرًا يَا أُسْتَاذُ.'],
+      pilihan: ['هٰذَا كِتَابُ مُحَمَّدٍ.', 'طَيِّبٌ، اِجْلِسْ.', 'أَنَا مِنَ الْحَمَّامِ.', 'شُكْرًا يَا أُسْتَاذُ.'],
       jawaban: 2,
     },
     {
@@ -269,7 +269,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '✏️',
-      pertanyaan: 'Ustaz berkata: طَيِّبْ، اِجْلِسْ. Siswa menjawab ...',
+      pertanyaan: 'Ustaz berkata: طَيِّبٌ، اِجْلِسْ. Siswa menjawab ...',
       pilihan: ['شُكْرًا يَا أُسْتَاذُ.', 'مِنْ أَيْنَ أَنْتَ؟', 'هٰذَا قَلَمٌ.', 'أَنَا مِنَ الْحَمَّامِ.'],
       jawaban: 0,
     },
@@ -282,7 +282,7 @@ export const MODUL_INI: Modul = {
     {
       gambar: '🎯',
       pertanyaan: 'Budi terlambat masuk kelas dan berbicara kepada ustaz. Ia berkata ...',
-      pilihan: ['شُكْرًا يَا أُسْتَاذُ، أَنَا مُتَأَخِّرٌ.', 'طَيِّبْ، اِجْلِسْ.', 'عَفْوًا يَا أُسْتَاذُ، أَنَا مُتَأَخِّرٌ.', 'أَنَا مِنَ الْحَمَّامِ يَا أُسْتَاذُ؟'],
+      pilihan: ['شُكْرًا يَا أُسْتَاذُ، أَنَا مُتَأَخِّرٌ.', 'طَيِّبٌ، اِجْلِسْ.', 'عَفْوًا يَا أُسْتَاذُ، أَنَا مُتَأَخِّرٌ.', 'أَنَا مِنَ الْحَمَّامِ يَا أُسْتَاذُ؟'],
       jawaban: 2,
     },
     {
@@ -290,12 +290,12 @@ export const MODUL_INI: Modul = {
       pertanyaan: 'Salma (perempuan) terlambat dan berbicara kepada ustazah. Ia berkata ...',
       pilihan: ['عَفْوًا يَا أُسْتَاذُ، أَنَا مُتَأَخِّرٌ.', 'شُكْرًا يَا أُسْتَاذَةُ.', 'هٰذِهِ سَبُّورَةٌ.', 'عَفْوًا يَا أُسْتَاذَةُ، أَنَا مُتَأَخِّرَةٌ.'],
       jawaban: 3,
-      pembahasan: 'Untuk siswi dan ustazah, kata مُتَأَخِّرٌ berubah menjadi مُتَأَخِّرَةٌ dan panggilannya يَا أُسْتَاذَةُ.',
+      pembahasan: 'Siswi yang berbicara kepada ustazah memakai مُتَأَخِّرَةٌ (bukan مُتَأَخِّرٌ) dan memanggil يَا أُسْتَاذَةُ.',
     },
     {
       gambar: '⭐',
       pertanyaan: 'Ustazah menyuruh seorang siswi duduk. Kalimat yang tepat adalah ...',
-      pilihan: ['طَيِّبْ، اِجْلِسِيْ.', 'طَيِّبْ، اِجْلِسْ.', 'عَفْوًا يَا أُسْتَاذَةُ.', 'هٰذِهِ مِكْنَسَةٌ.'],
+      pilihan: ['طَيِّبٌ، اِجْلِسِيْ.', 'طَيِّبٌ، اِجْلِسْ.', 'عَفْوًا يَا أُسْتَاذَةُ.', 'هٰذِهِ مِكْنَسَةٌ.'],
       jawaban: 0,
       pembahasan: 'Untuk perempuan, perintah اِجْلِسْ berubah menjadi اِجْلِسِيْ.',
     },
@@ -325,7 +325,7 @@ export const MODUL_INI: Modul = {
     },
     {
       gambar: '📖',
-      pertanyaan: 'Kata طَيِّبْ artinya ...',
+      pertanyaan: 'Kata طَيِّبٌ artinya ...',
       pilihan: ['terima kasih', 'baiklah', 'sama-sama', 'maaf'],
       jawaban: 1,
     },
@@ -698,7 +698,7 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'benarSalah',
       gambar: '🤔',
-      pertanyaan: 'Ketika ustaz berkata طَيِّبْ، اِجْلِسْ, siswa boleh duduk.',
+      pertanyaan: 'Ketika ustaz berkata طَيِّبٌ، اِجْلِسْ, siswa boleh duduk.',
       jawaban: true,
     },
     {
@@ -962,7 +962,7 @@ export const MODUL_INI: Modul = {
     {
       jenis: 'isian',
       gambar: '📖',
-      pertanyaan: 'Kata طَيِّبْ pada طَيِّبْ، اِجْلِسْ artinya ....',
+      pertanyaan: 'Kata طَيِّبٌ pada طَيِّبٌ، اِجْلِسْ artinya ....',
       jawaban: ['baiklah', 'baik', 'oke'],
       petunjuk: 'Ketik satu kata',
     },
@@ -1025,14 +1025,14 @@ export const MODUL_INI: Modul = {
       jenis: 'urutkan',
       gambar: '📖',
       pertanyaan: 'Urutkan akhir percakapan di kelas!',
-      langkah: ['أُسْتَاذٌ: طَيِّبْ، اِجْلِسْ.', 'طَالِبٌ: شُكْرًا يَا أُسْتَاذُ.', 'أُسْتَاذٌ: عَفْوًا.'],
+      langkah: ['أُسْتَاذٌ: طَيِّبٌ، اِجْلِسْ.', 'طَالِبٌ: شُكْرًا يَا أُسْتَاذُ.', 'أُسْتَاذٌ: عَفْوًا.'],
       pembahasan: 'Ustaz menyuruh duduk, siswa berterima kasih, lalu ustaz menjawab.',
     },
     {
       jenis: 'urutkan',
       gambar: '📝',
       pertanyaan: 'Urutkan percakapan siswi dan ustazah setelah masuk kelas!',
-      langkah: ['أُسْتَاذَةٌ: مِنْ أَيْنَ أَنْتِ؟', 'طَالِبَةٌ: أَنَا مِنَ الْحَمَّامِ.', 'أُسْتَاذَةٌ: طَيِّبْ، اِجْلِسِيْ.', 'طَالِبَةٌ: شُكْرًا يَا أُسْتَاذَةُ.', 'أُسْتَاذَةٌ: عَفْوًا.'],
+      langkah: ['أُسْتَاذَةٌ: مِنْ أَيْنَ أَنْتِ؟', 'طَالِبَةٌ: أَنَا مِنَ الْحَمَّامِ.', 'أُسْتَاذَةٌ: طَيِّبٌ، اِجْلِسِيْ.', 'طَالِبَةٌ: شُكْرًا يَا أُسْتَاذَةُ.', 'أُسْتَاذَةٌ: عَفْوًا.'],
     },
     {
       jenis: 'urutkan',
@@ -1050,19 +1050,19 @@ export const MODUL_INI: Modul = {
       jenis: 'urutkan',
       gambar: '📚',
       pertanyaan: 'Urutkan percakapan tentang pelajaran!',
-      langkah: ['أُسْتَاذٌ: مَا دَرْسُنَا الْآنَ؟', 'طَالِبٌ: دَرْسُنَا الْآنَ الْقُرْآنُ.', 'أُسْتَاذٌ: طَيِّبْ.'],
+      langkah: ['أُسْتَاذٌ: مَا دَرْسُنَا الْآنَ؟', 'طَالِبٌ: دَرْسُنَا الْآنَ الْقُرْآنُ.', 'أُسْتَاذٌ: طَيِّبٌ.'],
     },
     {
       jenis: 'urutkan',
       gambar: '🧠',
       pertanyaan: 'Urutkan percakapan tentang pelajaran matematika!',
-      langkah: ['أُسْتَاذَةٌ: مَا دَرْسُنَا الْآنَ؟', 'طَالِبَةٌ: دَرْسُنَا الْآنَ الرِّيَاضِيَّاتُ.', 'أُسْتَاذَةٌ: طَيِّبْ، شُكْرًا.', 'طَالِبَةٌ: عَفْوًا.'],
+      langkah: ['أُسْتَاذَةٌ: مَا دَرْسُنَا الْآنَ؟', 'طَالِبَةٌ: دَرْسُنَا الْآنَ الرِّيَاضِيَّاتُ.', 'أُسْتَاذَةٌ: طَيِّبٌ، شُكْرًا.', 'طَالِبَةٌ: عَفْوًا.'],
     },
     {
       jenis: 'urutkan',
       gambar: '🎯',
       pertanyaan: 'Urutkan percakapan siswa yang terlambat!',
-      langkah: ['طَالِبٌ: عَفْوًا يَا أُسْتَاذُ، أَنَا مُتَأَخِّرٌ.', 'أُسْتَاذٌ: مِنْ أَيْنَ أَنْتَ؟', 'طَالِبٌ: أَنَا مِنْ مَكْتَبِ الْمُدَرِّسَةِ.', 'أُسْتَاذٌ: طَيِّبْ، اِجْلِسْ.'],
+      langkah: ['طَالِبٌ: عَفْوًا يَا أُسْتَاذُ، أَنَا مُتَأَخِّرٌ.', 'أُسْتَاذٌ: مِنْ أَيْنَ أَنْتَ؟', 'طَالِبٌ: أَنَا مِنْ مَكْتَبِ الْمُدَرِّسَةِ.', 'أُسْتَاذٌ: طَيِّبٌ، اِجْلِسْ.'],
     },
     {
       jenis: 'urutkan',
@@ -1188,7 +1188,7 @@ export const MODUL_INI: Modul = {
       jenis: 'pasangkan',
       gambar: '🗣️',
       pertanyaan: 'Pasangkan ungkapan dengan artinya!',
-      pasangan: [['مِنْ أَيْنَ أَنْتَ؟', 'Dari mana kamu?'], ['أَنَا مِنَ الْحَمَّامِ.', 'Saya dari kamar mandi.'], ['شُكْرًا', 'Terima kasih'], ['طَيِّبْ، اِجْلِسْ.', 'Baiklah, silakan duduk.']],
+      pasangan: [['مِنْ أَيْنَ أَنْتَ؟', 'Dari mana kamu?'], ['أَنَا مِنَ الْحَمَّامِ.', 'Saya dari kamar mandi.'], ['شُكْرًا', 'Terima kasih'], ['طَيِّبٌ، اِجْلِسْ.', 'Baiklah, silakan duduk.']],
     },
     {
       jenis: 'pasangkan',
@@ -1284,7 +1284,7 @@ export const MODUL_INI: Modul = {
       jenis: 'pasangkan',
       gambar: '🔎',
       pertanyaan: 'Pasangkan perintah dengan artinya!',
-      pasangan: [['اِجْلِسْ', 'Duduklah! (kepada laki-laki)'], ['اِجْلِسِيْ', 'Duduklah! (kepada perempuan)'], ['طَيِّبْ', 'Baiklah']],
+      pasangan: [['اِجْلِسْ', 'Duduklah! (kepada laki-laki)'], ['اِجْلِسِيْ', 'Duduklah! (kepada perempuan)'], ['طَيِّبٌ', 'Baiklah']],
     },
     {
       jenis: 'pasangkan',
