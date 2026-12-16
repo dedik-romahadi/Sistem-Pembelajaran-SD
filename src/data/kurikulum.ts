@@ -109,8 +109,21 @@ function modulKelas3(mapel: string): Modul[] {
   return URUTAN_KELAS3[mapel].flatMap((nama) => BERKAS_KELAS3[`./kelas3/${mapel}/${nama}.ts`]?.MODUL_INI ?? [])
 }
 
+// Modul kelas 2: src/data/kelas2/<mapel>/<nama>.ts (mengekspor MODUL_INI), urutan mengikuti buku pegangan.
+const BERKAS_KELAS2 = import.meta.glob<{ MODUL_INI: Modul }>('./kelas2/*/*.ts', { eager: true })
+const URUTAN_KELAS2: Record<string, string[]> = {
+  arab: [
+    'perkenalan', 'anggota-badan', 'pakaian', 'keluarga', 'pekerjaan', 'kamar-tidur', 'ruang-keluarga',
+    'dapur', 'kamar-mandi', 'kelas', 'kantor', 'kantin', 'halaman-sekolah',
+  ],
+}
+function modulKelas2(mapel: string): Modul[] {
+  return URUTAN_KELAS2[mapel].flatMap((nama) => BERKAS_KELAS2[`./kelas2/${mapel}/${nama}.ts`]?.MODUL_INI ?? [])
+}
+
 // Kunci: `${kelas}-${mapelId}`
 export const MODUL: Record<string, Modul[]> = {
+  '2-arab': modulKelas2('arab'),
   '3-mat': modulKelas3('mat'),
   '3-pai': modulKelas3('pai'),
   '3-arab': modulKelas3('arab'),

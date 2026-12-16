@@ -13,7 +13,7 @@ const { MODUL_INI: m } = (await import(pathToFileURL(resolve(berkas)).href)) as 
 const id = m?.id ?? '(tanpa id)'
 if (!m) lapor(berkas, 0, 'tidak mengekspor MODUL_INI')
 else {
-  if (!/^k3-[a-z]+-[a-z0-9-]+$/.test(m.id)) lapor(id, 0, 'id modul harus berbentuk k3-<mapel>-<nama>')
+  if (!/^k[23]-[a-z]+-[a-z0-9-]+$/.test(m.id)) lapor(id, 0, 'id modul harus berbentuk k2-<mapel>-<nama> atau k3-<mapel>-<nama>')
   if (!m.judul?.trim() || !m.ringkasan?.trim() || !m.gambar?.trim()) lapor(id, 0, 'judul, ringkasan, dan gambar wajib diisi')
   if (!Array.isArray(m.materi) || m.materi.length < 4 || m.materi.length > 10) lapor(id, 0, 'materi harus 4–10 paragraf')
   console.log(`\n${id}: ${m.kuis.length} soal, ${m.materi.length} paragraf materi`)
