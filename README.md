@@ -45,6 +45,7 @@ Dibangun dengan Vite + React + TypeScript, data akun dan nilai di Firebase, disa
 - **Gamifikasi**: 1–3 bintang per modul (nilai terbaik disimpan), lencana, dan streak hari belajar.
 - **Koin, Kamar Owi, dan misi harian** (khusus siswa): 1 koin per jawaban benar di misi atau per soal salah yang
   diperbaiki, 10 koin per bintang, dan hadiah tiga misi harian. Koin dipakai membeli kostum Owi di `#/owi`.
+  Orang tua melihat koin dan kostum anaknya di Rapor.
   Harga, hadiah, dan daftar misi ada di `src/lib/permainan.ts`; gambar kostum di `src/components/Kostum.tsx`.
 - **Maskot Owi** (SVG buatan sendiri), tema ceria dengan animasi; menghormati pengaturan *kurangi gerakan*.
 - **Akun tiga peran**: siswa, guru, orang tua (orang tua bisa menghubungkan beberapa anak).

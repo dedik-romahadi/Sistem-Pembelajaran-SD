@@ -7,6 +7,7 @@ import { ambilHasil, type HasilKuis } from '../lib/hasil'
 import { ambilDaftarSiswa, ubahKelasSiswa, type RingkasSiswa } from '../lib/siswa'
 import { hitungBintang, hitungLencana, streakSaatIni } from '../lib/nilai'
 import { Bintang } from '../components/Bintang'
+import { PermainanAnak } from '../components/PermainanAnak'
 
 function persen(h: HasilKuis) {
   return Math.round((h.skor / h.total) * 100)
@@ -121,6 +122,8 @@ function RaporOrtu({ profil }: { profil: Profil }) {
           ))}
         </div>
       )}
+
+      {aktif && hasil && <PermainanAnak key={aktif} uid={aktif} hasil={hasilAnak} />}
 
       {daftarAnak.length === 0 ? (
         <p className="kosong">Belum ada anak yang terhubung. Tambahkan dengan kode siswa di bawah.</p>

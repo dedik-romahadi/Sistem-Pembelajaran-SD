@@ -21,7 +21,12 @@ service cloud.firestore {
     }
 
     match /users/{uid} {
-      allow read: if masuk() && (request.auth.uid == uid || guru());
+      // Orang tua boleh melihat profil anak yang terhubung (koin dan kostum Owi), tetapi tidak mengubahnya.
+      allow read: if masuk() && (
+        request.auth.uid == uid
+        || guru()
+        || (resource.data.peran == 'siswa' && anakDariOrtu(uid))
+      );
       allow create: if masuk() && request.auth.uid == uid
         && request.resource.data.peran in ['siswa', 'ortu']
         && daftarAnakSah(request.resource.data);

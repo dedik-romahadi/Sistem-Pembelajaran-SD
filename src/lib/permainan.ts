@@ -97,7 +97,7 @@ function misiHari(h: Harian, kelas: number | undefined): MisiHarian[] {
   }))
 }
 
-function hitungSaldo(p: Permainan | undefined, totalBintang: number) {
+export function hitungSaldo(p: Permainan | undefined, totalBintang: number) {
   const belanja = DAFTAR_KOSTUM.filter((k) => p?.kostum?.includes(k.id)).reduce((n, k) => n + k.harga, 0)
   return Math.max(0, (p?.koin ?? 0) + totalBintang * KOIN_PER_BINTANG - belanja)
 }

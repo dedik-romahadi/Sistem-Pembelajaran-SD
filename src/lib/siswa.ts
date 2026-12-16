@@ -1,5 +1,6 @@
 import { firebaseAktif, muatFirebase } from './firebase'
 import type { HasilKuis } from './hasil'
+import type { Permainan } from './permainan'
 
 // Data siswa untuk guru: daftar semua siswa dan pengubahan kelasnya.
 // Aturan Firestore hanya mengizinkan akun guru membaca semua profil dan mengubah field `kelas` siswa.
@@ -38,6 +39,18 @@ export async function ubahKelasSiswa(uid: string, kelas: number): Promise<void> 
   }
   const fb = await muatFirebase()
   await fb.updateDoc(fb.doc(fb.db, 'users', uid), { kelas })
+}
+
+// Untuk orang tua: koin dan kostum satu anak yang terhubung. Mode demo hanya menyimpan satu profil, jadi kosong.
+export type ProfilAnak = { nama: string; permainan?: Permainan }
+
+export async function ambilProfilAnak(uid: string): Promise<ProfilAnak | null> {
+  if (!firebaseAktif) return null
+  const fb = await muatFirebase()
+  const snap = await fb.getDoc(fb.doc(fb.db, 'users', uid))
+  if (!snap.exists()) return null
+  const { nama, permainan } = snap.data() as ProfilAnak
+  return { nama, permainan }
 }
 
 function urutkan(daftar: RingkasSiswa[]) {
