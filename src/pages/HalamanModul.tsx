@@ -8,11 +8,11 @@ import { OwiBicara } from '../components/Maskot'
 import { PilihAnak } from '../components/PilihAnak'
 import { TombolBaca } from '../components/TombolBaca'
 import { Teks } from '../components/Teks'
-import { cariModul } from '../data/kurikulum'
+import { cariModul, MODUL } from '../data/kurikulum'
 import { catatJawaban, useSoalSalah } from '../lib/ulang'
 import { catatPaket, modulBerpaket, pilihPaket, SOAL_PER_LATIHAN } from '../lib/paket'
 import { useAuth } from '../lib/auth'
-import { duniaMapel, SOAL_PER_BABAK } from '../lib/dunia'
+import { duniaMapel, SOAL_PER_BABAK, wilayahModul } from '../lib/dunia'
 import { useProgres } from '../lib/progres'
 import { bunyi } from '../lib/suara'
 
@@ -33,7 +33,8 @@ export default function HalamanModul() {
   const nilai = nilaiModul(modul.id)
   const soalSalah = modul.kuis.filter((s) => s.id && idSalah.includes(s.id))
   const berpaket = modulBerpaket(modul)
-  const permainan = duniaMapel(kelas, mapel.id) !== null
+  const semapel = MODUL[`${kelas}-${mapel.id}`]
+  const wilayah = wilayahModul(duniaMapel(kelas, mapel.id, semapel.length), semapel.indexOf(modul))
   const jumlahSoal = Math.min(modul.kuis.length, SOAL_PER_LATIHAN)
 
   // Ambil paket soal baru (berbeda dari latihan sebelumnya) dan catat agar tidak terulang berikutnya.
@@ -63,7 +64,7 @@ export default function HalamanModul() {
   }
 
   return (
-    <div style={{ '--warna': mapel.warna } as CSSProperties}>
+    <div style={{ '--warna': mapel.warna, '--atas': wilayah.atas, '--bawah': wilayah.bawah } as CSSProperties}>
       <p className="remah">
         <Link to="/">Beranda</Link> › <Link to={`/kelas/${kelas}`}>Kelas {kelas}</Link> ›{' '}
         <Link to={`/kelas/${kelas}/${mapel.id}`}>{mapel.nama}</Link>
@@ -93,20 +94,20 @@ export default function HalamanModul() {
             ambilSoalBaru={mulai === 'penuh' && berpaket ? paketBaru : undefined}
             onSelesai={mulai === 'penuh' ? simpan : undefined}
             onJawab={(s, benar) => s.id && catatJawaban(profil?.uid, s.id, benar)}
-            misi={permainan}
-            labelKembali={permainan ? '🗺️ Kembali ke Peta' : undefined}
+            misi={wilayah.suasana}
+            labelKembali="🗺️ Kembali ke Peta"
             onKembali={() => navigasi(`/kelas/${kelas}/${mapel.id}`)}
           />
         ) : (
           <div className="ajak-kuis">
             <OwiBicara suasana="semangat" ukuran={90}>
-              <h2>{permainan ? '🗺️ Misi Peti Harta' : '✏️ Latihan'}</h2>
+              <h2>🗺️ Misi Peti Harta</h2>
               <p>
-                {permainan
-                  ? `Bantu Owi mencapai peti harta! Ada ${Math.ceil(jumlahSoal / SOAL_PER_BABAK)} babak, tiap babak ${SOAL_PER_BABAK} soal. Kalau mengulang, soalnya berganti.`
-                  : berpaket
-                  ? `Setiap latihan berisi ${jumlahSoal} soal yang dipilih acak dari ${modul.kuis.length} soal. Kalau mengulang, soalnya berganti!`
-                  : `Ada ${modul.kuis.length} soal. Jawab satu per satu, ya!`}
+                Bantu Owi mencapai peti harta!{' '}
+                {jumlahSoal > SOAL_PER_BABAK
+                  ? `Ada ${Math.ceil(jumlahSoal / SOAL_PER_BABAK)} babak, tiap babak ${SOAL_PER_BABAK} soal.`
+                  : `Ada ${jumlahSoal} soal.`}
+                {berpaket && ' Kalau mengulang, soalnya berganti.'}
               </p>
               {nilai && (
                 <p className="lencana-selesai">
@@ -126,7 +127,7 @@ export default function HalamanModul() {
                   setMulai('penuh')
                 }}
               >
-                {ortu ? 'Coba' : nilai ? 'Ulangi' : 'Mulai'} {permainan ? 'Misi' : 'Latihan'}{' '}
+                {ortu ? 'Coba' : nilai ? 'Ulangi' : 'Mulai'} Misi{' '}
                 {nilai && !ortu ? '🔄' : '🚀'}
               </button>
               {soalSalah.length > 0 && (

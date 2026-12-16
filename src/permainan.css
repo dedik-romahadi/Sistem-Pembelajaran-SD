@@ -132,7 +132,7 @@
   animation: daun-goyang 4s ease-in-out infinite;
 }
 
-.nyala-lentera {
+.hiasan .nyala {
   animation: kelip 2.2s ease-in-out infinite;
 }
 
@@ -281,16 +281,35 @@
 
 .pos-owi {
   position: absolute;
-  left: -32px;
-  bottom: 30px;
+  z-index: 4;
+  margin: -94px 0 0 -32px;
+  /* Mendatar melambat di ujung, menurun tetap: hasilnya mengikuti lengkung jalan. */
+  transition:
+    left 1.8s ease-in-out,
+    top 1.8s linear;
 }
 
 .pos-owi .owi {
   display: block;
 }
 
+.pos-owi.berjalan .owi {
+  animation: owi-lompat-jalan 0.45s ease-in-out infinite;
+}
+
+@keyframes owi-lompat-jalan {
+  50% {
+    transform: translateY(-14px) rotate(5deg);
+  }
+}
+
+.medali-wilayah {
+  display: inline-block;
+  animation: pop-kombo 0.6s cubic-bezier(0.34, 1.8, 0.64, 1) both;
+}
+
 .istana {
-  --atas: #ddd6fe;
+  --atas: #ddd6fe !important;
   position: relative;
   display: flex;
   flex-direction: column;
@@ -324,7 +343,7 @@
   align-items: flex-end;
   gap: 6px;
   margin-left: 22px;
-  padding-top: 46px;
+  padding-top: 42px;
 }
 
 .misi-jalur .peti {
@@ -382,12 +401,15 @@
   align-items: center;
   gap: 0.6rem;
   min-height: 2rem;
-  margin: 0.35rem 0 0.6rem;
+  margin: 0.45rem 0 0;
   font-weight: 800;
 }
 
 .nama-babak {
   white-space: nowrap;
+  padding: 0.1rem 0.7rem;
+  border-radius: 999px;
+  background: #fff;
   color: #475569;
   font-size: 0.95rem;
 }
@@ -527,5 +549,240 @@
 
   .kuis-main {
     scroll-margin-top: 125px;
+  }
+}
+
+/* ===== Latar jalur misi memakai warna wilayahnya ===== */
+.misi {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 0.8rem;
+  padding: 0.5rem 0.8rem 0.7rem;
+  border-radius: var(--radius);
+  background: linear-gradient(180deg, var(--atas), var(--bawah));
+}
+
+.misi > :not(.suasana) {
+  position: relative;
+}
+
+.misi-petak i {
+  background: rgba(255, 255, 255, 0.85);
+}
+
+/* ===== Benda kecil yang bergerak di latar ===== */
+.suasana {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.suasana i {
+  position: absolute;
+}
+
+.suasana-bintang i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #fff;
+  animation: kelip-bintang 3s ease-in-out infinite;
+}
+
+@keyframes kelip-bintang {
+  50% {
+    opacity: 0.2;
+  }
+}
+
+.suasana-awan i {
+  width: 70px;
+  height: 22px;
+  border-radius: 999px;
+  background: #fff;
+  opacity: 0.55;
+  box-shadow:
+    18px -10px 0 2px #fff,
+    34px -4px 0 -1px #fff;
+  animation: awan-apung 9s ease-in-out infinite;
+}
+
+@keyframes awan-apung {
+  50% {
+    transform: translateX(26px);
+  }
+}
+
+.suasana-gelembung i {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.25);
+  animation: gelembung-naik 7s linear infinite;
+}
+
+@keyframes gelembung-naik {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-80px);
+    opacity: 0;
+  }
+}
+
+.suasana-kelopak i {
+  width: 12px;
+  height: 12px;
+  border-radius: 80% 0 80% 0;
+  background: #f9a8d4;
+  animation: kelopak-jatuh 8s linear infinite;
+}
+
+.suasana-kelopak i:nth-child(even) {
+  background: #fff;
+}
+
+@keyframes kelopak-jatuh {
+  from {
+    transform: translate(0, -40px) rotate(0);
+    opacity: 0;
+  }
+  20%,
+  80% {
+    opacity: 0.9;
+  }
+  to {
+    transform: translate(36px, 90px) rotate(300deg);
+    opacity: 0;
+  }
+}
+
+.hiasan .apung {
+  animation: hiasan-apung 3.5s ease-in-out infinite;
+}
+
+@keyframes hiasan-apung {
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.hiasan .kibar {
+  transform-box: fill-box;
+  transform-origin: 0 50%;
+  animation: bendera-kibar 2.4s ease-in-out infinite;
+}
+
+@keyframes bendera-kibar {
+  50% {
+    transform: skewY(5deg) scaleX(0.95);
+  }
+}
+
+/* ===== Gerbang dunia di halaman kelas ===== */
+.nama-dunia {
+  margin: 0;
+  font-weight: 800;
+  color: #475569;
+}
+
+.kisi-dunia {
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.4rem;
+}
+
+.kartu-dunia {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding-bottom: 0.9rem;
+  border-radius: var(--radius);
+  background: #fff;
+  text-decoration: none;
+}
+
+.kartu-dunia > :not(.pemandangan) {
+  margin-inline: 1.1rem;
+}
+
+.kartu-dunia strong {
+  margin-top: 0.6rem;
+  font-size: 1.15rem;
+  font-weight: 900;
+}
+
+.kartu-dunia em {
+  font-style: normal;
+  font-weight: 800;
+  color: var(--warna);
+}
+
+.kartu-dunia small {
+  font-weight: 700;
+  color: #475569;
+}
+
+.pemandangan {
+  position: relative;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: flex-end;
+  height: 124px;
+  padding-bottom: 12px;
+  background: linear-gradient(180deg, var(--atas), var(--bawah));
+}
+
+.pemandangan::after {
+  content: '';
+  position: absolute;
+  inset: auto -10% -18px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.pemandangan .hiasan {
+  position: relative;
+  z-index: 1;
+  width: 74px;
+  height: 74px;
+  transition: transform 0.25s cubic-bezier(0.34, 1.8, 0.64, 1);
+}
+
+.pemandangan .hiasan:nth-of-type(2) {
+  width: 88px;
+  height: 88px;
+}
+
+.kartu-dunia:hover .hiasan {
+  transform: translateY(-6px) scale(1.06);
+}
+
+/* Di HP, babak dan kombo harus muat sebaris; di layar sangat sempit kombo turun ke baris berikutnya. */
+@media (max-width: 600px) {
+  .misi {
+    padding-inline: 0.6rem;
+  }
+
+  .misi-info {
+    flex-wrap: wrap;
+    gap: 0.3rem;
+  }
+
+  .misi .nama-babak {
+    padding-inline: 0.5rem;
+    font-size: 0.82rem;
+  }
+
+  .misi .lencana-kombo {
+    padding-inline: 0.55rem;
+    font-size: 0.9rem;
   }
 }

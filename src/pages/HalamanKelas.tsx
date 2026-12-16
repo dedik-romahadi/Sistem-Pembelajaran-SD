@@ -1,8 +1,10 @@
 import type { CSSProperties } from 'react'
 import { Link, useParams } from 'react-router-dom'
+import { Hiasan, Suasana } from '../components/Hiasan'
 import { OwiBicara } from '../components/Maskot'
 import { PilihAnak } from '../components/PilihAnak'
 import { DAFTAR_MAPEL, MODUL } from '../data/kurikulum'
+import { duniaMapel } from '../lib/dunia'
 import { useProgres } from '../lib/progres'
 
 export default function HalamanKelas() {
@@ -18,27 +20,35 @@ export default function HalamanKelas() {
       <PilihAnak />
       <OwiBicara suasana="senang" ukuran={80}>
         <h1>Kelas {kelas}</h1>
-        <p>Mau belajar apa hari ini?</p>
+        <p>Mau menjelajah dunia mana hari ini?</p>
       </OwiBicara>
       {mapelAda.length === 0 && <p className="kosong">Materi untuk kelas ini sedang disiapkan. Coba lagi nanti, ya!</p>}
-      <div className="kisi kisi-mapel">
+      <div className="kisi kisi-dunia">
         {mapelAda.map((m, i) => {
           const daftar = MODUL[`${kelas}-${m.id}`] ?? []
           const dapat = daftar.reduce((s, d) => s + bintangModul(d.id), 0)
+          const dunia = duniaMapel(kelas!, m.id, daftar.length)
+          const [w] = dunia.wilayah
           const selesai = daftar.filter((d) => nilaiModul(d.id)).length
           return (
             <Link
               key={m.id}
               to={`/kelas/${kelas}/${m.id}`}
-              className="kartu kartu-3d kartu-mapel"
-              style={{ '--warna': m.warna, animationDelay: `${i * 60}ms` } as CSSProperties}
+              className="kartu-3d kartu-dunia"
+              style={{ '--warna': m.warna, '--atas': w.atas, '--bawah': w.bawah, animationDelay: `${i * 60}ms` } as CSSProperties}
             >
-              <span className="ikon-mapel">{m.ikon}</span>
-              <strong>{m.nama}</strong>
+              <span className="pemandangan" aria-hidden="true">
+                <Suasana jenis={w.suasana} banyak={5} />
+                {w.hiasan.map((h) => (
+                  <Hiasan key={h} jenis={h} />
+                ))}
+              </span>
+              <strong>
+                {m.ikon} {m.nama}
+              </strong>
+              <em>{dunia.nama}</em>
               <small>
-                {selesai
-                    ? `${selesai} dari ${daftar.length} modul selesai`
-                    : `${daftar.length} modul`}
+                📍 {selesai}/{daftar.length} pos · ⭐ {dapat}/{daftar.length * 3}
               </small>
               <div className="bilah-mini" aria-label={`${dapat} dari ${daftar.length * 3} bintang`}>
                 <div style={{ width: `${(dapat / (daftar.length * 3)) * 100}%` }} />

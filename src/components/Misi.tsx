@@ -1,18 +1,21 @@
 import { useEffect, useRef, useState } from 'react'
-import { SOAL_PER_BABAK } from '../lib/dunia'
+import { SOAL_PER_BABAK, type JenisSuasana } from '../lib/dunia'
 import { bunyi } from '../lib/suara'
+import { Suasana } from './Hiasan'
 import { Owi } from './Maskot'
 import '../permainan.css'
 
 // Jalur misi di atas soal: satu petak per soal, jeda tiap babak, dan peti harta di ujung.
 // Petak hijau = benar, petak jingga = nanti dipelajari lagi.
 export function JalurMisi({
+  suasana,
   total,
   riwayat,
   posisi,
   nomor,
   kombo,
 }: {
+  suasana: JenisSuasana
   total: number
   riwayat: boolean[]
   posisi: number
@@ -21,6 +24,7 @@ export function JalurMisi({
 }) {
   return (
     <div className="misi">
+      <Suasana jenis={suasana} banyak={4} />
       <div
         className="misi-jalur"
         role="progressbar"
@@ -46,7 +50,7 @@ export function JalurMisi({
       </div>
       <p className="misi-info">
         <span className="nama-babak">
-          🚩 Babak {Math.ceil(nomor / SOAL_PER_BABAK)} · Soal {nomor}/{total}
+          🚩 {total > SOAL_PER_BABAK && `Babak ${Math.ceil(nomor / SOAL_PER_BABAK)} · `}Soal {nomor}/{total}
         </span>
         {kombo >= 2 && (
           <span key={kombo} className="lencana-kombo">

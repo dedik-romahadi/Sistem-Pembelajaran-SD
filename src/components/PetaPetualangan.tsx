@@ -1,10 +1,12 @@
-import { useEffect, useRef, type CSSProperties } from 'react'
+import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
 import type { Modul } from '../data/kurikulum'
-import type { JenisHiasan, Wilayah } from '../lib/dunia'
+import { useAuth } from '../lib/auth'
+import type { Wilayah } from '../lib/dunia'
 import { useProgres } from '../lib/progres'
 import { bunyi } from '../lib/suara'
 import { Bintang } from './Bintang'
+import { Hiasan, Suasana } from './Hiasan'
 import { Owi } from './Maskot'
 import { Teks } from './Teks'
 import '../permainan.css'
@@ -29,9 +31,8 @@ function susunPeta(modul: Modul[], wilayah: Wilayah[]) {
   const bagian: Bagian[] = []
   let atas = 0
   let i = 0
-  wilayah.forEach((w, k) => {
-    // Modul yang tidak kebagian wilayah masuk ke wilayah terakhir.
-    const n = k === wilayah.length - 1 ? modul.length - i : Math.min(w.jumlah, modul.length - i)
+  wilayah.forEach((w) => {
+    const n = w.jumlah
     const mulai = i
     const pos = modul
       .slice(i, i + n)
@@ -48,6 +49,7 @@ function susunPeta(modul: Modul[], wilayah: Wilayah[]) {
 
 export function PetaPetualangan({ modul, wilayah }: { modul: Modul[]; wilayah: Wilayah[] }) {
   const { hasil, nilaiModul, bintangModul } = useProgres()
+  const { profil } = useAuth()
   const posOwi = useRef<HTMLLIElement>(null)
   const { bagian, titik, tinggi: tinggiPeta } = susunPeta(modul, wilayah)
 
@@ -62,17 +64,31 @@ export function PetaPetualangan({ modul, wilayah }: { modul: Modul[]; wilayah: W
   const kosong = modul.map((m, i) => (nilaiModul(m.id) ? -1 : i)).filter((i) => i >= 0)
   const iSaran = kosong.find((i) => i >= iOwi) ?? kosong[0] ?? -1
 
+  // Owi mulai dari pos tempat ia terakhir terlihat di perangkat ini, lalu berjalan ke pos terbarunya.
+  const kunciSimpan = `sd-pos-owi:${profil?.uid ?? 'tamu'}:${modul[0].id}`
+  const [dilihatDi, setDilihatDi] = useState(() => modul.findIndex((m) => m.id === localStorage.getItem(kunciSimpan)))
+  const [berjalan, setBerjalan] = useState(false)
+  const titikOwi = titik[dilihatDi >= 0 ? dilihatDi : iOwi]
+
   // Setelah ada kemajuan, gulir pelan ke pos Owi agar anak langsung melihat tempat terakhirnya.
   const kunciOwi = terakhir?.modulId
   useEffect(() => {
     if (!kunciOwi) return
     const pelan = !window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    const t = window.setTimeout(
-      () => posOwi.current?.scrollIntoView({ behavior: pelan ? 'smooth' : 'auto', block: 'center' }),
-      500,
-    )
-    return () => window.clearTimeout(t)
-  }, [kunciOwi])
+    const pewaktu = [
+      window.setTimeout(
+        () => posOwi.current?.scrollIntoView({ behavior: pelan ? 'smooth' : 'auto', block: 'center' }),
+        500,
+      ),
+      window.setTimeout(() => {
+        setBerjalan(true)
+        setDilihatDi(iOwi)
+        localStorage.setItem(kunciSimpan, kunciOwi)
+      }, 1100),
+      window.setTimeout(() => setBerjalan(false), 3000),
+    ]
+    return () => pewaktu.forEach((t) => window.clearTimeout(t))
+  }, [kunciOwi, iOwi, kunciSimpan])
 
   return (
     <>
@@ -118,8 +134,14 @@ export function PetaPetualangan({ modul, wilayah }: { modul: Modul[]; wilayah: W
             className="wilayah"
             style={{ height: tinggi, '--atas': w.atas, '--bawah': w.bawah } as CSSProperties}
           >
+            <Suasana jenis={w.suasana} />
             <h2 className="papan-wilayah">
               <span aria-hidden="true">{w.ikon}</span> {w.nama}
+              {pos.every((p) => nilaiModul(p.m.id)) && (
+                <span className="medali-wilayah" role="img" aria-label="Wilayah selesai dijelajahi">
+                  🏅
+                </span>
+              )}
             </h2>
             {pos.slice(0, -1).map((p, j) => (
               <div key={p.m.id} className="hiasan-baris" style={{ top: p.y + JARAK / 2 }} aria-hidden="true">
@@ -160,17 +182,19 @@ export function PetaPetualangan({ modul, wilayah }: { modul: Modul[]; wilayah: W
                         )}
                       </span>
                     </Link>
-                    {n === iOwi && (
-                      <div className="pos-owi">
-                        <Owi suasana="semangat" ukuran={64} />
-                      </div>
-                    )}
                   </li>
                 )
               })}
             </ol>
           </section>
         ))}
+
+        <div
+          className={`pos-owi ${berjalan && dilihatDi !== -1 ? 'berjalan' : ''}`}
+          style={{ left: `${titikOwi.x}%`, top: titikOwi.y }}
+        >
+          <Owi suasana="semangat" ukuran={64} />
+        </div>
 
         <div className="istana" style={{ height: ISTANA }}>
           <Istana menyala={selesai === modul.length} />
@@ -202,95 +226,6 @@ function Istana({ menyala }: { menyala: boolean }) {
         <rect x="62" y="90" width="10" height="16" rx="5" />
         <rect x="128" y="90" width="10" height="16" rx="5" />
       </g>
-    </svg>
-  )
-}
-
-// Hiasan peta, digambar sendiri sebagai SVG (tanpa aset luar).
-function Hiasan({ jenis }: { jenis: JenisHiasan }) {
-  return (
-    <svg className={`hiasan hiasan-${jenis}`} viewBox="0 0 64 64" width="64" height="64">
-      <ellipse cx="32" cy="60" rx="24" ry="3.5" fill="#000" opacity="0.1" />
-      {jenis === 'palem' && (
-        <>
-          <path d="M30 60 C28 44 32 34 35 26" stroke="#a16207" strokeWidth="6" fill="none" strokeLinecap="round" />
-          <g className="daun" fill="#16a34a">
-            <path d="M35 26 C26 14 12 16 6 28 C18 22 26 24 35 26 Z" />
-            <path d="M35 26 C44 14 56 18 60 30 C50 24 42 24 35 26 Z" />
-            <path d="M35 26 C32 10 22 4 14 8 C24 12 30 18 35 26 Z" fill="#15803d" />
-            <path d="M35 26 C38 10 48 4 56 10 C46 12 40 18 35 26 Z" fill="#15803d" />
-          </g>
-          <circle cx="32" cy="29" r="3.5" fill="#b45309" />
-          <circle cx="38" cy="30" r="3.5" fill="#b45309" />
-        </>
-      )}
-      {jenis === 'tenda' && (
-        <>
-          <path d="M32 14 L60 60 H4 Z" fill="#f43f5e" />
-          <path d="M32 14 L44 60 H20 Z" fill="#fff1f2" />
-          <path d="M32 30 L39 60 H25 Z" fill="#9f1239" />
-          <path d="M32 14 V4 l10 4 -10 4" fill="#facc15" stroke="#a16207" strokeWidth="2" />
-        </>
-      )}
-      {jenis === 'rumah' && (
-        <>
-          <path d="M10 34 h44 v26 h-44 Z" fill="#fff7ed" stroke="#c2410c" strokeWidth="2.5" />
-          <path d="M14 34 C14 10 50 10 50 34 Z" fill="#0ea5e9" stroke="#0369a1" strokeWidth="2.5" />
-          <path d="M26 60 v-12 a6 6 0 0 1 12 0 v12 Z" fill="#c2410c" />
-          <rect x="15" y="42" width="7" height="8" rx="3.5" fill="#fbbf24" />
-          <rect x="42" y="42" width="7" height="8" rx="3.5" fill="#fbbf24" />
-        </>
-      )}
-      {jenis === 'lentera' && (
-        <>
-          <path
-            d="M24 60 V10 h16 v8"
-            stroke="#7c2d12"
-            strokeWidth="4"
-            fill="none"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          />
-          <path d="M34 18 h12 l3 8 -3 12 h-12 l-3 -12 Z" fill="#9a3412" />
-          <path className="nyala-lentera" d="M36 22 h8 l2 5 -2 8 h-8 l-2 -8 Z" fill="#fef08a" />
-        </>
-      )}
-      {jenis === 'sekolah' && (
-        <>
-          <path d="M6 34 h52 v26 H6 Z" fill="#fef9c3" stroke="#b45309" strokeWidth="2.5" />
-          <path d="M18 34 L32 18 L46 34 Z" fill="#ef4444" stroke="#991b1b" strokeWidth="2.5" strokeLinejoin="round" />
-          <path d="M32 18 V4" stroke="#7f1d1d" strokeWidth="2" />
-          <path d="M33 4 h11 v4 h-11 Z" fill="#ef4444" />
-          <path d="M33 8 h11 v4 h-11 Z" fill="#fff" />
-          <rect x="27" y="46" width="10" height="14" fill="#b45309" />
-          <g fill="#38bdf8">
-            <rect x="11" y="41" width="10" height="8" rx="1.5" />
-            <rect x="43" y="41" width="10" height="8" rx="1.5" />
-          </g>
-        </>
-      )}
-      {jenis === 'pohon' && (
-        <>
-          <rect x="28" y="38" width="8" height="22" rx="3" fill="#92400e" />
-          <g className="daun">
-            <circle cx="32" cy="22" r="17" fill="#22c55e" />
-            <circle cx="20" cy="32" r="11" fill="#16a34a" />
-            <circle cx="44" cy="32" r="11" fill="#16a34a" />
-          </g>
-        </>
-      )}
-      {jenis === 'semak' && (
-        <>
-          <circle cx="20" cy="49" r="11" fill="#15803d" />
-          <circle cx="44" cy="49" r="11" fill="#15803d" />
-          <circle cx="32" cy="43" r="14" fill="#16a34a" />
-          <g fill="#f9a8d4">
-            <circle cx="24" cy="42" r="3" />
-            <circle cx="38" cy="38" r="3" />
-            <circle cx="43" cy="50" r="3" />
-          </g>
-        </>
-      )}
     </svg>
   )
 }

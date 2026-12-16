@@ -9,7 +9,7 @@ import type {
   SoalPilihan,
 } from '../data/kurikulum'
 import { hitungBintang } from '../lib/nilai'
-import { SOAL_PER_BABAK } from '../lib/dunia'
+import { SOAL_PER_BABAK, type JenisSuasana } from '../lib/dunia'
 import { bunyi, bunyiKombo, hentikanBacaan } from '../lib/suara'
 import { Bintang } from './Bintang'
 import { OwiBicara } from './Maskot'
@@ -137,10 +137,11 @@ type Props = {
   // Bila ada, "Latihan Lagi" mengambil paket soal baru (bank soal besar) alih-alih mengulang soal yang sama.
   ambilSoalBaru?: () => Soal[]
   // Tampilan permainan: jalur misi, jeda tiap babak, kombo, dan peti harta (tidak untuk latihan ulang).
-  misi?: boolean
+  // Nilainya suasana latar jalur misi.
+  misi?: JenisSuasana
 }
 
-export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚 Pilih Modul Lain', ambilSoalBaru, misi = false }: Props) {
+export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚 Pilih Modul Lain', ambilSoalBaru, misi }: Props) {
   const [daftar, setDaftar] = useState(() => acakPosisiJawaban(soal))
   const [modeUlang, setModeUlang] = useState(!onSelesai)
   const [indeks, setIndeks] = useState(0)
@@ -160,7 +161,7 @@ export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚
   const wadah = useRef<HTMLDivElement>(null)
 
   const s = daftar[indeks]
-  const bermisi = misi && !modeUlang
+  const bermisi = !!misi && !modeUlang
   const kemajuan = ((indeks + (terjawab ? 1 : 0)) / daftar.length) * 100
 
   // Ingat posisi jawaban yang tampil, agar latihan berikutnya memindahkannya.
@@ -189,6 +190,8 @@ export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚
       setUmpan(acak(PUJIAN))
       if (bermisi && beruntun >= 2) bunyiKombo(beruntun)
       else bunyi('benar')
+      // Setiap 5 jawaban benar beruntun dirayakan.
+      if (bermisi && beruntun % 5 === 0) void konfeti()
     } else {
       setSalahRun((l) => [...l, s])
       setUmpan(acak(SEMANGAT))
@@ -334,6 +337,7 @@ export function Kuis({ soal, onSelesai, onJawab, onKembali, labelKembali = '📚
       {modeUlang && <p className="pita-ulang">🔁 Latihan ulang soal yang salah</p>}
       {bermisi ? (
         <JalurMisi
+          suasana={misi}
           total={daftar.length}
           riwayat={riwayat}
           // Benar: Owi langsung maju. Belum tepat: Owi menunggu sampai pembahasannya dibaca.

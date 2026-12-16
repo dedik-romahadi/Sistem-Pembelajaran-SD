@@ -685,10 +685,6 @@ h2 {
   grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
 }
 
-.kisi-mapel {
-  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
-}
-
 .kartu {
   display: flex;
   flex-direction: column;
@@ -782,18 +778,9 @@ a.kartu-3d:active {
   rotate: 8deg;
 }
 
-.kartu-mapel strong {
-  font-size: 1.05rem;
-}
-
 .ikon-mapel {
   font-size: 2.2rem;
   line-height: 1.2;
-}
-
-.kartu-mapel:hover .ikon-mapel {
-  display: inline-block;
-  animation: goyang 0.5s ease;
 }
 
 .bilah-mini {
@@ -817,44 +804,6 @@ a.kartu-3d:active {
   flex-wrap: wrap;
 }
 
-/* ===== Daftar modul seperti jalur ===== */
-.jalur-modul {
-  list-style: none;
-  padding: 0;
-  margin: 1rem 0 0;
-  display: grid;
-  gap: 1.1rem;
-  position: relative;
-}
-
-.jalur-modul li {
-  animation: muncul-kartu 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) both;
-}
-
-.kartu-modul {
-  flex-direction: row;
-  align-items: center;
-  gap: 1rem;
-}
-
-.nomor-modul {
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-  width: 3rem;
-  height: 3rem;
-  border-radius: 50%;
-  background: var(--warna);
-  color: #fff !important;
-  font-weight: 900;
-  font-size: 1.3rem;
-  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.18);
-}
-
-.nomor-modul.selesai {
-  background: var(--hijau);
-}
-
 .isi-modul {
   display: flex;
   flex-direction: column;
@@ -864,13 +813,6 @@ a.kartu-3d:active {
 .isi-modul strong {
   color: var(--teks);
   font-size: 1.1rem;
-}
-
-.aksi-modul {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.35rem;
 }
 
 .kecil-isi {
@@ -1643,20 +1585,6 @@ a.kartu-3d:active {
 
   .kisi-kelas {
     grid-template-columns: repeat(2, 1fr);
-  }
-
-  .kisi-mapel {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .kartu-modul {
-    flex-wrap: wrap;
-  }
-
-  .aksi-modul {
-    flex-direction: row;
-    width: 100%;
-    justify-content: space-between;
   }
 
   .tabel {
