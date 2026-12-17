@@ -1,13 +1,15 @@
 import { useEffect, useState } from 'react'
 import type { HasilKuis } from '../lib/hasil'
-import { hitungBintang } from '../lib/nilai'
+import { hitungBintang, streakSaatIni } from '../lib/nilai'
 import { DAFTAR_KOSTUM, hitungSaldo } from '../lib/permainan'
 import { ambilProfilAnak, type ProfilAnak } from '../lib/siswa'
+import { hitungTrofi } from '../lib/trofi'
 import { Koin } from './Koin'
 import { Owi } from './Maskot'
+import { RingkasTrofi } from './RingkasTrofi'
 import '../permainan.css'
 
-// Untuk orang tua: Owi berkostum milik anak, saldo koinnya, dan kostum yang sudah dibeli (hanya melihat).
+// Untuk orang tua: Owi berkostum milik anak, saldo koinnya, kostum yang sudah dibeli, dan trofinya (hanya melihat).
 // Pasang dengan `key={uid}` agar data anak lain tidak sempat tampil saat berganti anak.
 export function PermainanAnak({ uid, hasil }: { uid: string; hasil: HasilKuis[] }) {
   const [profil, setProfil] = useState<ProfilAnak | null>(null)
@@ -27,6 +29,12 @@ export function PermainanAnak({ uid, hasil }: { uid: string; hasil: HasilKuis[] 
   const bintang = hasil.reduce((n, h) => n + hitungBintang(h.skor, h.total), 0)
   const milik = DAFTAR_KOSTUM.filter((k) => permainan?.kostum?.includes(k.id))
   const pakai = permainan?.pakai ?? {}
+  const trofi = hitungTrofi({
+    hasil,
+    kelas: profil.kelas,
+    streak: streakSaatIni(profil.streakHari, profil.streakTerakhir),
+    permainan,
+  })
 
   return (
     <section className="permainan-anak">
@@ -55,6 +63,10 @@ export function PermainanAnak({ uid, hasil }: { uid: string; hasil: HasilKuis[] 
             </ul>
           </>
         )}
+        <p className="catatan">
+          🏆 Trofi: {trofi.filter((t) => t.didapat).length} dari {trofi.length}
+        </p>
+        <RingkasTrofi daftar={trofi} banyak={8} />
       </div>
     </section>
   )

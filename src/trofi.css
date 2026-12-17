@@ -1,0 +1,600 @@
+/* ===== Trofi: Lemari Trofi dan layar perayaan ===== */
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.piala {
+  display: block;
+  overflow: visible;
+  filter: drop-shadow(0 4px 0 rgba(0, 0, 0, 0.16));
+}
+
+.piala.terkunci {
+  filter: none;
+  opacity: 0.75;
+}
+
+.piala text {
+  font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif;
+}
+
+/* Warna chip dan cahaya tiap tingkat */
+.tingkat-perunggu {
+  --cahaya: #fdba74;
+  --chip: #9a3412;
+  --chip-latar: #ffedd5;
+}
+.tingkat-perak {
+  --cahaya: #e2e8f0;
+  --chip: #475569;
+  --chip-latar: #f1f5f9;
+}
+.tingkat-emas {
+  --cahaya: #fde047;
+  --chip: #92400e;
+  --chip-latar: #fef3c7;
+}
+.tingkat-berlian {
+  --cahaya: #a5f3fc;
+  --chip: #6d28d9;
+  --chip-latar: #ede9fe;
+}
+
+.chip-tingkat {
+  display: inline-block;
+  margin: 0;
+  padding: 0.05rem 0.6rem;
+  border-radius: 999px;
+  background: var(--chip-latar);
+  color: var(--chip);
+  font-size: 0.75rem;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+
+/* Bar kemajuan */
+.bar-trofi {
+  width: 100%;
+  height: 0.55rem;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #e2e8f0;
+}
+
+.bar-trofi span {
+  display: block;
+  height: 100%;
+  min-width: 0.55rem;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #f59e0b, #facc15);
+}
+
+.bar-trofi.besar {
+  height: 0.9rem;
+  margin: 0.3rem 0 0.6rem;
+  background: rgba(255, 255, 255, 0.22);
+}
+
+/* Panggung atas */
+.panggung-trofi {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  overflow: hidden;
+  padding: 1.2rem 1.5rem;
+  border: 6px solid #fff;
+  border-radius: 30px;
+  background: radial-gradient(ellipse 50% 70% at 15% 75%, rgba(250, 204, 21, 0.45), transparent),
+    linear-gradient(135deg, #1e3a8a, #4c1d95 60%, #831843);
+  color: #fff;
+  box-shadow: 0 8px 0 rgba(0, 0, 0, 0.08);
+}
+
+.panggung-trofi > :not(.suasana) {
+  position: relative;
+}
+
+.owi-trofi {
+  flex: none;
+}
+
+.ringkas-trofi {
+  flex: 1;
+  min-width: 0;
+}
+
+.panggung-trofi h1 {
+  margin: 0;
+  color: #fff;
+}
+
+.jumlah-trofi {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.jumlah-trofi b {
+  color: #fde047;
+  font-size: 2.2rem;
+  line-height: 1;
+}
+
+.hitung-tingkat {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hitung-tingkat li {
+  padding: 0.1rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  font-weight: 700;
+}
+
+/* Hampir dapat */
+.hampir-trofi {
+  margin: 1.5rem 0;
+  padding: 1rem 1.25rem;
+  border: 3px solid #fcd34d;
+  border-radius: var(--radius);
+  background: linear-gradient(180deg, #fffbeb, #fff);
+  box-shadow: 0 6px 0 #fde68a;
+}
+
+.hampir-trofi h2 {
+  margin: 0 0 0.6rem;
+}
+
+.hampir-trofi ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0.8rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hampir-trofi li {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.hampir-trofi li > div {
+  display: grid;
+  flex: 1;
+  gap: 0.15rem;
+}
+
+.hampir-trofi small {
+  color: var(--abu);
+  font-weight: 700;
+}
+
+/* Rak: lemari kayu berisi kotak-kotak trofi */
+.rak-trofi {
+  margin: 1.6rem 0;
+}
+
+.rak-trofi header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+
+.rak-trofi h2 {
+  margin: 0;
+}
+
+.hitung-rak {
+  flex: none;
+  padding: 0.1rem 0.75rem;
+  border-radius: 999px;
+  background: #fff;
+  font-weight: 900;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.08);
+}
+
+.rak-trofi > .catatan {
+  margin: 0.1rem 0 0.6rem;
+}
+
+.rak-trofi ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
+  gap: 0.7rem;
+  margin: 0;
+  padding: 0.8rem;
+  border-radius: 24px;
+  background: repeating-linear-gradient(90deg, transparent 0 46px, rgba(0, 0, 0, 0.05) 46px 48px),
+    linear-gradient(180deg, #b45309, #92400e);
+  box-shadow:
+    inset 0 -6px 0 rgba(0, 0, 0, 0.18),
+    0 6px 0 #78350f;
+  list-style: none;
+}
+
+.slot-trofi {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  width: 100%;
+  height: 100%;
+  padding: 0.8rem 0.5rem 0.65rem;
+  border: 0;
+  border-radius: 18px;
+  background: #fef3c7;
+  color: var(--abu);
+  font: inherit;
+  font-size: 0.85rem;
+  line-height: 1.25;
+  cursor: pointer;
+  box-shadow:
+    inset 0 5px 10px rgba(120, 53, 15, 0.3),
+    inset 0 -5px 0 #fcd34d;
+  transition: transform 0.15s ease;
+}
+
+.slot-trofi:hover {
+  transform: translateY(-3px);
+}
+
+.slot-trofi:active {
+  transform: translateY(2px);
+}
+
+.slot-trofi[aria-pressed='true'] {
+  outline: 4px solid #fff;
+  outline-offset: 2px;
+}
+
+.slot-trofi.didapat {
+  background: radial-gradient(circle at 50% 38%, var(--cahaya) 0, transparent 62%), #fffbeb;
+  color: var(--teks);
+}
+
+.slot-trofi strong {
+  font-weight: 800;
+}
+
+.slot-trofi .bar-trofi {
+  height: 0.4rem;
+  margin-top: auto;
+  background: rgba(146, 64, 14, 0.18);
+}
+
+.kilau-trofi {
+  position: relative;
+  display: block;
+}
+
+.slot-trofi:not(.didapat) .kilau-trofi {
+  filter: grayscale(1);
+}
+
+.slot-trofi.didapat .kilau-trofi {
+  animation: melayang 3s ease-in-out infinite;
+}
+
+/* Kilau kecil pada trofi emas dan berlian */
+.slot-trofi.didapat.tingkat-emas .kilau-trofi::before,
+.slot-trofi.didapat.tingkat-emas .kilau-trofi::after,
+.slot-trofi.didapat.tingkat-berlian .kilau-trofi::before,
+.slot-trofi.didapat.tingkat-berlian .kilau-trofi::after {
+  content: '✦';
+  position: absolute;
+  color: #fff;
+  font-size: 1.1rem;
+  text-shadow: 0 0 6px #facc15;
+  animation: kelip-trofi 1.8s ease-in-out infinite;
+}
+
+.slot-trofi.didapat .kilau-trofi::before {
+  top: -4px;
+  right: -8px;
+}
+
+.slot-trofi.didapat .kilau-trofi::after {
+  bottom: 14px;
+  left: -10px;
+  font-size: 0.8rem;
+  animation-delay: 0.9s;
+}
+
+.slot-trofi.didapat.tingkat-berlian .piala {
+  animation: pelangi 4s linear infinite;
+}
+
+@keyframes kelip-trofi {
+  0%,
+  100% {
+    opacity: 0;
+    transform: scale(0.4) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1) rotate(90deg);
+  }
+}
+
+@keyframes pelangi {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 6px #67e8f9);
+  }
+  50% {
+    filter: drop-shadow(0 0 10px #c084fc);
+  }
+}
+
+/* Rincian satu trofi */
+.rincian-trofi {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.8rem;
+  padding: 0.9rem 1.1rem;
+  border: 3px solid #e2e8f0;
+  border-radius: var(--radius);
+  background: #fff;
+  box-shadow: 0 5px 0 #e2e8f0;
+  animation: muncul-kartu 0.25s ease-out;
+}
+
+.rincian-trofi.didapat {
+  border-color: #fcd34d;
+  box-shadow: 0 5px 0 #fde68a;
+}
+
+.rincian-trofi > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.rincian-trofi h3 {
+  margin: 0 0 0.2rem;
+}
+
+.rincian-trofi p {
+  margin: 0 0 0.3rem;
+}
+
+.rincian-trofi .sudah {
+  color: var(--hijau);
+  font-weight: 800;
+}
+
+/* Layar perayaan trofi baru */
+.layar-trofi {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: rgba(15, 23, 42, 0.6);
+  animation: muncul-kartu 0.2s ease-out;
+}
+
+.kartu-trofi-baru {
+  position: relative;
+  width: min(380px, 100%);
+  max-height: calc(100vh - 2rem);
+  overflow: hidden auto;
+  padding: 1.2rem 1.2rem 1.3rem;
+  border: 6px solid #fde047;
+  border-radius: 30px;
+  background: linear-gradient(180deg, #fffbeb, #fff 45%);
+  text-align: center;
+  box-shadow: 0 10px 0 #ca8a04;
+  animation: muncul-trofi 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes muncul-trofi {
+  from {
+    transform: scale(0.6) translateY(30px);
+    opacity: 0;
+  }
+}
+
+.pita-trofi-baru {
+  display: inline-block;
+  margin: 0;
+  padding: 0.15rem 1rem;
+  border-radius: 999px;
+  background: #dc2626;
+  color: #fff;
+  font-weight: 900;
+}
+
+.sorot-trofi {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 170px;
+}
+
+.sorot-trofi .piala {
+  position: relative;
+  animation: lompat-trofi 1.4s ease-in-out infinite;
+}
+
+.sinar {
+  position: absolute;
+  width: 230px;
+  height: 230px;
+  border-radius: 50%;
+  background: repeating-conic-gradient(rgba(250, 204, 21, 0.45) 0 12deg, transparent 12deg 30deg);
+  mask: radial-gradient(circle, #000 30%, transparent 70%);
+  animation: putar 8s linear infinite;
+}
+
+@keyframes lompat-trofi {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-3deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(3deg);
+  }
+}
+
+.kartu-trofi-baru h2 {
+  margin: 0.2rem 0 0.3rem;
+  font-size: 1.6rem;
+}
+
+.syarat-trofi {
+  margin: 0.4rem 0;
+  color: var(--abu);
+  font-weight: 700;
+}
+
+.trofi-lain {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.3rem;
+  margin: 0.6rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.trofi-lain .lebih {
+  font-weight: 900;
+  color: var(--abu);
+}
+
+.hadiah-trofi {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin: 0.3rem 0 0.9rem;
+  padding: 0.2rem 1rem;
+  border-radius: 999px;
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 1.3rem;
+  font-weight: 900;
+}
+
+.kartu-trofi-baru .baris-tombol {
+  justify-content: center;
+  margin: 0;
+}
+
+.konfeti {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.konfeti i {
+  position: absolute;
+  top: -12px;
+  left: calc(var(--i) * 7%);
+  width: 9px;
+  height: 14px;
+  border-radius: 2px;
+  background: hsl(calc(var(--i) * 47deg) 90% 58%);
+  animation: konfeti-jatuh calc(2.2s + var(--i) * 0.13s) linear calc(var(--i) * -0.31s) infinite;
+}
+
+@keyframes konfeti-jatuh {
+  to {
+    transform: translateY(560px) rotate(540deg);
+  }
+}
+
+/* Ringkasan trofi di Rapor dan di akun orang tua */
+.trofi-ringkas {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.trofi-ringkas .lebih {
+  font-weight: 900;
+  color: var(--abu);
+}
+
+.kepala-trofi-rapor {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+
+.kepala-trofi-rapor h2 {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .panggung-trofi {
+    padding: 1rem;
+    gap: 0.6rem;
+  }
+
+  .owi-trofi .owi {
+    width: 80px;
+    height: auto;
+  }
+
+  .rak-trofi ul {
+    grid-template-columns: repeat(3, 1fr);
+    padding: 0.5rem;
+    gap: 0.45rem;
+  }
+
+  .slot-trofi {
+    padding: 0.6rem 0.25rem 0.5rem;
+    font-size: 0.75rem;
+  }
+
+  .slot-trofi .piala {
+    width: 58px;
+    height: auto;
+  }
+
+  .rincian-trofi {
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slot-trofi.didapat .kilau-trofi,
+  .slot-trofi.didapat .kilau-trofi::before,
+  .slot-trofi.didapat .kilau-trofi::after,
+  .slot-trofi.didapat.tingkat-berlian .piala,
+  .sorot-trofi .piala,
+  .sinar,
+  .konfeti i {
+    animation: none;
+  }
+
+  .konfeti {
+    display: none;
+  }
+}

@@ -66,11 +66,10 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   })
   const [memuat, setMemuat] = useState(firebaseAktif)
   // Profil paling baru, termasuk perubahan yang belum sempat digambar ulang. Dipakai agar dua perubahan
-  // berurutan (mis. koin lalu streak di akhir misi) tidak saling menimpa.
+  // berurutan (mis. koin lalu streak di akhir misi) tidak saling menimpa. Selalu diubah bersama state lewat
+  // `gantiProfil`, tidak lewat effect: effect induk berjalan sesudah effect anak, sehingga bisa mengembalikan
+  // salinan ini ke profil lama tepat setelah anak (mis. pencatat trofi) mengubahnya.
   const terkini = useRef(profil)
-  useEffect(() => {
-    terkini.current = profil
-  }, [profil])
 
   useEffect(() => {
     if (!firebaseAktif) return
@@ -80,7 +79,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       if (batal) return
       berhenti = fb.onAuthStateChanged(fb.auth, async (pengguna) => {
         if (!pengguna) {
-          setProfil(null)
+          gantiProfil(null)
         } else {
           // Selama profil dibaca, anggap masih memuat agar halaman tidak sempat menganggap pengguna tamu.
           setMemuat(true)
@@ -89,7 +88,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
           const snap = await fb.getDoc(ref).catch(() => fb.getDocFromCache(ref)).catch(() => null)
           // Saat baru daftar, dokumen profil bisa belum tersimpan ketika ini berjalan;
           // pertahankan profil yang sudah diisi oleh daftar().
-          setProfil((lama) =>
+          const lama = terkini.current
+          gantiProfil(
             snap?.exists() ? normalkan(snap.data(), pengguna.uid) : lama?.uid === pengguna.uid ? lama : null,
           )
         }
@@ -107,7 +107,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     gantiProfil(p)
   }
 
-  function gantiProfil(p: Profil) {
+  function gantiProfil(p: Profil | null) {
     terkini.current = p
     setProfil(p)
   }
@@ -130,7 +130,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     const fb = await muatFirebase()
     const ref = fb.doc(fb.db, 'users', profil.uid)
     await fb.updateDoc(ref, { anakUids: tambah ? fb.arrayUnion(tambah) : fb.arrayRemove(lepas) })
-    setProfil({ ...profil, anakUids: baru })
+    gantiProfil({ ...profil, anakUids: baru })
   }
 
   const nilai: AuthNilai = {
@@ -142,7 +142,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       // Baca profil sebelum selesai, supaya halaman berikutnya langsung tahu pengguna sudah masuk.
       const ref = fb.doc(fb.db, 'users', kred.user.uid)
       const snap = await fb.getDoc(ref).catch(() => fb.getDocFromCache(ref)).catch(() => null)
-      if (snap?.exists()) setProfil(normalkan(snap.data(), kred.user.uid))
+      if (snap?.exists()) gantiProfil(normalkan(snap.data(), kred.user.uid))
     },
     async daftar(email, sandi, data) {
       // Akun guru tidak bisa dibuat sendiri; peran guru diberikan admin di Firestore.
@@ -156,7 +156,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         baru.anakUids = kode ? [kode] : []
       }
       await fb.setDoc(fb.doc(fb.db, 'users', kred.user.uid), baru)
-      setProfil({ uid: kred.user.uid, ...baru })
+      gantiProfil({ uid: kred.user.uid, ...baru })
     },
     masukDemo(data) {
       const p: Profil = { uid: uidDemo(data.nama), nama: data.nama, peran: data.peran }
@@ -173,7 +173,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         await fb.signOut(fb.auth)
       }
       localStorage.removeItem(KUNCI_DEMO)
-      setProfil(null)
+      gantiProfil(null)
     },
     async hubungkanAnak(kode) {
       const bersih = bersihkanKode(kode)
@@ -215,6 +215,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       if (u.kostum) permainan.kostum = [...(lama.kostum ?? []), u.kostum]
       if (u.pakai) permainan.pakai = u.pakai
       if (u.harian) permainan.harian = u.harian
+      if (u.trofi?.length) permainan.trofi = [...new Set([...(lama.trofi ?? []), ...u.trofi])]
       const baru = { ...p, permainan }
       if (!firebaseAktif) {
         simpanDemo(baru)
@@ -229,10 +230,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
               ...(u.kostum && { 'permainan.kostum': fb.arrayUnion(u.kostum) }),
               ...(u.pakai && { 'permainan.pakai': u.pakai }),
               ...(u.harian && { 'permainan.harian': u.harian }),
+              ...(u.trofi?.length && { 'permainan.trofi': fb.arrayUnion(...u.trofi) }),
             }),
           ),
         )
-        .catch((e: unknown) => console.warn('Koin atau kostum belum tersimpan di akun:', e))
+        .catch((e: unknown) => console.warn('Koin, kostum, atau trofi belum tersimpan di akun:', e))
     },
   }
 

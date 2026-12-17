@@ -1343,44 +1343,6 @@ a.kartu-3d:active {
   border: 2px solid #fcd34d;
 }
 
-.kisi-lencana {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-  gap: 0.8rem;
-}
-
-.lencana {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  gap: 0.15rem;
-  padding: 0.8rem 0.6rem;
-  border-radius: 18px;
-  background: #f8fafc;
-  border: 3px dashed #cbd5e1;
-  color: var(--abu);
-}
-
-.lencana.didapat {
-  background: linear-gradient(180deg, #fef9c3, #fde68a);
-  border: 3px solid #f59e0b;
-  color: var(--teks);
-  box-shadow: 0 5px 0 #f59e0b;
-}
-
-.ikon-lencana {
-  font-size: 2.2rem;
-}
-
-.lencana.didapat .ikon-lencana {
-  animation: melayang 2.5s ease-in-out infinite;
-}
-
-.lencana small {
-  font-size: 0.75rem;
-}
-
 .tabel {
   width: 100%;
   border-collapse: collapse;

@@ -18,12 +18,13 @@ export type Harian = {
   bintang: number // bintang terbanyak dalam satu misi
   dunia: string[] // `${kelas}-${mapel}` yang dijelajahi
   klaim: string[] // misi harian yang hadiahnya sudah diambil
+  ulang?: number // soal yang pernah salah lalu dijawab benar di Latihan Ulang
 }
 
-export type Permainan = { koin?: number; kostum?: string[]; pakai?: Pakaian; harian?: Harian }
+export type Permainan = { koin?: number; kostum?: string[]; pakai?: Pakaian; harian?: Harian; trofi?: string[] }
 
-// Perubahan yang dikirim ke penyimpanan: `koin` dan `kostum` menambah, sisanya mengganti.
-export type UbahPermainan = { koin?: number; kostum?: string; pakai?: Pakaian; harian?: Harian }
+// Perubahan yang dikirim ke penyimpanan: `koin`, `kostum`, dan `trofi` menambah, sisanya mengganti.
+export type UbahPermainan = { koin?: number; kostum?: string; pakai?: Pakaian; harian?: Harian; trofi?: string[] }
 
 export const KOIN_PER_BINTANG = 10
 export const BONUS_LENGKAP = 15
@@ -145,7 +146,7 @@ export function usePermainan() {
       if (!siswa) return
       ubahPermainan((kini) => {
         const a = harianKini(kini)
-        return { koin: 1, harian: { ...a, benar: a.benar + 1 } }
+        return { koin: 1, harian: { ...a, benar: a.benar + 1, ulang: (a.ulang ?? 0) + 1 } }
       })
     },
 

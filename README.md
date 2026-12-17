@@ -42,16 +42,20 @@ Dibangun dengan Vite + React + TypeScript, data akun dan nilai di Firebase, disa
 - **Bacakan teks**: materi dan soal bisa dibacakan dalam bahasa Indonesia (Web Speech API bawaan peramban).
 - **Tampilan permainan** di semua kelas dan mapel: tiap mapel punya dunianya sendiri (peta petualangan), latihan
   berupa misi per babak dengan kombo dan peti harta. Modul baru otomatis masuk ke peta; dunia diatur di `src/lib/dunia.ts`.
-- **Gamifikasi**: 1–3 bintang per modul (nilai terbaik disimpan), lencana, dan streak hari belajar.
+- **Gamifikasi**: 1–3 bintang per modul (nilai terbaik disimpan), streak hari belajar, dan **Lemari Trofi**
+  (`#/trofi`): ±40 trofi dalam 9 rak (latihan, bintang, nilai sempurna, semangat harian, jagoan per
+  pelajaran, misi & kombo, gaya Owi, koin, momen istimewa), 4 bentuk dan 4 tingkat (perunggu, perak, emas,
+  berlian). Trofi tercatat otomatis di `users/{uid}.permainan.trofi`, memberi koin (10/20/40/80), dan
+  dirayakan dengan layar "Trofi baru!". Target yang belum mungkin dicapai di kelas itu disembunyikan.
 - **Koin, Kamar Owi, dan misi harian** (khusus siswa): 1 koin per jawaban benar di misi atau per soal salah yang
   diperbaiki, 10 koin per bintang, dan hadiah tiga misi harian. Koin dipakai membeli kostum Owi di `#/owi`.
-  Orang tua melihat koin dan kostum anaknya di Rapor.
+  Orang tua melihat koin, kostum, dan trofi anaknya di Rapor.
   Harga, hadiah, dan daftar misi ada di `src/lib/permainan.ts`; gambar kostum di `src/components/Kostum.tsx`.
 - **Maskot Owi** (SVG buatan sendiri), tema ceria dengan animasi; menghormati pengaturan *kurangi gerakan*.
 - **Akun tiga peran**: siswa, guru, orang tua (orang tua bisa menghubungkan beberapa anak).
 - **Wajib masuk sebelum belajar**: tamu hanya melihat beranda; halaman kelas, materi, latihan, dan rapor
   mengarahkan ke halaman Masuk, lalu kembali ke halaman tujuan setelah berhasil masuk.
-- **Rapor & progres**: siswa melihat nilai, bintang, dan lencananya; orang tua melihat nilai anaknya
+- **Rapor & progres**: siswa melihat nilai, bintang, dan trofinya; orang tua melihat nilai anaknya
   di Rapor, dan saat membuka halaman kelas/mapel/modul ikut melihat tanda ✔ dan bintang anak yang dipilih;
   guru melihat rekap semua siswa.
 
@@ -102,7 +106,7 @@ Semua materi ada di [`src/data/kurikulum.ts`](src/data/kurikulum.ts). Tambahkan 
 
 | Koleksi | Dokumen | Isi |
 |---|---|---|
-| `users` | `{uid}` | `nama`, `peran` (`siswa`/`guru`/`ortu`), `kelas`, `anakUids` (kode siswa anak, maks. 10), `streakHari`, `streakTerakhir`, `soalSalah` (id soal yang terakhir dijawab salah), `soalTerakhir` (per modul: id soal paket latihan terakhir), `permainan` (`koin`, `kostum`, `pakai`, `harian`; saldo dihitung: koin + 10 × bintang − harga kostum) |
+| `users` | `{uid}` | `nama`, `peran` (`siswa`/`guru`/`ortu`), `kelas`, `anakUids` (kode siswa anak, maks. 10), `streakHari`, `streakTerakhir`, `soalSalah` (id soal yang terakhir dijawab salah), `soalTerakhir` (per modul: id soal paket latihan terakhir), `permainan` (`koin`, `kostum`, `pakai`, `harian`, `trofi`; saldo dihitung: koin + 10 × bintang − harga kostum) |
 | `hasil` | `{uid}_{modulId}` | nilai **terbaik** per modul: `uid`, `nama`, `kelas`, `modulId`, `skor`, `total`, `waktu` |
 
 Jangan menyimpan data pribadi siswa di repositori ini; repo bersifat publik.

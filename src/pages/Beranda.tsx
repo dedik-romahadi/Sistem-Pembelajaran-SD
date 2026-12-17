@@ -58,6 +58,9 @@ export default function Beranda() {
               <Link to="/owi" className="tombol tombol-kedua">
                 🎩 Dandani Owi
               </Link>
+              <Link to="/trofi" className="tombol tombol-kedua">
+                🏆 Lemari Trofi
+              </Link>
             </div>
           )}
         </OwiBicara>

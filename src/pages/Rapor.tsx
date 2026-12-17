@@ -1,13 +1,16 @@
 import { useEffect, useState, type FormEvent } from 'react'
+import { Link } from 'react-router-dom'
 import { cariModul, DAFTAR_KELAS, MODUL } from '../data/kurikulum'
 import { MAKS_ANAK, useAuth, type Profil } from '../lib/auth'
 import { pesanGalat } from '../lib/pesanGalat'
 import { firebaseAktif } from '../lib/firebase'
 import { ambilHasil, type HasilKuis } from '../lib/hasil'
 import { ambilDaftarSiswa, ubahKelasSiswa, type RingkasSiswa } from '../lib/siswa'
-import { hitungBintang, hitungLencana, streakSaatIni } from '../lib/nilai'
+import { hitungBintang, streakSaatIni } from '../lib/nilai'
+import { useTrofi } from '../lib/trofi'
 import { Bintang } from '../components/Bintang'
 import { PermainanAnak } from '../components/PermainanAnak'
+import { RingkasTrofi } from '../components/RingkasTrofi'
 
 function persen(h: HasilKuis) {
   return Math.round((h.skor / h.total) * 100)
@@ -50,6 +53,23 @@ function TabelNilai({ hasil, denganNama }: { hasil: HasilKuis[]; denganNama: boo
         ))}
       </tbody>
     </table>
+  )
+}
+
+function TrofiRapor() {
+  const { daftar } = useTrofi()
+  return (
+    <section className="kartu-polos">
+      <div className="kepala-trofi-rapor">
+        <h2>
+          🏆 Trofi {daftar.filter((t) => t.didapat).length}/{daftar.length}
+        </h2>
+        <Link to="/trofi" className="tombol kecil">
+          Buka Lemari Trofi
+        </Link>
+      </div>
+      <RingkasTrofi daftar={daftar} />
+    </section>
   )
 }
 
@@ -360,20 +380,7 @@ function RaporSiswaGuru({ profil }: { profil: Profil }) {
         )}
       </div>
 
-      {profil.peran === 'siswa' && (
-        <section className="kartu-polos">
-          <h2>🏅 Lencana</h2>
-          <div className="kisi-lencana">
-            {hitungLencana(hasil, streakSaatIni(profil.streakHari, profil.streakTerakhir)).map((l) => (
-              <div key={l.id} className={`lencana ${l.didapat ? 'didapat' : ''}`} title={l.syarat}>
-                <span className="ikon-lencana">{l.didapat ? l.ikon : '🔒'}</span>
-                <strong>{l.nama}</strong>
-                <small>{l.syarat}</small>
-              </div>
-            ))}
-          </div>
-        </section>
-      )}
+      {profil.peran === 'siswa' && <TrofiRapor />}
 
       {profil.peran === 'guru' && <DaftarSiswa />}
 

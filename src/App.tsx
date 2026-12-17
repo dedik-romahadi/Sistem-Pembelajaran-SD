@@ -3,6 +3,7 @@ import { HashRouter, Link, Navigate, NavLink, Route, Routes, useLocation, useNav
 import { PembaruAplikasi, PitaOffline, TombolPasang } from './components/Aplikasi'
 import { Koin } from './components/Koin'
 import { Owi } from './components/Maskot'
+import { PerayaanTrofi } from './components/PerayaanTrofi'
 import { AuthProvider, useAuth } from './lib/auth'
 import { firebaseAktif } from './lib/firebase'
 import { usePermainan } from './lib/permainan'
@@ -16,6 +17,7 @@ const HalamanMapel = lazy(() => import('./pages/HalamanMapel'))
 const HalamanModul = lazy(() => import('./pages/HalamanModul'))
 const HalamanUlang = lazy(() => import('./pages/HalamanUlang'))
 const KamarOwi = lazy(() => import('./pages/KamarOwi'))
+const LemariTrofi = lazy(() => import('./pages/LemariTrofi'))
 const Masuk = lazy(() => import('./pages/Masuk'))
 const Rapor = lazy(() => import('./pages/Rapor'))
 
@@ -139,6 +141,7 @@ function Isi() {
           <Route path="/kelas/:kelas/:mapel/ulang" element={lindungi(<HalamanUlang />)} />
           <Route path="/modul/:id" element={lindungi(<HalamanModul />)} />
           <Route path="/owi" element={lindungi(<KamarOwi />)} />
+          <Route path="/trofi" element={lindungi(<LemariTrofi />)} />
           <Route path="/masuk" element={<Masuk />} />
           <Route path="/rapor" element={lindungi(<Rapor />)} />
           <Route path="*" element={<Navigate to="/" replace />} />
@@ -163,6 +166,7 @@ export default function App() {
           <PitaOffline />
           <Isi />
           <PembaruAplikasi />
+          <PerayaanTrofi />
         </HashRouter>
       </ProgresProvider>
     </AuthProvider>
